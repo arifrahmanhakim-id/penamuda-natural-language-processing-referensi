@@ -1,0 +1,12 @@
+Basis: (11000, 384) | kueri: 500
+Datar                recall@10=1.000  1.017 ms   16.9 MB
+IVF100 nprobe=1      recall@10=0.464  0.030 ms   17.1 MB
+IVF100 nprobe=5      recall@10=0.839  0.112 ms   17.1 MB
+IVF100 nprobe=10     recall@10=0.940  0.186 ms   17.1 MB
+IVF100 nprobe=20     recall@10=0.982  0.271 ms   17.1 MB
+HNSW32 ef=16         recall@10=0.946  0.087 ms   19.9 MB
+HNSW32 ef=64         recall@10=0.997  0.203 ms   19.9 MB
+HNSW32 ef=128        recall@10=0.999  0.332 ms   19.9 MB
+PQ M=16              recall@10=0.441  0.106 ms    0.6 MB
+PQ M=48              recall@10=0.663  0.272 ms    0.9 MB
+PQ M=96              recall@10=0.816  0.659 ms    1.4 MB

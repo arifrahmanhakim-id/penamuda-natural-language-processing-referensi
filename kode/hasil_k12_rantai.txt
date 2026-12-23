@@ -1,0 +1,23 @@
+== Qwen/Qwen2.5-0.5B-Instruct
+langsung: benar 2/20, 1.1 dtk/soal
+bertahap: benar 9/20, 9.8 dtk/soal
+--- contoh: Jawaban: 38 
+--- salah: Jawaban: 10
+== Qwen/Qwen2.5-1.5B-Instruct
+langsung: benar 6/20, 2.9 dtk/soal
+bertahap: benar 18/20, 51.5 dtk/soal
+--- contoh: Langkah-langkah:
+
+1. Mulai dari jumlah penumpang awal: 45 orang.
+2. Turun 12 orang di halte pertama: 45 - 12 = 33 orang.
+3. Naik 7 orang di halte kedua: 33 + 7 = 40 orang.
+
+Jadi, penumpang sekarang adalah 40 orang. Jawaban: 40. 
+--- salah: Langkah-langkah:
+
+1. Air mendidih pada pukul 7:45 setelah dipanaskan selama 20 menit.
+2. Jadi, waktu total panasannya adalah 20 + 90 = 110 menit.
+3. Air mendidih pada pukul 7:45, jadi waktu yang perlu untuk mendidih dari awal adalah 110 - 7:45 = 6:15 (dari jam 7 sampai 8).
+4. Jadi, air mendidih pada pukul 8:15.
+
+Jadi, jawabannya adalah 8:15.

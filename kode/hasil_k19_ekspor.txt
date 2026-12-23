@@ -1,0 +1,9 @@
+torch          498 MB  p50=   71 md  p95=  108 md  F1=0.860  sama=100.0%
+sandi.onnx     496 MB  p50=   50 md  p95=   84 md  F1=0.860  sama=100.0%
+sandi8.onnx    125 MB  p50=   37 md  p95=   71 md  F1=0.852  sama=98.8%
+batch= 1:  22.7 teks/dtk,     44 md per batch
+batch= 2:  25.2 teks/dtk,     79 md per batch
+batch= 4:  26.2 teks/dtk,    153 md per batch
+batch= 8:  23.9 teks/dtk,    334 md per batch
+batch=16:  22.3 teks/dtk,    718 md per batch
+batch=32:  22.4 teks/dtk,   1427 md per batch

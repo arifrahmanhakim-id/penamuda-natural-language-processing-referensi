@@ -1,0 +1,11 @@
+Recall@k hibrida: {1: 0.8, 3: 0.9, 5: 0.95, 10: 0.95}
+Hibrida (dasar)            Hit@1=0.80  MRR@5=0.854
++ perluasan kueri          Hit@1=0.85  MRR@5=0.925
++ rerank (10 kandidat)     Hit@1=0.95  MRR@5=0.950
++ perluasan + rerank       Hit@1=0.95  MRR@5=0.975
+
+Bolehkah memakai ChatGPT untuk menulis skripsi?
+  peringkat asli: 4 | setelah perluasan: 1 | kueri diperluas: 'Bolehkah memakai ChatGPT untuk menulis skripsi? kecerdasan artifisial generatif'
+
+Berapa kali maksimal boleh cuti?
+  peringkat asli: 13 | setelah perluasan: 2 | kueri diperluas: 'Berapa kali maksimal boleh cuti? cuti akademik semester'

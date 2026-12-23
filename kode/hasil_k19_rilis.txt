@@ -1,0 +1,6 @@
+rilis bayangan: sepakat 88.4%; saat berbeda, lama benar 44, baru benar 95, keduanya salah 7
+kenari: 2,0% lawan 4,5%, z=2.28, p=0.022
+diperiksa  1 kali: alarm palsu 5.0%
+diperiksa  5 kali: alarm palsu 14.5%
+diperiksa 10 kali: alarm palsu 19.4%
+diperiksa 20 kali: alarm palsu 24.2%

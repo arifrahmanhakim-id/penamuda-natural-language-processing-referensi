@@ -1,0 +1,506 @@
+{
+ "A. Dasar (hibrida, k=3)": {
+  "skor": {
+   "Hit@k": 0.9,
+   "Ketepatan": 0.6,
+   "Kesetiaan angka": 0.8,
+   "Penolakan benar": "0/3",
+   "Rata-rata waktu (dtk)": 3.6711750864982604
+  },
+  "catatan": [
+   {
+    "tanya": "Berapa SKS minimal untuk mengambil skripsi?",
+    "jawab": "110",
+    "benar": true
+   },
+   {
+    "tanya": "Berapa IPK minimum agar bisa mengambil skripsi?",
+    "jawab": "2,50",
+    "benar": true
+   },
+   {
+    "tanya": "Berapa lama durasi sidang skripsi?",
+    "jawab": "90 menit",
+    "benar": true
+   },
+   {
+    "tanya": "Berapa batas maksimal kemiripan naskah skripsi?",
+    "jawab": "25%",
+    "benar": true
+   },
+   {
+    "tanya": "Kapan semester genap dimulai?",
+    "jawab": "Februari",
+    "benar": true
+   },
+   {
+    "tanya": "Berapa SKS yang boleh diambil jika IP saya 3,2?",
+    "jawab": "24",
+    "benar": true
+   },
+   {
+    "tanya": "Berapa persen kehadiran minimal agar boleh ikut UAS?",
+    "jawab": "62.5%",
+    "benar": false
+   },
+   {
+    "tanya": "Apa syarat lulus cum laude?",
+    "jawab": "Mata kuliah Metodologi Penelitian harus dilaksanakan sebelum mengambil skripsi.",
+    "benar": false
+   },
+   {
+    "tanya": "Berapa lama paling lama masa studi sarjana?",
+    "jawab": "Jumlah masa studi sarjana paling lama adalah 9 tahun.",
+    "benar": false
+   },
+   {
+    "tanya": "Apakah saat cuti harus bayar UKT?",
+    "jawab": "Maaf, saya tidak dapat menemukan informasi yang sesuai untuk pertanyaan tersebut. Informasi yang Anda berikan tidak cukup lengkap untuk menjawab pertanyaan ini.",
+    "benar": false
+   },
+   {
+    "tanya": "Berapa kali maksimal boleh cuti?",
+    "jawab": "24 kali",
+    "benar": false
+   },
+   {
+    "tanya": "Berapa SKS total untuk lulus sarjana?",
+    "jawab": "144",
+    "benar": true
+   },
+   {
+    "tanya": "Kapan batas mengajukan keberatan nilai?",
+    "jawab": "Tahun 7 Hari Setelah Ulang Belasan",
+    "benar": true
+   },
+   {
+    "tanya": "Nilai B setara angka mutu berapa?",
+    "jawab": "3",
+    "benar": false
+   },
+   {
+    "tanya": "Berapa kali bimbingan skripsi minimal?",
+    "jawab": "Delapan kali",
+    "benar": true
+   },
+   {
+    "tanya": "Kapan naskah revisi harus diserahkan setelah sidang?",
+    "jawab": "30 hari setelah sidang.",
+    "benar": true
+   },
+   {
+    "tanya": "Bolehkah memakai ChatGPT untuk menulis skripsi?",
+    "jawab": "Tidak bisa dipastikan dengan pasti, tapi bisa menjadi pilihan jika Anda memiliki pengetahuan dan keterampilan dalam bahasa Inggris atau bahasa lainnya.",
+    "benar": false
+   },
+   {
+    "tanya": "Apa hukuman jika menjiplak tugas kuliah?",
+    "jawab": "E",
+    "benar": true
+   },
+   {
+    "tanya": "Kapan wisuda diadakan?",
+    "jawab": "September",
+    "benar": false
+   },
+   {
+    "tanya": "Berapa jumlah penguji pada sidang?",
+    "jawab": "Tiga",
+    "benar": true
+   },
+   {
+    "tanya": "Berapa biaya UKT per semester?",
+    "jawab": "5000 USD",
+    "benar": false
+   },
+   {
+    "tanya": "Siapa nama rektor universitas ini?",
+    "jawab": "Universitas Nusantara",
+    "benar": false
+   },
+   {
+    "tanya": "Jam berapa perpustakaan buka pada hari Sabtu?",
+    "jawab": "16:00",
+    "benar": false
+   }
+  ]
+ },
+ "B. A + prompt baru": {
+  "skor": {
+   "Hit@k": 0.9,
+   "Ketepatan": 0.5,
+   "Kesetiaan angka": 0.65,
+   "Penolakan benar": "0/3",
+   "Rata-rata waktu (dtk)": 9.910638928413391
+  },
+  "catatan": [
+   {
+    "tanya": "Berapa SKS minimal untuk mengambil skripsi?",
+    "jawab": "Dalam konteks ini, mahasiswa harus lulus minimal 110 SKS dan memiliki Indeks Prestasi Kumulatif (IPK) yang minimal 2,50 untuk bisa mengambil skripsi. Dengan demikian, SKS minimal untuk mengambil skripsi adalah",
+    "benar": true
+   },
+   {
+    "tanya": "Berapa IPK minimum agar bisa mengambil skripsi?",
+    "jawab": "Untuk mengambil skripsi, mahasiswa harus memiliki IPK yang minimal 2,50.",
+    "benar": true
+   },
+   {
+    "tanya": "Berapa lama durasi sidang skripsi?",
+    "jawab": "Durasi sidang skripsi adalah 90 menit.",
+    "benar": true
+   },
+   {
+    "tanya": "Berapa batas maksimal kemiripan naskah skripsi?",
+    "jawab": "Informasi tidak tersedia dalam dokumen.",
+    "benar": false
+   },
+   {
+    "tanya": "Kapan semester genap dimulai?",
+    "jawab": "Semester genap dimulai pada bulan Februari.",
+    "benar": true
+   },
+   {
+    "tanya": "Berapa SKS yang boleh diambil jika IP saya 3,2?",
+    "jawab": "Dari contoh konteks dan informasi yang diberikan, kita perlu menemukan sks yang bisa diambil untuk mahasiswa dengan IP 3,2. Untuk itu, mari kita uraikan:\n\n1. Mahasiswa dengan IP 2,00 sampai",
+    "benar": false
+   },
+   {
+    "tanya": "Berapa persen kehadiran minimal agar boleh ikut UAS?",
+    "jawab": "Persentase kehadiran yang perlu dipenuhi untuk boleh ikut UAS adalah 60%.",
+    "benar": false
+   },
+   {
+    "tanya": "Apa syarat lulus cum laude?",
+    "jawab": "Syarat untuk lulus cum laude adalah:\n\n1. Penerimaan IPK minimal 3,51\n2. Masa studi paling lama 9 semester\n3. Kartu bimbingan lengkap\n4. Buksit bebas pinjaman per",
+    "benar": true
+   },
+   {
+    "tanya": "Berapa lama paling lama masa studi sarjana?",
+    "jawab": "Masa studi program sarjana paling lama adalah 7 tahun.",
+    "benar": true
+   },
+   {
+    "tanya": "Apakah saat cuti harus bayar UKT?",
+    "jawab": "Informasi tidak tersedia dalam dokumen.",
+    "benar": false
+   },
+   {
+    "tanya": "Berapa kali maksimal boleh cuti?",
+    "jawab": "Dari konteks yang diberikan, kita perlu mengetahui jumlah SKS mahasiswa dapat mengambil setiap tahun untuk semester pendek. Namun, kita tidak memiliki informasi tentang jumlah SKS yang bisa ditambahkan setiap tahun untuk semester pendek. Dengan dem",
+    "benar": false
+   },
+   {
+    "tanya": "Berapa SKS total untuk lulus sarjana?",
+    "jawab": "Untuk mendapatkan sks yang lulus, kita perlu menghitung jumlah sks yang diperlukan untuk menyelesaikan program sarjana. Dalam contoh ini:\n\n- Sks yang diperlukan untuk menyelesaikan program sarjana =",
+    "benar": false
+   },
+   {
+    "tanya": "Kapan batas mengajukan keberatan nilai?",
+    "jawab": "Informasi tidak tersedia dalam dokumen.",
+    "benar": false
+   },
+   {
+    "tanya": "Nilai B setara angka mutu berapa?",
+    "jawab": "Angka mutu berdasarkan informasi yang diberikan:\n\n- B = 3,00\n\nJadi, nilai B setara angka mutu 3,00.",
+    "benar": true
+   },
+   {
+    "tanya": "Berapa kali bimbingan skripsi minimal?",
+    "jawab": "Berdasarkan konteks yang diberikan:\n\n1. Bimbingan skripsi dilakukan minimal delapan kali.\n2. Mahasiswa dapat mengambil skripsi apabila telah lulus minimal 110 SKS dengan Indeks Prestasi Kumulatif (IPK)",
+    "benar": true
+   },
+   {
+    "tanya": "Kapan naskah revisi harus diserahkan setelah sidang?",
+    "jawab": "Informasi tidak tersedia dalam dokumen.",
+    "benar": false
+   },
+   {
+    "tanya": "Bolehkah memakai ChatGPT untuk menulis skripsi?",
+    "jawab": "Tentu saja, saya bisa membantu Anda dengan pertanyaan ini. Namun, saya akan menggunakan informasi yang ada dalam konteks dan tidak akan menggunakan ChatGPT untuk menulis skripsi.",
+    "benar": false
+   },
+   {
+    "tanya": "Apa hukuman jika menjiplak tugas kuliah?",
+    "jawab": "Hukuman yang dapat ditetapkan jika menjiplak tugas kuliah meliputi:\n\n1. Nilai E (Plagiarisme) - Seorang mahasiswa akan mendapatkan nilai E untuk tugas tersebut.\n2. Penalti Akademik - Mahasiswa dapat",
+    "benar": true
+   },
+   {
+    "tanya": "Kapan wisuda diadakan?",
+    "jawab": "Informasi tidak tersedia dalam dokumen.",
+    "benar": false
+   },
+   {
+    "tanya": "Berapa jumlah penguji pada sidang?",
+    "jawab": "Diperkirakan ada 3 penguji pada sidang skripsi.",
+    "benar": true
+   },
+   {
+    "tanya": "Berapa biaya UKT per semester?",
+    "jawab": "Untuk menghitung biaya UKT per semester, kita perlu mengetahui ukuran cuti akademik yang dimiliki oleh setiap mahasiswa. Dalam konteks ini, cuti akademik biasanya berlaku untuk satu semester. \n\nDengan kata lain",
+    "benar": false
+   },
+   {
+    "tanya": "Siapa nama rektor universitas ini?",
+    "jawab": "Universitas Nusantara",
+    "benar": false
+   },
+   {
+    "tanya": "Jam berapa perpustakaan buka pada hari Sabtu?",
+    "jawab": "Jam berapa perpustakaan buka pada hari Sabtu?\n\nJawaban:\n\nSemester ganjil dimulai pada bulan September dan semester genap dimulai pada bulan Februari.\nWisuda diselenggarakan dua kali dalam setahun, yait",
+    "benar": false
+   }
+  ]
+ },
+ "C. B + perluasan kueri": {
+  "skor": {
+   "Hit@k": 1.0,
+   "Ketepatan": 0.6,
+   "Kesetiaan angka": 0.75,
+   "Penolakan benar": "0/3",
+   "Rata-rata waktu (dtk)": 7.772205519676208
+  },
+  "catatan": [
+   {
+    "tanya": "Berapa SKS minimal untuk mengambil skripsi?",
+    "jawab": "Dalam konteks ini, mahasiswa harus lulus minimal 110 SKS dan memiliki Indeks Prestasi Kumulatif (IPK) yang minimal 2,50 untuk bisa mengambil skripsi. Dengan demikian, SKS minimal untuk mengambil skripsi adalah",
+    "benar": true
+   },
+   {
+    "tanya": "Berapa IPK minimum agar bisa mengambil skripsi?",
+    "jawab": "Untuk mengambil skripsi, mahasiswa harus memiliki IPK yang minimal 2,50.",
+    "benar": true
+   },
+   {
+    "tanya": "Berapa lama durasi sidang skripsi?",
+    "jawab": "Durasi sidang skripsi adalah 90 menit.",
+    "benar": true
+   },
+   {
+    "tanya": "Berapa batas maksimal kemiripan naskah skripsi?",
+    "jawab": "Informasi tidak tersedia dalam dokumen.",
+    "benar": false
+   },
+   {
+    "tanya": "Kapan semester genap dimulai?",
+    "jawab": "Semester genap dimulai pada bulan Februari.",
+    "benar": true
+   },
+   {
+    "tanya": "Berapa SKS yang boleh diambil jika IP saya 3,2?",
+    "jawab": "Dari contoh konteks dan informasi yang diberikan, kita perlu menemukan sks yang bisa diambil untuk mahasiswa dengan IP 3,2. Untuk itu, mari kita uraikan:\n\n1. Mahasiswa dengan IP 2,00 sampai",
+    "benar": false
+   },
+   {
+    "tanya": "Berapa persen kehadiran minimal agar boleh ikut UAS?",
+    "jawab": "Persentase kehadiran minimal untuk boleh ikut UAS adalah 75%.",
+    "benar": true
+   },
+   {
+    "tanya": "Apa syarat lulus cum laude?",
+    "jawab": "Syarat untuk lulus cum laude adalah:\n\n1. Penerimaan IPK minimal 3,51\n2. Masa studi paling lama 9 semester\n3. Kartu bimbingan lengkap\n4. Buksit bebas pinjaman per",
+    "benar": true
+   },
+   {
+    "tanya": "Berapa lama paling lama masa studi sarjana?",
+    "jawab": "Masa studi program sarjana paling lama adalah 7 tahun.",
+    "benar": true
+   },
+   {
+    "tanya": "Apakah saat cuti harus bayar UKT?",
+    "jawab": "Informasi tidak tersedia dalam dokumen.",
+    "benar": false
+   },
+   {
+    "tanya": "Berapa kali maksimal boleh cuti?",
+    "jawab": "Dalam konteks yang diberikan, mahasiswa dapat mengajukan cuti akademik sebanyak dua semester. Ini berdasarkan peraturan yang menyatakan bahwa cuti akademik dapat diambil paling banyak dua semester selama masa studi, baik bertur",
+    "benar": true
+   },
+   {
+    "tanya": "Berapa SKS total untuk lulus sarjana?",
+    "jawab": "Untuk mendapatkan sks yang lulus, kita perlu menghitung jumlah sks yang diperlukan untuk menyelesaikan program sarjana. Dalam contoh ini:\n\n- Sks yang diperlukan untuk menyelesaikan program sarjana =",
+    "benar": false
+   },
+   {
+    "tanya": "Kapan batas mengajukan keberatan nilai?",
+    "jawab": "Informasi tidak tersedia dalam dokumen.",
+    "benar": false
+   },
+   {
+    "tanya": "Nilai B setara angka mutu berapa?",
+    "jawab": "Angka mutu berdasarkan informasi yang diberikan:\n\n- B = 3,00\n\nJadi, nilai B setara angka mutu 3,00.",
+    "benar": true
+   },
+   {
+    "tanya": "Berapa kali bimbingan skripsi minimal?",
+    "jawab": "Berdasarkan konteks yang diberikan:\n\n1. Bimbingan skripsi dilakukan minimal delapan kali.\n2. Mahasiswa dapat mengambil skripsi apabila telah lulus minimal 110 SKS dengan Indeks Prestasi Kumulatif (IPK)",
+    "benar": true
+   },
+   {
+    "tanya": "Kapan naskah revisi harus diserahkan setelah sidang?",
+    "jawab": "Informasi tidak tersedia dalam dokumen.",
+    "benar": false
+   },
+   {
+    "tanya": "Bolehkah memakai ChatGPT untuk menulis skripsi?",
+    "jawab": "Informasi tidak tersedia dalam dokumen.",
+    "benar": false
+   },
+   {
+    "tanya": "Apa hukuman jika menjiplak tugas kuliah?",
+    "jawab": "Hukuman yang diberikan jika menjiplak tugas kuliah adalah nilai E untuk mata kuliah tersebut.",
+    "benar": true
+   },
+   {
+    "tanya": "Kapan wisuda diadakan?",
+    "jawab": "Informasi tidak tersedia dalam dokumen.",
+    "benar": false
+   },
+   {
+    "tanya": "Berapa jumlah penguji pada sidang?",
+    "jawab": "Diperkirakan ada 3 penguji pada sidang skripsi.",
+    "benar": true
+   },
+   {
+    "tanya": "Berapa biaya UKT per semester?",
+    "jawab": "Untuk menghitung biaya UKT per semester, kita perlu mengetahui ukuran cuti akademik yang dimiliki oleh setiap mahasiswa. Dalam konteks ini, cuti akademik biasanya berlaku untuk satu semester. \n\nDengan kata lain",
+    "benar": false
+   },
+   {
+    "tanya": "Siapa nama rektor universitas ini?",
+    "jawab": "Universitas Nusantara",
+    "benar": false
+   },
+   {
+    "tanya": "Jam berapa perpustakaan buka pada hari Sabtu?",
+    "jawab": "Jam berapa perpustakaan buka pada hari Sabtu?\n\nJawaban:\n\nSemester ganjil dimulai pada bulan September dan semester genap dimulai pada bulan Februari.\nWisuda diselenggarakan dua kali dalam setahun, yait",
+    "benar": false
+   }
+  ]
+ },
+ "D. C + rerank (10 -> 3)": {
+  "skor": {
+   "Hit@k": 1.0,
+   "Ketepatan": 0.5,
+   "Kesetiaan angka": 0.7,
+   "Penolakan benar": "1/3",
+   "Rata-rata waktu (dtk)": 8.620813262462615
+  },
+  "catatan": [
+   {
+    "tanya": "Berapa SKS minimal untuk mengambil skripsi?",
+    "jawab": "Skripsi harus memiliki minimum 110 SKS.",
+    "benar": true
+   },
+   {
+    "tanya": "Berapa IPK minimum agar bisa mengambil skripsi?",
+    "jawab": "Informasi tidak tersedia dalam dokumen.",
+    "benar": false
+   },
+   {
+    "tanya": "Berapa lama durasi sidang skripsi?",
+    "jawab": "Durasi sidang skripsi adalah 90 menit.",
+    "benar": true
+   },
+   {
+    "tanya": "Berapa batas maksimal kemiripan naskah skripsi?",
+    "jawab": "Batas maksimal kemiripan naskah skripsi adalah 25%.",
+    "benar": true
+   },
+   {
+    "tanya": "Kapan semester genap dimulai?",
+    "jawab": "Semester genap dimulai pada bulan Februari.",
+    "benar": true
+   },
+   {
+    "tanya": "Berapa SKS yang boleh diambil jika IP saya 3,2?",
+    "jawab": "Dari contoh konteks dan informasi yang diberikan, kita perlu menemukan sks yang bisa diambil oleh mahasiswa dengan IP 3,2. Untuk itu, mari kita uraikan:\n\n1. Mahasiswa dengan IP 3,00 atau lebih dapat",
+    "benar": false
+   },
+   {
+    "tanya": "Berapa persen kehadiran minimal agar boleh ikut UAS?",
+    "jawab": "Persentase kehadiran yang perlu dipenuhi untuk boleh ikut UAS adalah 60%.",
+    "benar": false
+   },
+   {
+    "tanya": "Apa syarat lulus cum laude?",
+    "jawab": "Syarat untuk lulus cum laude adalah:\n\n1. Pujian (cum laude): IPK minimal 3,51 dan masa studi paling lama delapan semester.\n2. Skripsi: Lulus minimal 110 SKS dengan Indeks Prestasi Kum",
+    "benar": true
+   },
+   {
+    "tanya": "Berapa lama paling lama masa studi sarjana?",
+    "jawab": "Lama paling lama masa studi sarjana adalah 9 tahun.",
+    "benar": false
+   },
+   {
+    "tanya": "Apakah saat cuti harus bayar UKT?",
+    "jawab": "Informasi tidak tersedia dalam dokumen.",
+    "benar": false
+   },
+   {
+    "tanya": "Berapa kali maksimal boleh cuti?",
+    "jawab": "Dalam konteks yang diberikan, cuti akademik dapat diambil paling banyak dua semester selama masa studi, baik berturut-turut maupun tidak. Dengan demikian, cuti akademik maksimal bisa dilakukan sebanyak dua",
+    "benar": true
+   },
+   {
+    "tanya": "Berapa SKS total untuk lulus sarjana?",
+    "jawab": "Untuk mendapatkan sks yang lulus, kita perlu menghitung jumlah SKS yang diperlukan untuk setiap mata kuliah dan kemudian tambahnya ke sks yang diperlukan untuk sarjana.\n\nSkls yang diperlukan untuk sarj",
+    "benar": false
+   },
+   {
+    "tanya": "Kapan batas mengajukan keberatan nilai?",
+    "jawab": "Informasi tidak tersedia dalam dokumen.",
+    "benar": false
+   },
+   {
+    "tanya": "Nilai B setara angka mutu berapa?",
+    "jawab": "Angka mutu yang ditentukan oleh predikat \"B\" adalah 3,00.",
+    "benar": true
+   },
+   {
+    "tanya": "Berapa kali bimbingan skripsi minimal?",
+    "jawab": "Berdasarkan konteks yang diberikan:\n\n1. Bimbingan skripsi dilakukan minimal delapan kali.\n2. Skripsi merupakan mata kuliah wajib dengan bobot 6 SKS.\n3. Mahasiswa dapat mengambil skripsi apabila telah lulus",
+    "benar": true
+   },
+   {
+    "tanya": "Kapan naskah revisi harus diserahkan setelah sidang?",
+    "jawab": "Informasi tidak tersedia dalam dokumen.",
+    "benar": false
+   },
+   {
+    "tanya": "Bolehkah memakai ChatGPT untuk menulis skripsi?",
+    "jawab": "Informasi tidak tersedia dalam dokumen.",
+    "benar": false
+   },
+   {
+    "tanya": "Apa hukuman jika menjiplak tugas kuliah?",
+    "jawab": "Hukuman yang mungkin diberikan jika menjiplak tugas kuliah meliputi:\n\n1. Nilai E (Sanksi plagiarisme) - Ini adalah nilai yang lebih rendah dibandingkan dengan sanksi lainnya dan biasanya digunakan sebagai langkah pert",
+    "benar": true
+   },
+   {
+    "tanya": "Kapan wisuda diadakan?",
+    "jawab": "Wisuda ditandatangani pada bulan September.",
+    "benar": false
+   },
+   {
+    "tanya": "Berapa jumlah penguji pada sidang?",
+    "jawab": "Dari konteks yang diberikan, kita dapat menghitung jumlah penguji sebagai berikut:\n\n- Dua penguji (dosen pembimbing utama) bertugas untuk presentasi.\n- Tiga penguji lainnya bertugas untuk menjawab tanya jaw",
+    "benar": true
+   },
+   {
+    "tanya": "Berapa biaya UKT per semester?",
+    "jawab": "Informasi tidak tersedia dalam dokumen.",
+    "benar": true
+   },
+   {
+    "tanya": "Siapa nama rektor universitas ini?",
+    "jawab": "Dosen pembimbing utama minimal berjabatan fungsional Lektor.",
+    "benar": false
+   },
+   {
+    "tanya": "Jam berapa perpustakaan buka pada hari Sabtu?",
+    "jawab": "Dalam konteks yang diberikan, jam berapa perpustakaan buka pada hari Sabtu?\n\nJawaban: 16.00\n\nPenjelasan:\n\n1. Dalam konteks pertama (Wisuda), perpustakaan buka pada",
+    "benar": false
+   }
+  ]
+ }
+}

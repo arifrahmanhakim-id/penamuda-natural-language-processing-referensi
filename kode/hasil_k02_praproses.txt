@@ -1,0 +1,38 @@
+ Kualitas oke & harga murah 
+ <user>  tolong cek  <url>   kecewa 
+terjemah: Barangnya bagus  emoji_smiling_face_with_heart_eyes  emoji_smiling_face_with_heart_eyes  tapi kurirnya  emoji_face_with_steam_from_nose 
+buang   : Barangnya bagus    tapi kurirnya  
+pengirimannya lamaa bgt udh 2 minggu
+['pengiriman', 'lama', 'banget', 'sudah', 'belum', 'sampai']
+123
+['belum', 'tanpa', 'tidak']
+['sampai', 'tapi', 'bisa']
+pengiriman     -> kirim
+pelayanannya   -> layan
+mempermainkan  -> main
+keberhasilan   -> hasil
+penjual        -> jual
+perancang      -> ancang
+beruang        -> beruang
+menikmati      -> nikmat
+segini         -> gin
+'Barangnya BAGUS bgt!!! 😍😍 pengiriman jg cepet, mantap gan' 
+  -> 'barang bagus banget emoji_smiling_face_with_heart_eyes emoji_smiling_face_with_heart_eyes kirim cepat mantap juragan'
+'kecewa... barang tdk sesuai foto &amp; warnanya pudar 😡' 
+  -> 'kecewa barang tidak sesuai foto warna pudar emoji_enraged_face'
+'pengirimannya lamaaaa bgt, udh 2 minggu blm sampe' 
+  -> 'kirim lama banget minggu belum'
+Tersimpan: ulasan_bersih.csv, 19 ulasan
+menangis          Sastrawi: menang            perbaikan: tangis
+perancang         Sastrawi: ancang            perbaikan: rancang
+segini            Sastrawi: gin               perbaikan: segini
+diperjualbelikan  Sastrawi: diperjualbelikan  perbaikan: jual beli
+pengiriman        Sastrawi: kirim             perbaikan: kirim
+barang bagus tapi kirim lama
+kirim sangat lama namun barang baik
+                  tahap  ukuran_kosakata  reduksi_%
+0. mentah (split spasi)              116        0.0
+ 1. + bersihkan & lower               99       14.7
+ 2. + normalisasi slang               90       22.4
+   3. + stopword (aman)               79       31.9
+          4. + stemming               75       35.3

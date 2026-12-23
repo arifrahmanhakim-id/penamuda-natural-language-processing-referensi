@@ -1,0 +1,13 @@
+60 kalimat
+Indonesia    balok=1 BLEU=0.136 chrF=0.368 BP=0.76 8 dtk
+    I'm close to a hotel, I'm just walking, there's a lot of choices, a lot of food, a lot of space | Near the hotel I stayed in, reachable by foor, so many food choice here, the place is huge, and
+    That's right, he's watching the shop. | Yeah that's right, he's looking after the store now
+Indonesia    balok=4 BLEU=0.144 chrF=0.372 BP=0.81 26 dtk
+Banjar       balok=1 BLEU=0.027 chrF=0.211 BP=0.70 8 dtk
+Minangkabau  balok=1 BLEU=0.035 chrF=0.223 BP=0.68 8 dtk
+Jawa         balok=1 BLEU=0.036 chrF=0.203 BP=0.62 9 dtk
+    ♪ I'll throw my doppelganger ♪ ♪ my hotel doppelganger ♪ ♪ but diggawa mhaku, ing ing akeh tena | Near the hotel I stayed in, reachable by foor, so many food choice here, the place is huge, and
+    Yes, dechen is watching the shop. | Yeah that's right, he's looking after the store now
+Sunda        balok=1 BLEU=0.017 chrF=0.192 BP=0.58 9 dtk
+Aceh         balok=1 BLEU=0.012 chrF=0.188 BP=0.67 11 dtk
+Batak Toba   balok=1 BLEU=0.015 chrF=0.170 BP=0.63 10 dtk

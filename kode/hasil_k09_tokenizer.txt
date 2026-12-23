@@ -1,0 +1,9 @@
+
+
+
+BPE dilatih di SmSA   kosakata=  8000  token/kata=1.08
+    ['pelayanan', 'nya', 'mengecewakan', 'sekali']
+IndoBERT (WordPiece)  kosakata= 30521  token/kata=1.07
+    ['pelayanannya', 'mengecewakan', 'sekali']
+Qwen2.5 (BPE)         kosakata=151665  token/kata=1.69
+    ['p', 'elay', 'an', 'annya', 'Ġmen', 'ge', 'ce', 'w', 'akan', 'Ġsek', 'ali']

@@ -1,0 +1,6 @@
+Jumlah term: 17273
+sate   df= 176  awal=[93, 136, 155, 280, 296]
+ayam   df= 589  awal=[0, 17, 56, 75, 129]
+pedas  df= 237  awal=[260, 313, 346, 560, 586]
+Hasil: [1486, 5012] | sama dengan pemindaian: True
+Indeks: 226 mikrodetik | pemindaian: 130 milidetik

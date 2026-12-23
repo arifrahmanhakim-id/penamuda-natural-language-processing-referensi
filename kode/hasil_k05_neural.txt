@@ -1,0 +1,13 @@
+benih 0: NPMI = 0.157
+  1. n=1196 makanan tempat makan harga sini enak datang  (0.21; positive 69%)
+  2. n= 979 pelayanan pakai mahal kalau barang beli mau  (0.07; negative 50%)
+  3. n=1451 tempat pemandangan makanan bandung suasana malam nyaman  (0.22; positive 95%)
+  4. n=1044 indonesia jokowi cinta sama terima kasih pak  (0.17; positive 54%)
+  5. n=1323 jokowi presiden demokrat partai orang islam agama  (0.09; negative 63%)
+  6. n=1729 makanan restoran tempat enak makan menu bandung  (0.19; positive 97%)
+  7. n=1823 enak ayam goreng nasi makan rasanya makanan  (0.21; positive 90%)
+  8. n=1455 marah orang indosat aku sama kalau mau  (0.08; negative 90%)
+benih 1: NPMI = 0.156
+  kesepakatan dengan benih 0: ARI=0.96
+benih 2: NPMI = 0.155
+  kesepakatan dengan benih 0: ARI=0.98

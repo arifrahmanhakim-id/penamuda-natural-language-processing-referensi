@@ -1,0 +1,11 @@
+5598 kalimat | pola permukaan: 366 | pola sintaksis: 625 | keduanya: 328
+Hanya sintaksis:
+   ('Angka harapan', 'tahun') <- Angka harapan hidup adalah 73 , 4 tahun , yakni di bawah rerata Uni Eropa .
+   ('Lelaki', 'album') <- Lelaki dan Telaga adalah album solo Franky Sahilatua yang berisi tiga lagu baru 
+   ('Dewata Murni', 'chi') <- Penggabungan dari ketiga nya menghasilkan kembali nya ke Tao . Dewata Murni pert
+   ('Widodo Cahyono', 'pelatih') <- Widodo Cahyono Putro ( ) adalah seorang pelatih dan pemain sepak bola legendaris
+Berbeda hasil:
+   ('Kehadiran Injil Yohanes', 'untuk') ('Yesus', 'manusia')
+   ('Konferensi Lambeth', 'persidangan') ('Konferensi Lambeth', 'persidangan-persidangan')
+   ('SoundFont', 'suatu') ('SoundFont', 'format')
+Jenis tersering: [('desa', 125), ('kota', 22), ('kecamatan', 22), ('kelurahan', 21), ('pemain', 19), ('nama', 17), ('film', 11), ('komune', 9)]

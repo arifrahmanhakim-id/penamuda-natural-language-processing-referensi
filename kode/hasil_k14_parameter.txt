@@ -1,0 +1,20 @@
+BM25: MRR@5 menurut k1 (baris) dan b (kolom)
+k1\b   0.00  0.25  0.50  0.75  1.00
+0.5    0.850  0.850  0.850  0.850  0.850
+1.0    0.850  0.850  0.850  0.850  0.850
+1.5    0.850  0.850  0.850  0.850  0.850
+2.0    0.842  0.850  0.850  0.850  0.850
+
+Gabungan berbobot: alpha*padat + (1-alpha)*BM25
+  alpha=0.0  MRR@5=0.850
+  alpha=0.2  MRR@5=0.850
+  alpha=0.4  MRR@5=0.900
+  alpha=0.5  MRR@5=0.900
+  alpha=0.6  MRR@5=0.950
+  alpha=0.8  MRR@5=0.900
+  alpha=1.0  MRR@5=0.742
+RRF menurut k (skor seri dibiarkan / dokumen berskor 0 diabaikan):
+  k=1    MRR@5=0.917 / 0.850
+  k=10   MRR@5=0.892 / 0.825
+  k=60   MRR@5=0.854 / 0.812
+  k=200  MRR@5=0.842 / 0.800

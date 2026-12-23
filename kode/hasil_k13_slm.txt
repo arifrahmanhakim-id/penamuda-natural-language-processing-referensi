@@ -1,0 +1,12 @@
+Parameter: 494,032,768 | ukuran kosakata: 151,665 | konteks maks: 32,768 token
+  bobot FP32: 1.98 GB
+  bobot FP16: 0.99 GB
+  bobot INT8: 0.49 GB
+  bobot INT4: 0.25 GB
+
+[greedy, 5.8 token/dtk]
+Berdasarkan pengalaman dan pengetahuan saya, berdasarkan data yang ada, kemungkinan untuk naskah skripsi dengan kemiripan maksimal adalah 10-20 persen dari total naskah. Ini tergantung pada variasi
+T=0.2 benih=0: Pagi ini di kampus, kita sering melihat banyak pelajar yang bersekolah dan belajar di ruang kerja yang lu
+T=0.2 benih=1: Pagi ini di kampus, kita sering melihat banyak pelajar yang bersekolah dan belajar di ruang kerja atau sek
+T=1.2 benih=0: Pagi ini di kampus, kita sering melihat banyak penduduk dan berbagai aktivitas di tengah perkotaan. Ada p
+T=1.2 benih=1: Pagi ini di kampus, Anda siap untuk belajar dan bekerja secara maksimal! Jangan lupa melakukan pemantauan dan

@@ -1,0 +1,8 @@
+Lengkap                P=0.724 R=0.619 F1=0.668
+Tanpa kata             P=0.695 R=0.562 F1=0.622
+Tanpa awalan/akhiran   P=0.721 R=0.583 F1=0.645
+Tanpa kapital          P=0.745 R=0.539 F1=0.626
+Tanpa kata tetangga    P=0.711 R=0.570 F1=0.633
+Pernah dilihat         n=277  recall=0.794
+Belum pernah dilihat   n=411  recall=0.501
+{'batas': 80, 'jenis': 51, 'terlewat': 131, 'berlebih': 40}

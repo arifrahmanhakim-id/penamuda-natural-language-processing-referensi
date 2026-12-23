@@ -1,0 +1,8 @@
+sehat     {'status': 'siap', 'versi': '1.0.0'}
+sentimen  {'label': 'positive', 'peluang': 0.965, 'versi': '1.0.0'}
+sentimen  {'label': 'negative', 'peluang': 0.938, 'versi': '1.0.0'}
+kosong      -> 422
+spasi       -> 422
+panjang     -> 422
+salah kunci -> 422
+semua uji lolos

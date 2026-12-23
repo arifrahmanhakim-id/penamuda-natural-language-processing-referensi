@@ -1,0 +1,4 @@
+Dimensi embedding: 384
+Hidangannya sangat lezat   embedding=0.920  tfidf=0.000
+Makanannya tidak enak      embedding=0.477  tfidf=0.554
+Harga saham naik tajam     embedding=0.189  tfidf=0.000

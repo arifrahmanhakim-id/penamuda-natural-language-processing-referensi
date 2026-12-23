@@ -1,0 +1,25 @@
+Selang Wilson 95% untuk proporsi 0,60
+  n=20    [0.387; 0.781]  lebar=0.395
+  n=50    [0.462; 0.724]  lebar=0.262
+  n=100   [0.502; 0.691]  lebar=0.189
+  n=200   [0.531; 0.665]  lebar=0.135
+  n=500   [0.556; 0.642]  lebar=0.086
+  n=1000  [0.569; 0.630]  lebar=0.061
+
+Ketepatan pada 20 pertanyaan
+  A: 0.60  [0.39; 0.78]
+  B: 0.50  [0.30; 0.70]
+  C: 0.60  [0.39; 0.78]
+  D: 0.50  [0.30; 0.70]
+  E: 0.70  [0.48; 0.85]
+  F: 0.65  [0.43; 0.82]
+
+Membandingkan pasangan konfigurasi (McNemar eksak)
+  A vs E: hanya A=2, hanya E=4, p=0.69
+  D vs F: hanya D=0, hanya F=3, p=0.25
+  E vs F: hanya E=2, hanya F=1, p=1.00
+
+Ukuran data uji untuk membedakan:
+  0.60 dan 0.80: 79 pertanyaan
+  0.60 dan 0.70: 353 pertanyaan
+  0.60 dan 0.65: 1467 pertanyaan

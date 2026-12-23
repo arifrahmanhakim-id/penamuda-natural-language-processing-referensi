@@ -1,0 +1,13 @@
+== Qwen/Qwen2.5-0.5B-Instruct
+tanpa contoh: sah 9/10, benar: barang 5, jumlah 8, harga 7
+satu contoh: sah 10/10, benar: barang 5, jumlah 9, harga 8
+   ('Tolong kirim 3 buku tulis, harganya 5000 per buah.', 'kertas', 3, 5000)
+   ('Saya pesan dua kemeja putih seharga Rp120.000 satuannya.', 'kemeja', 2, 120000)
+   ('Order sepatu lari 1 pasang, 450rb.', 'sepatu', 1, 450)
+   ('Minta selusin telur, per butirnya 2.500 rupiah.', 'telur', 1, 2500)
+== Qwen/Qwen2.5-1.5B-Instruct
+tanpa contoh: sah 9/10, benar: barang 9, jumlah 8, harga 7
+satu contoh: sah 10/10, benar: barang 8, jumlah 10, harga 9
+   ('Mau beli kopi bubuk 5 bungkus ya, sebungkus 18 ribu.', 'bungkus kopi bubuk', 5, 18000)
+   ('Order sepatu lari 1 pasang, 450rb.', 'sepatu lari', 1, 45000)
+   ('Pesan 6 botol madu, Rp85.000 per botol.', 'botol madu', 6, 85000)

@@ -1,0 +1,8 @@
+20 terjawab, 20 di luar dokumen
+Kosinus: rerata terjawab=0.571 luar=0.358 AUC=0.893
+BM25: rerata terjawab=7.339 luar=2.690 AUC=0.948
+ambang 0.4: terjawab lolos=1.00 luar tertahan=0.50
+ambang 0.5: terjawab lolos=0.75 luar tertahan=0.75
+ambang 0.6: terjawab lolos=0.50 luar tertahan=1.00
+ambang 0.7: terjawab lolos=0.05 luar tertahan=1.00
+[('Bagaimana cara mendaftar unit kegiatan mahasiswa?', 0.57), ('Berapa biaya UKT per semester?', 0.54), ('Apa akreditasi program studi hukum?', 0.52)]

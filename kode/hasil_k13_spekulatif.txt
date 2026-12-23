@@ -1,0 +1,6 @@
+g=2 diterima=81% panggilan model besar=16 (biasa 40) keluaran sama=True
+g=4 diterima=52% panggilan model besar=14 (biasa 40) keluaran sama=True
+g=2 diterima=52% panggilan model besar=20 (biasa 40) keluaran sama=True
+g=4 diterima=48% panggilan model besar=14 (biasa 40) keluaran sama=True
+g=2 diterima=35% panggilan model besar=24 (biasa 40) keluaran sama=True
+g=4 diterima=26% panggilan model besar=20 (biasa 40) keluaran sama=True

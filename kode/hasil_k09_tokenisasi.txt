@@ -1,0 +1,3 @@
+Pengirimannya sangat lama  -> ['P', 'eng', 'irim', 'annya', 'Ġsangat', 'Ġl', 'ama']
+mempermainkannya           -> ['mem', 'per', 'main', 'k', 'annya']
+kucing                     -> ['k', 'ucing']

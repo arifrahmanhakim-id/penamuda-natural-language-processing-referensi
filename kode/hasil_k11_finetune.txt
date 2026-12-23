@@ -1,0 +1,12 @@
+kepala n=2000  epoch 1 loss=0.650 akurasi=0.832 F1=0.780 (8.6 mnt)
+kepala n=2000  epoch 2 loss=0.465 akurasi=0.846 F1=0.793 (16.3 mnt)
+  parameter dilatih: 2,307
+lora   n=2000  epoch 1 loss=0.472 akurasi=0.903 F1=0.873 (12.1 mnt)
+lora   n=2000  epoch 2 loss=0.190 akurasi=0.914 F1=0.880 (22.5 mnt)
+  parameter dilatih: 297,219
+penuh  n=500   epoch 1 loss=0.612 akurasi=0.863 F1=0.834 (4.2 mnt)
+penuh  n=500   epoch 2 loss=0.214 akurasi=0.899 F1=0.856 (8.5 mnt)
+  parameter dilatih: 124,443,651
+penuh  n=2000  epoch 1 loss=0.412 akurasi=0.915 F1=0.890 (12.0 mnt)
+penuh  n=2000  epoch 2 loss=0.122 akurasi=0.924 F1=0.896 (24.5 mnt)
+  parameter dilatih: 124,443,651

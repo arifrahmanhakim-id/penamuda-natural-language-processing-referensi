@@ -1,0 +1,2 @@
+{'Hit@k': 0.9, 'Ketepatan': 0.6, 'Kesetiaan angka': 0.8, 'Penolakan benar': '0/3', 'Rata-rata waktu (dtk)': 3.3919806241989137}
+F1 token contoh: 0.545

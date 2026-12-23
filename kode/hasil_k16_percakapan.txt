@@ -1,0 +1,16 @@
+== Pertanyaan lanjutan ==
+Apa adanya         peringkat bukti=2   | Apakah selama itu tetap membayar UKT?
+Digabung           peringkat bukti=4   | Berapa kali maksimal boleh mengambil cuti akademik? Apakah selama itu tetap memb
+Ditulis ulang SLM  peringkat bukti=7   | Berapa kali maksimal boleh mengambil cuti akademik?
+
+== Tembolok semantik ==
+maksud sama : [0.977 0.685 0.8   0.734]
+maksud beda : [0.636 0.859 0.738 0.888]
+ambang 0.70: tepat pakai=3/4  salah pakai=3/4
+ambang 0.80: tepat pakai=1/4  salah pakai=2/4
+ambang 0.90: tepat pakai=1/4  salah pakai=0/4
+ambang 0.95: tepat pakai=1/4  salah pakai=0/4
+
+== Sitasi otomatis ==
+Durasi sidang skripsi 90 menit.  -> [1] 0.86  Durasi sidang skripsi adalah 90 menit, t...
+Biaya parkir 5 ribu rupiah.      -> [1] 0.05  Durasi sidang skripsi adalah 90 menit, t...

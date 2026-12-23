@@ -1,0 +1,4 @@
+6720 kalimat latih, 840 uji, 26 kelas kata
+Tag tersering  akurasi=0.925  kata baru=0.215 (1253 token)
+HMM + Viterbi  akurasi=0.957  kata baru=0.706 (1253 token)
+[('ibu', 'NNO'), ('membeli', 'VBT'), ('tiga', 'NUM'), ('ekor', 'NNO'), ('ayam', 'NNP'), ('di', 'PPO'), ('pasar', 'NNO'), ('.', 'SYM')]

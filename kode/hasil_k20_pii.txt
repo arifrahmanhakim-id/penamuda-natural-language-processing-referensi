@@ -1,0 +1,7 @@
+Hubungi saya di <TELEPON> atau <EMAIL> ya {'EMAIL': 1, 'TELEPON': 1}
+NIK <NIK> atas nama Siti, telepon <TELEPON> {'NIK': 1, 'TELEPON': 1}
+Bayar pakai kartu <KARTU> gagal terus {'KARTU': 1}
+Pesanan 081234 belum sampai sejak tanggal 12 {}
+Nomor saya nol delapan satu dua, sisanya lewat pesan pribadi {}
+Rumah saya di Jalan Melati nomor 5, depan masjid {}
+Temuan pada 11.000 ulasan SmSA: {'NIK': 3, 'TELEPON': 12}

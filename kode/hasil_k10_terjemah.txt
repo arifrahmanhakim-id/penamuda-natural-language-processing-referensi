@@ -1,0 +1,14 @@
+balok=1: BLEU=0.659 BP=0.952 p=[0.82, 0.709, 0.653, 0.605] waktu=4.5 dtk
+   [ -2.07] I was reading a book in the library.
+   [ -4.51] The price of rice rose because of the long dry season.
+   [ -5.27] The kid was in the rain after school.
+   [ -4.61] Meeting's adjourned until next Monday.
+   [ -6.47] Mom's cooking lace for guests from out of town.
+   [ -3.24] The government will build a new hospital in this village.
+balok=5: BLEU=0.660 BP=0.936 p=[0.833, 0.722, 0.667, 0.619] waktu=5.0 dtk
+   [ -2.07] I was reading a book in the library.
+   [ -4.51] The price of rice rose because of the long dry season.
+   [ -5.27] The kid was in the rain after school.
+   [ -3.73] Meeting is adjourned until next Monday.
+   [ -6.52] Mom's cooking laces for guests from out of town.
+   [ -3.24] The government will build a new hospital in this village.

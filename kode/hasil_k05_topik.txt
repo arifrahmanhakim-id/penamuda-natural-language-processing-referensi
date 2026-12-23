@@ -1,0 +1,28 @@
+Matriks: (11000, 1374)
+Ragam terjelaskan 100 komponen: 28.3%
+k= 4  inersia=9405  siluet=0.024
+k= 6  inersia=9222  siluet=0.025
+k= 8  inersia=9012  siluet=0.034
+k=10  inersia=8835  siluet=0.041
+k=15  inersia=8535  siluet=0.045
+k=20  inersia=8229  siluet=0.056
+
+LDA: koherensi NPMI rata-rata = 0.147
+  1. enak ayam goreng nasi rasanya makan rasa  (0.21)
+  2. sini makan tempat kalau enak datang buat  (0.17)
+  3. orang sama kalau aku jadi mau indonesia  (0.07)
+  4. tempat makanan pemandangan malam suasana bandung bagus  (0.22)
+  5. pelayanan restoran makanan ramah bandung enak satu  (0.16)
+  6. jalan tempat bandung lokasi cukup parkir banyak  (0.19)
+  7. makanan harga menu enak makan rasa tempat  (0.21)
+  8. jakarta partai demokrat barang tahun kecewa baru  (-0.05)
+
+NMF: koherensi NPMI rata-rata = 0.202
+  1. pemandangan bagus malam hari suasana pelayanan makanan  (0.23)
+  2. orang kalau jadi apa mau sih sama  (0.12)
+  3. ayam goreng nasi enak makan rasanya sambal  (0.25)
+  4. harga mahal cukup rasa enak makanan lumayan  (0.23)
+  5. jokowi suka pak presiden indonesia prabowo pilih  (0.20)
+  6. menu bandung restoran banyak satu jalan salah  (0.19)
+  7. marah indosat sama mau gue aku bikin  (0.20)
+  8. tempat nyaman enak teman makanan buat makan  (0.20)

@@ -1,0 +1,14 @@
+== Qwen/Qwen2.5-0.5B-Instruct
+0 contoh, mentah    akurasi=0.633 F1=0.563 tebakan=[58, 54, 8] 1.23 dtk
+0 contoh, kalibrasi akurasi=0.583 F1=0.503 tebakan=[33, 83, 4] 1.23 dtk
+3 contoh, mentah    akurasi=0.550 F1=0.558 tebakan=[32, 41, 47] 2.24 dtk
+3 contoh, kalibrasi akurasi=0.350 F1=0.212 tebakan=[114, 6, 0] 2.24 dtk
+9 contoh, mentah    akurasi=0.642 F1=0.650 tebakan=[32, 30, 58] 4.55 dtk
+9 contoh, kalibrasi akurasi=0.350 F1=0.201 tebakan=[118, 2, 0] 4.55 dtk
+== Qwen/Qwen2.5-1.5B-Instruct
+0 contoh, mentah    akurasi=0.642 F1=0.533 tebakan=[72, 46, 2] 2.90 dtk
+0 contoh, kalibrasi akurasi=0.617 F1=0.504 tebakan=[79, 41, 0] 2.90 dtk
+3 contoh, mentah    akurasi=0.675 F1=0.555 tebakan=[53, 66, 1] 8.45 dtk
+3 contoh, kalibrasi akurasi=0.725 F1=0.709 tebakan=[53, 40, 27] 8.46 dtk
+9 contoh, mentah    akurasi=0.667 F1=0.549 tebakan=[64, 54, 2] 17.81 dtk
+9 contoh, kalibrasi akurasi=0.742 F1=0.727 tebakan=[51, 42, 27] 17.81 dtk

@@ -1,0 +1,9 @@
+V = 7
+MLE
+  saya suka nasi  P = 0.4444   perplexity = 1.225
+  dia suka teh    P = 0.1111   perplexity = 1.732
+  dia suka kopi   P = 0.0000   perplexity = inf
+Laplace
+  saya suka nasi  P = 0.0100   perplexity = 3.162
+  dia suka teh    P = 0.0025   perplexity = 4.472
+  dia suka kopi   P = 0.0007   perplexity = 6.117

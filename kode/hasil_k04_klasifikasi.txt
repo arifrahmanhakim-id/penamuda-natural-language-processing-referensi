@@ -1,0 +1,5 @@
+Naive Bayes            akurasi=0.822  F1-makro=0.693
+Regresi Logistik       akurasi=0.883  F1-makro=0.833
+SVM Linear             akurasi=0.893  F1-makro=0.853
+Regresi Logistik (bb)  akurasi=0.876  F1-makro=0.841
+SVM Linear (bb)        akurasi=0.897  F1-makro=0.864

@@ -1,0 +1,21 @@
+negative  tidak enak (3.2), tidak suka (2.7), kecewa (2.6), saja (2.5), kurang (2.4), macet (2.2), tidak nyaman (2.1), mahal (2.1)
+neutral   demokrat (2.1), baik terima (1.5), minimal (1.5), resi (1.5), saya ada (1.4), indomie (1.4), rp (1.4), pilkada (1.4)
+positive  enak (3.6), tidak kecewa (2.6), tempat (2.2), tidak menyesal (2.2), tidak marah (2.0), bagus (1.9), kebaikan (1.9), tidak kesal (1.8)
+
+Salah: 130 dari 1260
+Semua                n= 1260  galat=10.3%
+Panjang <= 10 kata   n=  187  galat=20.9%
+Panjang > 30 kata    n=  568  galat=8.3%
+Memuat negasi        n=  470  galat=11.9%
+Memuat 'tapi' dsb.   n=  264  galat=12.1%
+
+Salah dengan jarak keputusan terbesar:
+  neutral -> negative (2.96): makanya saya minta bukti valid kebenaran nya apa iya harga bbm yang dijual pemerintah er
+  negative -> positive (2.38): tidak cinta
+  positive -> negative (2.18): otak kita itu canggih banget lo
+  negative -> positive (1.88): padanan ayam dan keju cair cukup enak , karena memberi rasa kenyang , untuk hot chicken 
+
+tidak enak -> negative
+  tidak enak         +2.804
+  enak               -1.043
+  tidak              +0.442

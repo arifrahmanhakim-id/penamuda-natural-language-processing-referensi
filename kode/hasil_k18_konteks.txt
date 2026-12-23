@@ -1,0 +1,7 @@
+Hibrida k=1          Hit=0.80 tepat=0.70 token=57 waktu=2.1 dtk
+Hibrida k=3          Hit=0.90 tepat=0.60 token=121 waktu=2.4 dtk
+Hibrida k=5          Hit=0.95 tepat=0.75 token=191 waktu=2.8 dtk
+Hibrida k=10         Hit=0.95 tepat=0.70 token=354 waktu=4.3 dtk
+Orakel, 0 pengecoh   Hit=1.00 tepat=0.70 token=58 waktu=1.9 dtk
+Orakel, 2 pengecoh   Hit=1.00 tepat=0.60 token=122 waktu=2.1 dtk
+Orakel, 4 pengecoh   Hit=1.00 tepat=0.75 token=192 waktu=2.7 dtk

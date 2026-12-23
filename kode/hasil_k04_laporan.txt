@@ -1,0 +1,19 @@
+              precision    recall  f1-score   support
+
+    negative      0.853     0.881     0.866       394
+     neutral      0.839     0.756     0.795       131
+    positive      0.931     0.931     0.931       735
+
+    accuracy                          0.897      1260
+   macro avg      0.874     0.856     0.864      1260
+weighted avg      0.897     0.897     0.896      1260
+
+[[347   8  39]
+ [ 20  99  12]
+ [ 40  11 684]]
+negative : tidak enak, tidak suka, kecewa, saja, kurang, macet
+neutral  : demokrat, baik terima, minimal, resi, saya ada, indomie
+positive : enak, tidak kecewa, tempat, tidak menyesal, tidak marah, bagus
+positive  <- pelayanannya ramah dan makanannya enak
+negative  <- makanannya tidak enak dan mahal
+neutral   <- saya makan siang di warung itu kemarin

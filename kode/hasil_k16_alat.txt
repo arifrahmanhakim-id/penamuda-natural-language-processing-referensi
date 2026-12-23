@@ -1,0 +1,18 @@
+== Qwen/Qwen2.5-1.5B-Instruct
+  ok  Berapa lama sidang skripsi?   -> cari_dokumen(lama sidang skripsi) 
+  ok  Berapa 24 ditambah 18?        -> hitung(24+18) = 42
+  SALAH Terima kasih banyak ya!       -> None(Sama-sama, terima kasi) 
+  ok  Kapan wisuda diadakan?        -> cari_dokumen(wisuda) 
+  ok  Hitung 144 dikurangi 110      -> hitung(144-110) = 34
+  ok  Selamat pagi                  -> tidak_ada() 
+  ok  Berapa kali boleh cuti kuliah -> cari_dokumen(syarat cuti) 
+  ok  Berapa hasil 3,5 dikali 20?   -> hitung(3.5*20) = 70.0
+  ok  Apa sanksi plagiarisme?       -> cari_dokumen(sanksi plagiarisme) 
+  ok  Berapa (90 + 30) dibagi 4?    -> hitung((90+30)/4) = 30.0
+  SALAH Kamu siapa?                   -> None(Saya adalah asisten AI) 
+  ok  Berapa minimal SKS untuk skri -> cari_dokumen(minimal SKS skripsi) 
+  ok  Jika 8 bimbingan dibagi 4 bul -> hitung(8/4) = 2.0
+  ok  Sampai jumpa lagi             -> tidak_ada() 
+  ok  Berapa persen kehadiran minim -> cari_dokumen(kehadiran minimal uas) 
+  ok  Kurang berapa SKS dari 144 ka -> hitung(144-96) = 48
+format sah 14/16, alat tepat 14/16, hasil hitung tepat 6/6, 12.4 dtk

@@ -1,0 +1,5 @@
+T=1   norma=1.75e+00
+T=5   norma=4.67e-02
+T=10  norma=8.10e-04
+T=20  norma=6.32e-07
+T=50  norma=1.96e-17

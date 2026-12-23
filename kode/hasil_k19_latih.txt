@@ -1,0 +1,9 @@
+{
+ "nama": "sentimen-smsa",
+ "versi": "1.0.0",
+ "data_latih": "50f38ceed9b3",
+ "python": "3.12.2",
+ "scikit-learn": "1.6.1",
+ "akurasi": 0.892,
+ "f1_makro": 0.857
+}

@@ -1,0 +1,20 @@
+6000 kalimat latih, 4800 kalimat uji, 12 bahasa
+Kata       akurasi=0.994
+Huruf 1-3  akurasi=0.978
+Huruf 1-5  akurasi=0.992
+ 1 kata pertama: akurasi=0.613
+ 2 kata pertama: akurasi=0.788
+ 3 kata pertama: akurasi=0.866
+ 5 kata pertama: akurasi=0.945
+10 kata pertama: akurasi=0.989
+Banjar dikira Indonesia: 9
+Madura dikira Indonesia: 3
+Bali dikira Indonesia: 2
+Sunda dikira Indonesia: 2
+Minangkabau dikira Banjar: 2
+Indonesia dikira Banjar: 2
+{'Indonesia': 0.992, 'Jawa': 0.995, 'Sunda': 0.99, 'Minangkabau': 0.99, 'Banjar': 0.972, 'Bali': 0.995, 'Aceh': 0.995, 'Madura': 0.99, 'Ngaju': 0.992, 'Bugis': 0.998, 'Batak Toba': 0.998, 'Inggris': 0.998}
+Filmnya bagus banget, recommended pokoknya -> [('Indonesia', 0.9), ('Inggris', 0.08)]
+Aku wis mangan nang omah -> [('Jawa', 1.0), ('Ngaju', 0.0)]
+Abdi bade ka pasar -> [('Sunda', 1.0), ('Banjar', 0.0)]
+Meeting besok di-reschedule ya, please confirm -> [('Inggris', 0.99), ('Indonesia', 0.0)]

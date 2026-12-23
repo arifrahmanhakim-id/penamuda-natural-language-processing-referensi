@@ -1,0 +1,14 @@
+[[ 0.     1.     0.     1.   ]
+ [ 0.841  0.54   0.01   1.   ]
+ [ 0.909 -0.416  0.02   1.   ]]
+kosinus posisi 20 dengan 20,21,25,40,80: [1.    0.973 0.74  0.615 0.488]
+selisih terbesar setelah pengacakan: 2.4e-07
+dengan posisi: 2.05
+embedding    38,796,288  31.2%
+attention    28,366,848  22.8%
+umpan maju   56,687,616  45.6%
+pooler          590,592  0.5%
+jumlah      124,441,344
+0.989  kucing itu mengejar anjing
+0.955  anjing itu memburu kucing
+0.330  harga saham turun tajam

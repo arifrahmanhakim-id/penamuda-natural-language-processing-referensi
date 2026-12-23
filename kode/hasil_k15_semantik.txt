@@ -1,0 +1,5 @@
+Kemiripan rata-rata, dalam bab : 0.457
+Kemiripan rata-rata, batas bab : 0.372
+persentil 15: ambang=0.261 potongan=10 presisi=0.22 recall=0.25
+persentil 25: ambang=0.336 potongan=15 presisi=0.14 recall=0.25
+persentil 40: ambang=0.392 potongan=23 presisi=0.14 recall=0.38

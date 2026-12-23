@@ -1,0 +1,8 @@
+Kosakata: 8688 | jenis bigram: 128669 | jenis trigram: 250712
+Trigram uji yang belum pernah dilihat: 67.0%
+Unigram            latih=  724.7  uji=  669.0
+Bigram Laplace     latih=  990.4  uji= 1264.4
+Trigram Laplace    latih= 2834.8  uji= 4849.6
+Interpolasi 1-2-3  latih=   12.6  uji=  260.4
+Bigram Kneser-Ney  latih=   83.5  uji=  223.2
+Sering vs bebas menyambung: [('bandung', 1723, 220), ('murah', 443, 90)]

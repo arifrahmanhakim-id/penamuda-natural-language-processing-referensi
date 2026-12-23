@@ -1,0 +1,6 @@
+== Qwen/Qwen2.5-0.5B-Instruct
+tunggal: jawaban benar diterima 14/20, jawaban salah ditolak 10/20
+berpasangan: benar di posisi A 20/20, di posisi B 12/20, benar pada kedua urutan 12/20
+== Qwen/Qwen2.5-1.5B-Instruct
+tunggal: jawaban benar diterima 19/20, jawaban salah ditolak 18/20
+berpasangan: benar di posisi A 0/20, di posisi B 20/20, benar pada kedua urutan 0/20

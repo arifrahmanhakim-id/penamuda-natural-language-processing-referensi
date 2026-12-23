@@ -1,0 +1,2 @@
+n-gram (1, 1): 11000 dokumen x 17241 fitur, nilai tak-nol 269079, kepadatan 0.1419%
+n-gram (1, 2): 11000 dokumen x 152760 fitur, nilai tak-nol 573321, kepadatan 0.0341%

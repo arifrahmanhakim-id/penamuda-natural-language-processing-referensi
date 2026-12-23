@@ -1,0 +1,8 @@
+bagian kelas data latih: {'positive': 0.583, 'negative': 0.312, 'neutral': 0.104}
+Selalu positif         akurasi=0.583  negative=0.000  neutral=0.000  positive=0.737  makro=0.246
+Naive Bayes            akurasi=0.822  negative=0.769  neutral=0.419  positive=0.891  makro=0.693
+   netral: presisi=0.972 recall=0.267
+Regresi Logistik       akurasi=0.883  negative=0.851  neutral=0.727  positive=0.922  makro=0.833
+SVM Linear             akurasi=0.893  negative=0.865  neutral=0.765  positive=0.929  makro=0.853
+Regresi Logistik (bb)  akurasi=0.876  negative=0.848  neutral=0.757  positive=0.916  makro=0.841
+SVM Linear (bb)        akurasi=0.897  negative=0.866  neutral=0.795  positive=0.931  makro=0.864

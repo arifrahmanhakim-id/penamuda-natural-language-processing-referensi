@@ -1,0 +1,8 @@
+Panjang dokumen: 5877 karakter
+Chunk karakter (300/50): 24 | Chunk kalimat (<=300): 24
+
+Contoh chunk karakter ke-4:
+ u sebelum perkuliahan dimulai. Mahasiswa yang tidak melakukan registrasi administrasi dinyatakan berstatus tidak aktif pada semester tersebut. Pengisian Kartu Rencana Studi (KRS) dilakukan secara daring melalui portal akademik setelah registrasi administrasi selesai. Beban studi semester pertama dan
+
+Contoh chunk kalimat ke-4:
+ REGISTRASI DAN BEBAN STUDI Mahasiswa wajib melakukan registrasi administrasi dengan membayar Uang Kuliah Tunggal (UKT) paling lambat dua minggu sebelum perkuliahan dimulai. Mahasiswa yang tidak melakukan registrasi administrasi dinyatakan berstatus tidak aktif pada semester tersebut.

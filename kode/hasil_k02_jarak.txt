@@ -1,0 +1,9 @@
+jarak(cepet, cepat) = 1
+jarak(bgus, bagus)  = 1
+jarak(makan, minum) = 4
+Ukuran kamus: 767
+pelayana   [('pelayanan', 1, 856), ('pelayan', 1, 280)]
+makanana   [('makanan', 1, 3587)]
+enk        [('enak', 1, 3721), ('ini', 2, 3540), ('menu', 2, 1749)]
+restorant  [('restoran', 1, 1300)]
+tmpat      [('tempat', 1, 3550), ('tepat', 1, 120), ('dapat', 2, 426)]

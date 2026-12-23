@@ -1,0 +1,39 @@
+# Pustaka untuk menjalankan kode dan notebook buku
+# "Pemrosesan Bahasa Alami: Dari Prapemrosesan Teks hingga Retrieval-Augmented Generation"
+# Diuji dengan Python 3.12. Versi yang dipin adalah versi yang menghasilkan keluaran di buku.
+
+numpy==1.26.4
+pandas>=2.0
+scipy>=1.11
+scikit-learn==1.6.1
+matplotlib>=3.8
+requests>=2.31
+
+torch==2.2.2
+transformers==4.46.3
+tokenizers==0.20.3
+sentence-transformers==3.3.1
+faiss-cpu==1.8.0
+rank_bm25==0.2.2
+gensim==4.3.3
+
+Sastrawi==1.0.1
+emoji==2.16.0
+
+# untuk membuka notebook di komputer sendiri
+jupyterlab>=4.0
+ipykernel>=6.0
+
+# pelabelan urutan dan penerjemahan (Bab 6 dan 10)
+sklearn-crfsuite==0.5.0
+sentencepiece==0.2.2
+sacremoses==0.2.0
+
+# penyebaran layanan (Bab 19)
+fastapi==0.168.4
+uvicorn==0.58.0
+httpx==0.29.0
+pydantic==2.14.4
+joblib==1.6.0
+onnx==1.17.0
+onnxruntime==1.19.2

@@ -1,0 +1,9 @@
+Panjang setelah spasi dinormalkan: 5867
+Strategi                 n_chunk rata2 kar   MRR@5  Hit@3
+Karakter 150/0                40       147   0.639   0.70
+Karakter 150/30               49       149   0.627   0.70
+Karakter 300/0                20       293   0.706   0.85
+Karakter 300/50               24       292   0.850   0.90
+Karakter 600/100              12       581   0.810   0.95
+Kalimat utuh <=300            24       244   0.812   0.95
+Per kalimat                   56        99   0.854   0.90

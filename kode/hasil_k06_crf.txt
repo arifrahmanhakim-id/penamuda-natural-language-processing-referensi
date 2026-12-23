@@ -1,0 +1,17 @@
+{'train': (1672, 5321), 'valid': (209, 662), 'test': (209, 688)}
+
+Tanpa konteks: akurasi token = 0.907
+  ORGANISATION  P=0.578 R=0.387 F1=0.464
+  PERSON        P=0.727 R=0.580 F1=0.645
+  PLACE         P=0.739 R=0.627 F1=0.679
+  MIKRO         P=0.711 R=0.570 F1=0.633
+
+Dengan konteks: akurasi token = 0.917
+  ORGANISATION  P=0.560 R=0.379 F1=0.452
+  PERSON        P=0.703 R=0.652 F1=0.677
+  PLACE         P=0.782 R=0.683 F1=0.729
+  MIKRO         P=0.724 R=0.619 F1=0.668
+
+Transisi terkuat: [('O', 'O', 6.5), ('B-PERSON', 'I-PERSON', 6.3), ('I-PLACE', 'I-PLACE', 6.1), ('B-PLACE', 'I-PLACE', 5.9)]
+Transisi terlemah: [('I-PERSON', 'B-PLACE', -0.3), ('I-ORGANISATION', 'B-PERSON', -0.5), ('B-PERSON', 'B-PLACE', -1.1)]
+['O', 'B-PERSON', 'I-PERSON', 'O', 'O', 'O', 'O', 'B-PLACE', 'I-PLACE', 'O']

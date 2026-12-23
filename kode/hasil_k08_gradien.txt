@@ -1,0 +1,11 @@
+RNN   T=2:9.1e-01 T=5:1.2e-01 T=10:4.9e-03 T=20:4.5e-06 T=50:2.7e-13
+GRU   T=2:5.7e-01 T=5:1.0e-01 T=10:9.8e-03 T=20:6.5e-05 T=50:1.5e-10
+LSTM  T=2:4.0e-01 T=5:1.7e-01 T=10:4.9e-02 T=20:7.7e-03 T=50:3.9e-05
+n=1 (riwayat dengan satu lanjutan: 0%)
+   tidak rasa lagi sama : bandung yang leunca dari nya kedutaan restoran daftar pelayanan bumbu
+n=2 (riwayat dengan satu lanjutan: 53%)
+   restoran dan di area non seafood , siang , tapi sejak dulu kamu mengunjungi lokasi
+n=3 (riwayat dengan satu lanjutan: 76%)
+   restoran yang sudah besar ya .
+n=4 (riwayat dengan satu lanjutan: 90%)
+   restoran yang dilengkapi fasilitas hotel , penginapan , taman bermain anak , juga taman yang

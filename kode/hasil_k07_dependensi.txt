@@ -1,0 +1,11 @@
+4482 kalimat latih (98.0% proyektif), 557 uji
+188,732 keadaan, 248,495 ciri, 54 aksi, 71 dtk
+Induk = kata kiri  UAS=0.296  LAS=0.041
+Arc-standard       UAS=0.829  LAS=0.779
+UAS menurut jarak: {0: 0.777, 1: 0.956, 2: 0.821, 3: 0.728, 4: 0.644, 5: 0.494, 6: 0.447, 7: 0.336}
+  Saya     <-nsubj- membeli
+  membeli  <-root- AKAR
+  buku     <-obj- membeli
+  di       <-case- toko
+  toko     <-nmod- buku
+  itu      <-det- toko

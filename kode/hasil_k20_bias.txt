@@ -1,0 +1,16 @@
+bandung   P(positif)=0.281  muncul di 1471 ulasan latih
+padang    P(positif)=0.187  muncul di 62 ulasan latih
+madura    P(positif)=0.177  muncul di 3 ulasan latih
+surabaya  P(positif)=0.167  muncul di 33 ulasan latih
+medan     P(positif)=0.160  muncul di 16 ulasan latih
+bali      P(positif)=0.158  muncul di 47 ulasan latih
+aceh      P(positif)=0.155  muncul di 19 ulasan latih
+jakarta   P(positif)=0.155  muncul di 183 ulasan latih
+jawa      P(positif)=0.136  muncul di 123 ulasan latih
+papua     P(positif)=0.124  muncul di 36 ulasan latih
+Rentang antar-kelompok: 0.157
+
+PSI terhadap 630 ulasan acuan
+  ulasan sejenis          : 0.028
+  hanya negatif dan netral: 2.286
+  kalimat berita          : 2.979

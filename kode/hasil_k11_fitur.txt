@@ -1,0 +1,3 @@
+Penyandian 3.260 ulasan: 333 dtk
+Rata-rata token  akurasi=0.890  F1-makro=0.860
+Vektor [CLS]     akurasi=0.879  F1-makro=0.845

@@ -1,0 +1,8 @@
+Jumlah karakter: 1988677
+Seragam (27 simbol): 4.755 bit
+H(huruf | 0 huruf sebelumnya) = 3.978 bit
+H(huruf | 1 huruf sebelumnya) = 3.131 bit
+H(huruf | 2 huruf sebelumnya) = 2.659 bit
+H(huruf | 3 huruf sebelumnya) = 2.071 bit
+H(huruf | 4 huruf sebelumnya) = 1.618 bit
+Tersering: [('a', 0.176), (' ', 0.159), ('n', 0.091), ('i', 0.06), ('e', 0.058), ('k', 0.043)]

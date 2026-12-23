@@ -1,0 +1,5 @@
+Ukuran kosakata: 8844 | parameter: 632963
+epoch 1: loss=0.5869  akurasi uji=0.824  F1-makro=0.771  (7 dtk)
+epoch 2: loss=0.3583  akurasi uji=0.856  F1-makro=0.817  (10 dtk)
+epoch 3: loss=0.2528  akurasi uji=0.870  F1-makro=0.832  (10 dtk)
+epoch 4: loss=0.1841  akurasi uji=0.863  F1-makro=0.831  (10 dtk)

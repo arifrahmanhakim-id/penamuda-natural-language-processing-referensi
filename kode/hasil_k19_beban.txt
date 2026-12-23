@@ -1,0 +1,7 @@
+klien= 1  laju=   184/dtk  p50=4.9 p95=6.2 p99=7.4 md  L=1.0
+klien= 1  laju=   197/dtk  p50=4.9 p95=5.9 p99=7.2 md  L=1.0
+klien= 2  laju=   271/dtk  p50=7.1 p95=8.9 p99=10.5 md  L=2.0
+klien= 4  laju=   311/dtk  p50=12.2 p95=18.2 p99=22.6 md  L=4.0
+klien= 8  laju=   328/dtk  p50=21.8 p95=43.2 p99=60.6 md  L=8.0
+klien=16  laju=   163/dtk  p50=43.9 p95=76.0 p99=2970.7 md  L=15.9
+klien=32  laju=   136/dtk  p50=117.6 p95=798.6 p99=1383.3 md  L=31.7

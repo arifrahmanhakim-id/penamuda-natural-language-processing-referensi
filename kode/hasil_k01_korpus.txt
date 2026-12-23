@@ -1,0 +1,15 @@
+Token (N): 5318
+Tipe  (V): 1440
+TTR      : 0.271
+ 1. bahasa     391
+ 2. indonesia  186
+ 3. yang       164
+ 4. dan        153
+ 5. di         110
+ 6. melayu     106
+ 7. kata       98
+ 8. dari       85
+ 9. pada       72
+10. dalam      66
+N = 19 | V = 12 | TTR = 0.632
+[('bahasa', 5), ('indonesia', 3), ('melayu', 2), ('adalah', 1), ('resmi', 1)]

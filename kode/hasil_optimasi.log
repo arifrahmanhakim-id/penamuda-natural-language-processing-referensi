@@ -1,0 +1,4 @@
+A. Dasar (hibrida, k=3) {'Hit@k': 0.9, 'Ketepatan': 0.6, 'Kesetiaan angka': 0.8, 'Penolakan benar': '0/3', 'Rata-rata waktu (dtk)': 3.871}
+B. A + prompt baru {'Hit@k': 0.9, 'Ketepatan': 0.5, 'Kesetiaan angka': 0.65, 'Penolakan benar': '0/3', 'Rata-rata waktu (dtk)': 10.765}
+C. B + perluasan kueri {'Hit@k': 1.0, 'Ketepatan': 0.6, 'Kesetiaan angka': 0.75, 'Penolakan benar': '0/3', 'Rata-rata waktu (dtk)': 12.53}
+D. C + rerank (10 -> 3) {'Hit@k': 1.0, 'Ketepatan': 0.5, 'Kesetiaan angka': 0.7, 'Penolakan benar': '1/3', 'Rata-rata waktu (dtk)': 8.485}

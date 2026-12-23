@@ -1,0 +1,18 @@
+Uji          huruf(id) emb(id)  emb(bahasa sendiri)  emb(12)  huruf(sendiri)
+Indonesia    0.769  0.841  0.841  0.777  0.769
+Jawa         0.652  0.558  0.736  0.671  0.773
+Sunda        0.584  0.369  0.652  0.647  0.753
+Minangkabau  0.701  0.568  0.688  0.683  0.784
+Banjar       0.701  0.604  0.677  0.655  0.799
+Bali         0.599  0.493  0.643  0.629  0.762
+Aceh         0.604  0.361  0.671  0.652  0.803
+Madura       0.643  0.396  0.629  0.666  0.781
+Ngaju        0.584  0.511  0.634  0.626  0.757
+Bugis        0.397  0.221  0.644  0.576  0.774
+Batak Toba   0.400  0.286  0.606  0.585  0.761
+Inggris      0.147  0.825  0.839  0.771  0.779
+rata-rata tanpa Inggris: [0.603 0.473 0.675 0.652 0.774]
+kosinus kalimat sejajar Indonesia-Jawa: 0.589
+kosinus kalimat sejajar Indonesia-Banjar: 0.685
+kosinus kalimat sejajar Indonesia-Bugis: 0.371
+kosinus kalimat sejajar Indonesia-Inggris: 0.768

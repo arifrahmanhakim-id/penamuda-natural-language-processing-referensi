@@ -1,0 +1,13 @@
+Kosakata: ['anjing' 'bermain' 'daging' 'dan' 'ikan' 'kucing' 'makan']
+IDF     : [1.288 1.693 1.693 1.693 1.693 1.288 1.288]
+Matriks TF-IDF:
+ [[0.    0.    0.    0.    0.681 0.518 0.518]
+ [0.518 0.    0.681 0.    0.    0.    0.518]
+ [0.428 0.563 0.    0.563 0.    0.428 0.   ]]
+Kemiripan kosinus antardokumen:
+ [[1.    0.268 0.222]
+ [0.268 1.    0.222]
+ [0.222 0.222 1.   ]]
+0.732  kucing makan ikan
+0.366  anjing makan daging
+0.303  kucing dan anjing bermain

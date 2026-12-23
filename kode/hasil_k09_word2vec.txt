@@ -1,0 +1,6 @@
+Ukuran kosakata: 4316
+enak      : sedap (0.78), ciamik (0.77), bangetlah (0.76), komplet (0.76), yummy (0.75)
+mahal     : menguras (0.73), kemahalan (0.71), segitu (0.70), sekelas (0.70), sebandinglah (0.69)
+pelayanan : servis (0.71), pelayana (0.67), ramah (0.67), layanan (0.66), isna (0.66)
+sim(enak, lezat) = 0.701
+sim(enak, mahal) = 0.506

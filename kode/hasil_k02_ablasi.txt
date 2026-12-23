@@ -1,0 +1,6 @@
+Tanpa prapemrosesan     fitur= 41962  akurasi=0.891  F1=0.849  2 dtk
+Kata saja               fitur= 39680  akurasi=0.897  F1=0.864  1 dtk
+Tanpa stopword          fitur= 31046  akurasi=0.871  F1=0.838  1 dtk
+Stopword, negasi tetap  fitur= 31560  akurasi=0.897  F1=0.862  1 dtk
+Stemming                fitur= 38401  akurasi=0.891  F1=0.857  1609 dtk
+Stemming + stopword     fitur= 30445  akurasi=0.871  F1=0.834  2 dtk

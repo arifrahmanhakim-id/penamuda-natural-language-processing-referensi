@@ -1,0 +1,5 @@
+Ulasan (latih)       token=319,092  TTR(5000)=0.319  kata asing=0.0%  JS=0.000
+Ulasan (uji)         token= 36,113  TTR(5000)=0.327  kata asing=2.7%  JS=0.083
+Berita/ensiklopedia  token= 81,800  TTR(5000)=0.459  kata asing=19.6%  JS=0.432
+Panduan akademik     token=    765  TTR(5000)=0.378  kata asing=14.5%  JS=0.785
+Kata asing teks UD uji terhadap UD latih: 12.9%

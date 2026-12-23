@@ -1,0 +1,5 @@
+Baris mentah  Hit@1=0.5 MRR=0.610 peringkat=[5, 1, 3, 5, 1, 6, 1, 1, 5, 1]
+Kolom: nilai  Hit@1=0.4 MRR=0.587 peringkat=[3, 1, 4, 3, 1, 5, 1, 2, 4, 1]
+Kalimat       Hit@1=0.5 MRR=0.642 peringkat=[6, 1, 4, 1, 1, 6, 1, 2, 3, 1]
+Program: Informatika; Jenjang: Sarjana; Biaya per semester: 8 juta; Kuota: 150; Ruang: A305
+Program Informatika jenjang Sarjana berbiaya 8 juta rupiah per semester, memiliki kuota 150 mahasiswa, dan berkantor di ruang A305.
