@@ -9,7 +9,7 @@ Semua keluaran program yang tercetak di dalam buku berasal dari kode di reposito
 | Folder | Isi |
 |---|---|
 | `notebook/` | Satu notebook untuk setiap bab, dapat dibuka di Jupyter atau Google Colab |
-| `notebook/praktikum/` | Dua belas lembar praktikum dengan tes awal, percobaan dasar, dan tiga tugas |
+| `notebook/praktikum/` | Dua belas lembar praktikum dengan tes awal, percobaan dasar, dan tiga tugas, serta satu praktikum proyek aplikasi Meja Ulasan |
 | `kode/` | Program Python `k01_*.py` sampai `k21_*.py`, bernomor menurut bab. Berkas `hasil_*.txt` memuat keluarannya |
 | `data/` | Data dan dokumen yang dipakai dalam percobaan |
 | `aplikasi/` | Meja Ulasan, aplikasi web Streamlit dengan antrean prioritas, chatbot, dan dasbor dampak |
