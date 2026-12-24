@@ -7,3 +7,4 @@ nlp-env/
 *.joblib
 *.onnx
 ulasan_bersih.csv
+!aplikasi/*.joblib

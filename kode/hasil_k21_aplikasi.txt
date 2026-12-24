@@ -1,0 +1,12 @@
+ datang  kegentingan  usulan  ragu
+      2        0.947 negatif False
+      4        0.792 negatif  True
+      3        0.217 positif  True
+      1        0.002 positif False
+> apa keluhan tentang lama menunggu 
+  Berikut 1 ulasan terdekat, yaitu 1 negatif. [2]
+> berapa harga saham hari ini 
+  Ulasan yang ada tidak membahas hal itu. []
+chat: Tidak ditemukan ulasan negatif yang cukup dekat dengan pertanyaan itu.
+{'Ulasan masuk': '60', 'Diduga negatif': '23', 'Model ragu': '30', 'Diputuskan petugas': '60 dari 60', 'Negatif terjangkau, urut datang': '4', 'Negatif terjangkau, dengan aplikasi': '15', 'Usulan diterima petugas': '88%'}
+semua uji lolos

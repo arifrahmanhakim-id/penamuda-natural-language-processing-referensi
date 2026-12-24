@@ -1,0 +1,8 @@
+memuat model dan menyandi 60 ulasan: 2.6 dtk
+ambang dari 12 soal pengaturan=0.49
+bm25         Hit@3 kata sama=1.00  kata lain=0.60  semua=0.80
+transformer  Hit@3 kata sama=1.00  kata lain=0.80  semua=0.90
+gabungan     Hit@3 kata sama=1.00  kata lain=0.70  semua=0.85
+ditolak dengan benar=8/10, ditolak keliru=2/20
+waktu mencari p50=24 md, p95=28 md
+gagal: ['fasilitas untuk difabel', 'antar ke rumah kelamaan']

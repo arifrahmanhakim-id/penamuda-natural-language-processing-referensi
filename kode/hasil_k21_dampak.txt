@@ -1,0 +1,15 @@
+[1] Simulasi 2000 hari: 100 ulasan datang, petugas sempat membalas 20
+rata-rata ulasan negatif per hari=31.1
+urut datang  negatif terbalas= 6.2 dari 20 (P5=3), urutan rata-rata=50.6
+hitung kata  negatif terbalas= 8.4 dari 20 (P5=5), urutan rata-rata=44.5
+model        negatif terbalas=18.7 dari 20 (P5=17), urutan rata-rata=18.4
+[2] Bila aplikasi hanya dipakai pada sebagian hari
+dipakai 100% hari: negatif terbalas=18.7
+dipakai 70% hari: negatif terbalas=14.9
+dipakai 40% hari: negatif terbalas=11.2
+dipakai 10% hari: negatif terbalas=7.4
+[3] Peluang uji coba berselang hari menemukan perbedaan (uji t dua sisi, taraf 5%)
+model         5 hari per kelompok: 100%
+hitung kata   5 hari per kelompok: 34%
+hitung kata  10 hari per kelompok: 60%
+hitung kata  20 hari per kelompok: 91%

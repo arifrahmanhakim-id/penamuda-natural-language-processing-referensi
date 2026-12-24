@@ -12,6 +12,7 @@ Semua keluaran program yang tercetak di dalam buku berasal dari kode di reposito
 | `notebook/praktikum/` | Dua belas lembar praktikum dengan tes awal, percobaan dasar, dan tiga tugas |
 | `kode/` | Program Python `k01_*.py` sampai `k21_*.py`, bernomor menurut bab. Berkas `hasil_*.txt` memuat keluarannya |
 | `data/` | Data dan dokumen yang dipakai dalam percobaan |
+| `aplikasi/` | Meja Ulasan, aplikasi web Streamlit dengan antrean prioritas, chatbot, dan dasbor dampak |
 | `soal/` | Soal latihan setiap bab (PDF) |
 | `presentasi/` | Presentasi setiap bab |
 | `referensi/` | Daftar pustaka dalam format RIS dan teks IEEE |
@@ -31,6 +32,19 @@ python k03_tfidf.py
 ```
 
 Program dijalankan dari folder `kode/`. Tanpa memasang apa pun, notebook dapat dibuka langsung di Google Colab melalui tautan pada tabel berikut.
+
+## Aplikasi Meja Ulasan
+
+Aplikasi dari Bab 21 dipasang di lingkungan tersendiri karena versi pustakanya berbeda.
+
+```bash
+python -m venv aplikasi-env
+source aplikasi-env/bin/activate    # Windows: aplikasi-env\Scripts\activate
+pip install -r aplikasi/requirements.txt
+streamlit run aplikasi/app.py
+```
+
+Uji otomatis dan evaluasinya dijalankan dari folder `aplikasi/` dengan `python uji_aplikasi.py` dan `python evaluasi.py`. Ulasan pada `contoh_ulasan.csv` adalah rekaan.
 
 ## Bab dan berkasnya
 
@@ -56,7 +70,7 @@ Program dijalankan dari folder `kode/`. Tanpa memasang apa pun, notebook dapat d
 | 18 | Optimasi Sistem RAG | [Jupyter](notebook/bab18_optimasi_sistem_rag.ipynb) · [Colab](https://colab.research.google.com/github/arifrahmanhakim-id/penamuda-pemrosesan-bahasa-alami/blob/main/notebook/bab18_optimasi_sistem_rag.ipynb) | [`k18_retrieval.py`](kode/k18_retrieval.py), [`k18_mmr.py`](kode/k18_mmr.py), [`k18_konteks.py`](kode/k18_konteks.py), [`k18_validasi.py`](kode/k18_validasi.py), [`k18_optimasi.py`](kode/k18_optimasi.py), [`k18b_generator.py`](kode/k18b_generator.py), [`k18_lanjut.py`](kode/k18_lanjut.py) |
 | 19 | Perancangan Proyek NLP | [Jupyter](notebook/bab19_perancangan_proyek_nlp.ipynb) · [Colab](https://colab.research.google.com/github/arifrahmanhakim-id/penamuda-pemrosesan-bahasa-alami/blob/main/notebook/bab19_perancangan_proyek_nlp.ipynb) | [`k19_proyek.py`](kode/k19_proyek.py) |
 | 20 | Keamanan, Privasi, dan Keandalan | [Jupyter](notebook/bab20_keamanan_privasi_dan_keandalan.ipynb) · [Colab](https://colab.research.google.com/github/arifrahmanhakim-id/penamuda-pemrosesan-bahasa-alami/blob/main/notebook/bab20_keamanan_privasi_dan_keandalan.ipynb) | [`k20_injeksi.py`](kode/k20_injeksi.py), [`k20_pii.py`](kode/k20_pii.py), [`k20_bias.py`](kode/k20_bias.py), [`k20_hafal.py`](kode/k20_hafal.py), [`k20_lanjut.py`](kode/k20_lanjut.py) |
-| 21 | Penyebaran dan Pengoperasian | [Jupyter](notebook/bab21_penyebaran_dan_pengoperasian.ipynb) · [Colab](https://colab.research.google.com/github/arifrahmanhakim-id/penamuda-pemrosesan-bahasa-alami/blob/main/notebook/bab21_penyebaran_dan_pengoperasian.ipynb) | [`k21_latih.py`](kode/k21_latih.py), [`layanan.py`](kode/layanan.py), [`k21_uji.py`](kode/k21_uji.py), [`k21_beban.py`](kode/k21_beban.py), [`k21_ekspor.py`](kode/k21_ekspor.py), [`k21_rilis.py`](kode/k21_rilis.py), [`k21_lanjut.py`](kode/k21_lanjut.py) |
+| 21 | Penyebaran dan Pengoperasian | [Jupyter](notebook/bab21_penyebaran_dan_pengoperasian.ipynb) · [Colab](https://colab.research.google.com/github/arifrahmanhakim-id/penamuda-pemrosesan-bahasa-alami/blob/main/notebook/bab21_penyebaran_dan_pengoperasian.ipynb) | [`k21_latih.py`](kode/k21_latih.py), [`layanan.py`](kode/layanan.py), [`k21_uji.py`](kode/k21_uji.py), [`k21_beban.py`](kode/k21_beban.py), [`k21_ekspor.py`](kode/k21_ekspor.py), [`k21_rilis.py`](kode/k21_rilis.py), [`k21_lanjut.py`](kode/k21_lanjut.py), [`k21_dampak.py`](kode/k21_dampak.py), [`aplikasi/`](aplikasi) |
 
 ## Catatan pemakaian
 
