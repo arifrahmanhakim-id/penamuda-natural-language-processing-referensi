@@ -1,0 +1,39 @@
+Hubungi saya di <TELEPON> atau <EMAIL> ya {'EMAIL': 1, 'TELEPON': 1}
+NIK <NIK> atas nama Siti, telepon <TELEPON> {'NIK': 1, 'TELEPON': 1}
+Bayar pakai kartu <KARTU> gagal terus {'KARTU': 1}
+Pesanan 081234 belum sampai sejak tanggal 12 {}
+Nomor saya nol delapan satu dua, sisanya lewat pesan pribadi {}
+Rumah saya di Jalan Melati nomor 5, depan masjid {}
+Temuan pada 11.000 ulasan SmSA: {'NIK': 3, 'TELEPON': 12}
+
+[1] Gangguan ejaan
+kata terganggu 0%  kata=0.841 huruf=0.818 dilatih dengan gangguan=0.830
+kata terganggu 10%  kata=0.841 huruf=0.810 dilatih dengan gangguan=0.838
+kata terganggu 20%  kata=0.832 huruf=0.789 dilatih dengan gangguan=0.828
+kata terganggu 30%  kata=0.811 huruf=0.781 dilatih dengan gangguan=0.832
+kata terganggu 50%  kata=0.782 huruf=0.731 dilatih dengan gangguan=0.803
+
+[2] Menebak keanggotaan data latih
+C=0.1   akurasi latih=0.895 luar=0.829 AUC=0.483
+C=1     akurasi latih=0.961 luar=0.841 AUC=0.517
+C=10    akurasi latih=1.000 luar=0.854 AUC=0.573
+C=100   akurasi latih=1.000 luar=0.856 AUC=0.599
+
+[3] Derau Laplace pada hitungan
+hitungan sebenarnya 394
+epsilon=0.01  contoh=426.0 galat mutlak rata-rata=100.32 95% di bawah 298.7
+epsilon=0.1   contoh=395.5 galat mutlak rata-rata=9.88 95% di bawah 30.1
+epsilon=1     contoh=396.4 galat mutlak rata-rata=0.99 95% di bawah 3.0
+epsilon=5     contoh=394.0 galat mutlak rata-rata=0.20 95% di bawah 0.6
+
+[4] Menahan jawaban ketika ragu
+ambang=0    dijawab=100.0%  akurasi=0.876  salah lolos=156
+ambang=0.5  dijawab=93.3%  akurasi=0.910  salah lolos=106
+ambang=0.6  dijawab=83.8%  akurasi=0.936  salah lolos=68
+ambang=0.7  dijawab=73.7%  akurasi=0.958  salah lolos=39
+ambang=0.8  dijawab=59.3%  akurasi=0.976  salah lolos=18
+ambang=0.9  dijawab=33.3%  akurasi=0.988  salah lolos=5
+
+[5] Mutu penyamaran pada 400 kalimat rekaan
+presisi=0.993 recall=0.755
+lolos: ['tolong hubungi 0 8 1 2 0 1 2 9 0 4 0 segera', 'tolong hubungi 0 8 1 2 9 5 8 9 6 9 3 segera', 'tolong hubungi 0 8 1 2 5 6 4 6 9 6 0 segera']

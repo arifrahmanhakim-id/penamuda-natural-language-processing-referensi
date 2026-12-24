@@ -1,0 +1,31 @@
+[1] Garis dasar
+aturan 24 kata         F1=0.480
+kelas terbanyak        F1=0.246 latih=  0.4 dtk,   41026 teks/dtk,   0.0 MB
+naive Bayes            F1=0.803 latih=  0.3 dtk,   41683 teks/dtk,   1.2 MB
+regresi logistik       F1=0.857 latih=  2.1 dtk,   12448 teks/dtk,   1.9 MB
+[2] Ramalan kurva belajar dari label yang sedikit
+n=125    F1=0.604 +- 0.071
+n=250    F1=0.679 +- 0.023
+n=500    F1=0.719 +- 0.013
+n=1000   F1=0.770 +- 0.017
+n=2000   F1=0.810 +- 0.006
+dari 1000 label: a=1.71 b=0.35 c=0.914 -> ramalan 4000: 0.824, 11000: 0.851
+dari 2000 label: a=1.37 b=0.26 c=1.000 -> ramalan 4000: 0.840, 11000: 0.876
+kenyataan 4000: 0.830, 11000: 0.857
+[3] Label latih yang keliru, 2000 ulasan
+keliru=0% F1=0.811
+keliru=5% F1=0.786
+keliru=10% F1=0.762
+keliru=20% F1=0.709
+keliru=30% F1=0.636
+[4] Kebocoran: ciri dipilih sebelum data dibagi, label acak
+pilih ciri di luar validasi silang: akurasi=0.874 | di dalam: akurasi=0.504
+[5] Otomatisasi sebagian
+otomatis=100% ambang=0.38 akurasi=0.892 salah lolos=136 ditinjau=0
+otomatis=90% ambang=0.64 akurasi=0.931 salah lolos=78 ditinjau=126
+otomatis=80% ambang=0.80 akurasi=0.956 salah lolos=44 ditinjau=252
+otomatis=70% ambang=0.89 akurasi=0.972 salah lolos=25 ditinjau=378
+otomatis=60% ambang=0.94 akurasi=0.980 salah lolos=15 ditinjau=504
+otomatis=50% ambang=0.96 akurasi=0.984 salah lolos=10 ditinjau=630
+[6] Simulasi jadwal, 100000 kali (hari kerja)
+jumlah perkiraan terlazim=75 rata-rata=93.3 simpangan=9.5 P50=93 P80=101 P95=110 peluang selesai dalam 75 hari=0.019

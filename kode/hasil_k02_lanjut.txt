@@ -1,0 +1,15 @@
+[1] Memotong kalimat
+naif 10 ['Prof.', 'Dr.', 'Siti tinggal di Jl.', 'Melati No.', '5.', 'Harganya Rp 1.500.000 per bulan.', 'Mahal?', 'Tidak juga!', 'PT Maju Tbk.', 'membuka cabang di Bandung.']
+aturan 4 ['Prof. Dr. Siti tinggal di Jl. Melati No. 5. Harganya Rp 1.500.000 per bulan.', 'Mahal?', 'Tidak juga!', 'PT Maju Tbk. membuka cabang di Bandung.']
+[2] Kanal bising
+salah ketik yang kebetulan kata lain: 0.7%
+acak                     benar=0.857
+kekerapan                benar=0.961
+kekerapan dan tetangga   benar=0.975
+   sering [begi] es -> bagi | beli
+[3] Kata tak dikenal menurut jumlah data
+n=500    kosakata=  3178 kemunculan tak dikenal=13.4% jenis tak dikenal=61.5%
+n=1000   kosakata=  4728 kemunculan tak dikenal=9.6% jenis tak dikenal=50.6%
+n=2000   kosakata=  6949 kemunculan tak dikenal=6.8% jenis tak dikenal=39.3%
+n=5000   kosakata= 11310 kemunculan tak dikenal=4.3% jenis tak dikenal=26.4%
+n=11000  kosakata= 16815 kemunculan tak dikenal=2.7% jenis tak dikenal=17.6%

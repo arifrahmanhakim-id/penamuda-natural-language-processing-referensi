@@ -1,0 +1,20 @@
+[1] Peluang menemukan perbedaan nyata (uji McNemar tepat hampiran)
+n=20   selisih 5%=0.02 selisih 10%=0.04 selisih 20%=0.20
+n=50   selisih 5%=0.06 selisih 10%=0.21 selisih 20%=0.81
+n=100  selisih 5%=0.12 selisih 10%=0.45 selisih 20%=0.99
+n=200  selisih 5%=0.25 selisih 10%=0.79 selisih 20%=1.00
+n=400  selisih 5%=0.48 selisih 10%=0.98 selisih 20%=1.00
+n=800  selisih 5%=0.80 selisih 10%=1.00 selisih 20%=1.00
+[2] Selang selisih: berpasangan dan tidak
+A=0.62 B=0.76 sama=0.80
+berpasangan        selang 95%=[+0.060, +0.220] lebar=0.160
+tidak berpasangan  selang 95%=[+0.010, +0.270] lebar=0.260
+[3] Memilih yang terbaik dari banyak pengaturan yang sebenarnya sama (ketepatan 0,70)
+pengaturan=1    n=20: skor pemenang=0.699 n=100: skor pemenang=0.700 n=1000: skor pemenang=0.700
+pengaturan=5    n=20: skor pemenang=0.815 n=100: skor pemenang=0.753 n=1000: skor pemenang=0.717
+pengaturan=20   n=20: skor pemenang=0.878 n=100: skor pemenang=0.783 n=1000: skor pemenang=0.727
+pengaturan=100  n=20: skor pemenang=0.929 n=100: skor pemenang=0.810 n=1000: skor pemenang=0.736
+[4] Penilai otomatis: koreksi Rogan-Gladen dan ketidakpastiannya
+kepekaan=kekhususan=0.95: mentah=0.680 terkoreksi=0.700 simpangan 0.033 menjadi 0.037
+kepekaan=kekhususan=0.85: mentah=0.640 terkoreksi=0.700 simpangan 0.034 menjadi 0.049
+kepekaan=kekhususan=0.75: mentah=0.600 terkoreksi=0.699 simpangan 0.035 menjadi 0.069

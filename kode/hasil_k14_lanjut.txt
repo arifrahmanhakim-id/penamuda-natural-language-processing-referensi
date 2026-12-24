@@ -1,0 +1,27 @@
+[1] Pengecoh
+pengecoh=0    BM25  Hit@1=0.80 Hit@3=0.90 MRR=0.857
+pengecoh=0    padat Hit@1=0.60 Hit@3=0.85 MRR=0.744
+pengecoh=0    RRF   Hit@1=0.85 Hit@3=0.90 MRR=0.892
+pengecoh=200  BM25  Hit@1=0.75 Hit@3=0.90 MRR=0.831
+pengecoh=200  padat Hit@1=0.60 Hit@3=0.85 MRR=0.736
+pengecoh=200  RRF   Hit@1=0.80 Hit@3=0.95 MRR=0.871
+pengecoh=800  BM25  Hit@1=0.75 Hit@3=0.90 MRR=0.823
+pengecoh=800  padat Hit@1=0.55 Hit@3=0.75 MRR=0.691
+pengecoh=800  RRF   Hit@1=0.85 Hit@3=0.90 MRR=0.884
+pengecoh=3200 BM25  Hit@1=0.70 Hit@3=0.90 MRR=0.797
+pengecoh=3200 padat Hit@1=0.45 Hit@3=0.70 MRR=0.602
+pengecoh=3200 RRF   Hit@1=0.75 Hit@3=0.85 MRR=0.828
+[2] Pertanyaan diparafrase
+BM25  Hit@1=0.10 Hit@3=0.45 MRR=0.327
+padat Hit@1=0.25 Hit@3=0.60 MRR=0.432
+RRF   Hit@1=0.20 Hit@3=0.50 MRR=0.386
+[3] Konstanta RRF dan bobot skor, gabungan dua himpunan pertanyaan
+RRF k=1   Hit@1=0.55 Hit@3=0.72 MRR=0.669
+RRF k=10  Hit@1=0.53 Hit@3=0.72 MRR=0.651
+RRF k=60  Hit@1=0.53 Hit@3=0.70 MRR=0.639
+RRF k=300 Hit@1=0.53 Hit@3=0.68 MRR=0.633
+bobot padat=0    Hit@1=0.45 Hit@3=0.68 MRR=0.592
+bobot padat=0.25 Hit@1=0.47 Hit@3=0.65 MRR=0.601
+bobot padat=0.5  Hit@1=0.53 Hit@3=0.72 MRR=0.647
+bobot padat=0.75 Hit@1=0.57 Hit@3=0.78 MRR=0.693
+bobot padat=1    Hit@1=0.42 Hit@3=0.72 MRR=0.588

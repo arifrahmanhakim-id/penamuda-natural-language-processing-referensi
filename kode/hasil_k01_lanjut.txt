@@ -1,0 +1,30 @@
+[1] Kelas kata ganda
+jenis kata=15543 berkelas ganda=12.1% dari kemunculan=58.5%
+  untuk    {'SCONJ': 433, 'ADP': 310, 'PROPN': 1}
+  nya      {'PRON': 1188, 'DET': 183}
+  dengan   {'ADP': 784, 'SCONJ': 149, 'NOUN': 2}
+  kecamatan {'PROPN': 144, 'NOUN': 96}
+  apa      {'PRON': 114, 'ADV': 75, 'SCONJ': 4}
+  karena   {'SCONJ': 125, 'ADP': 67}
+[2] Panjang kata menurut peringkat
+peringkat     1-100    rata-rata=4.91 huruf, bagian kemunculan=47.9%
+peringkat   101-1000   rata-rata=5.76 huruf, bagian kemunculan=33.2%
+peringkat  1001-5000   rata-rata=6.45 huruf, bagian kemunculan=13.7%
+peringkat  5001-16815  rata-rata=7.06 huruf, bagian kemunculan=5.3%
+[3] Sanding kata (PMI, sekurangnya 30 kali)
+  setya novanto          f=  38 PMI=12.98
+  ridwan kamil           f=  52 PMI=12.61
+  dusun bambu            f=  69 PMI=11.73
+  anies baswedan         f=  44 PMI=11.72
+  akhir pekan            f=  74 PMI=11.49
+  sop buntut             f=  54 PMI=11.21
+  daftar tunggu          f=  39 PMI=11.13
+  masing masing          f=  35 PMI=11.12
+  tersering: [('di sini', 1250, 4.82), ('tempat nya', 1143, 2.98), ('nya enak', 897, 2.56), ('makanan nya', 878, 2.59), ('nya juga', 872, 3.06)]
+[4] Imbuhan
+verba=9900 tanpa awalan=14.5% [('di', '21.8%'), ('ber', '14.0%'), ('men', '12.5%'), ('mem', '10.9%'), ('meng', '8.2%'), ('ter', '7.2%')]
+[5] Menggabungkan suara anotator
+ketepatan seorang=0.6: ['1 orang=0.597', '3 orang=0.651', '5 orang=0.682', '9 orang=0.735']
+ketepatan seorang=0.7: ['1 orang=0.699', '3 orang=0.777', '5 orang=0.834', '9 orang=0.901']
+ketepatan seorang=0.8: ['1 orang=0.794', '3 orang=0.896', '5 orang=0.941', '9 orang=0.981']
+ketepatan seorang=0.9: ['1 orang=0.900', '3 orang=0.972', '5 orang=0.991', '9 orang=0.999']

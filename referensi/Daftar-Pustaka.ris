@@ -766,199 +766,6 @@ N1  - Rujukan [36] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
-DO  - 10.1145/1132956.1132959
-UR  - http://dx.doi.org/10.1145/1132956.1132959
-TI  - Inverted files for text search engines
-T2  - ACM Computing Surveys
-AU  - Zobel, Justin
-AU  - Moffat, Alistair
-PY  - 2006
-DA  - 2006/07/25
-PB  - Association for Computing Machinery (ACM)
-SP  - 6
-IS  - 2
-VL  - 38
-SN  - 0360-0300
-SN  - 1557-7341
-LB  - zobel2006
-N1  - Rujukan [37] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
-ER  - 
-
-TY  - CPAPER
-DO  - 10.1109/sequen.1997.666900
-UR  - http://dx.doi.org/10.1109/SEQUEN.1997.666900
-TI  - On the resemblance and containment of documents
-T2  - Proceedings. Compression and Complexity of SEQUENCES 1997 (Cat. No.97TB100171)
-AU  - Broder, A.Z.
-PB  - IEEE Comput. Soc
-SP  - 21-29
-LB  - broder1997
-N1  - Rujukan [38] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
-ER  - 
-
-TY  - JOUR
-DO  - 10.1080/00401706.1970.10488634
-UR  - http://dx.doi.org/10.1080/00401706.1970.10488634
-TI  - Ridge Regression: Biased Estimation for Nonorthogonal Problems
-T2  - Technometrics
-AU  - Hoerl, Arthur E.
-AU  - Kennard, Robert W.
-PY  - 1970
-DA  - 1970/02
-PB  - Informa UK Limited
-SP  - 55-67
-IS  - 1
-VL  - 12
-SN  - 0040-1706
-SN  - 1537-2723
-LB  - hoerl1970
-N1  - Rujukan [39] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
-ER  - 
-
-TY  - JOUR
-DO  - 10.29207/resti.v6i4.4179
-UR  - http://dx.doi.org/10.29207/resti.v6i4.4179
-TI  - Application of Naïve Bayes Algorithm Variations On Indonesian General Analysis Dataset for Sentiment Analysis
-T2  - Jurnal RESTI (Rekayasa Sistem dan Teknologi Informasi)
-AU  - Umar, Najirah
-AU  - M. Adnan Nur
-PY  - 2022
-DA  - 2022/08/22
-PB  - Ikatan Ahli Informatika Indonesia (IAII)
-SP  - 585-590
-IS  - 4
-VL  - 6
-SN  - 2580-0760
-LB  - umar2022
-N1  - Rujukan [40] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
-ER  - 
-
-TY  - JOUR
-DO  - 10.29207/resti.v7i1.4467
-UR  - http://dx.doi.org/10.29207/resti.v7i1.4467
-TI  - Naïve Bayes and TF-IDF for Sentiment Analysis  of the Covid-19 Booster Vaccine
-T2  - Jurnal RESTI (Rekayasa Sistem dan Teknologi Informasi)
-AU  - Imelda, Imelda
-AU  - Arief Ramdhan Kurnianto
-PY  - 2023
-DA  - 2023/01/26
-PB  - Ikatan Ahli Informatika Indonesia (IAII)
-SP  - 1-6
-IS  - 1
-VL  - 7
-SN  - 2580-0760
-LB  - imelda2023
-N1  - Rujukan [41] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
-ER  - 
-
-TY  - JOUR
-DO  - 10.1007/bf02295996
-UR  - http://dx.doi.org/10.1007/BF02295996
-TI  - Note on the Sampling Error of the Difference Between Correlated Proportions or Percentages
-T2  - Psychometrika
-AU  - McNemar, Quinn
-PY  - 1947
-DA  - 1947/06
-PB  - Cambridge University Press (CUP)
-SP  - 153-157
-IS  - 2
-VL  - 12
-SN  - 0033-3123
-SN  - 1860-0980
-LB  - mcnemar1947
-N1  - Rujukan [42] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
-ER  - 
-
-TY  - JOUR
-DO  - 10.1162/089976698300017197
-UR  - http://dx.doi.org/10.1162/089976698300017197
-TI  - Approximate Statistical Tests for Comparing Supervised Classification Learning Algorithms
-T2  - Neural Computation
-AU  - Dietterich, Thomas G.
-PY  - 1998
-DA  - 1998/10/01
-PB  - MIT Press
-SP  - 1895-1923
-IS  - 7
-VL  - 10
-SN  - 0899-7667
-SN  - 1530-888X
-LB  - dietterich1998
-N1  - Rujukan [43] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
-ER  - 
-
-TY  - JOUR
-DO  - 10.1214/aos/1176344552
-UR  - http://dx.doi.org/10.1214/aos/1176344552
-TI  - Bootstrap Methods: Another Look at the Jackknife
-T2  - The Annals of Statistics
-AU  - Efron, B.
-PY  - 1979
-DA  - 1979/01/01
-PB  - Institute of Mathematical Statistics
-SP  - 1-26
-IS  - 1
-VL  - 7
-SN  - 0090-5364
-SN  - 2168-8966
-LB  - efron1979
-N1  - Rujukan [44] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
-ER  - 
-
-TY  - GEN
-T1  - On Calibration of Modern Neural Networks
-AU  - Guo, Chuan
-AU  - Pleiss, Geoff
-AU  - Sun, Yu
-AU  - Weinberger, Kilian Q.
-DO  - 10.48550/ARXIV.1706.04599
-UR  - https://arxiv.org/abs/1706.04599
-AB  - Confidence calibration -- the problem of predicting probability estimates representative of the true correctness likelihood -- is important for classification models in many applications. We discover that modern neural networks, unlike those from a decade ago, are poorly calibrated. Through extensive experiments, we observe that depth, width, weight decay, and Batch Normalization are important factors influencing calibration. We evaluate the performance of various post-processing calibration methods on state-of-the-art architectures with image and document classification datasets. Our analysis and experiments not only offer insights into neural network learning, but also provide a simple and straightforward recipe for practical settings: on most datasets, temperature scaling -- a single-parameter variant of Platt Scaling -- is surprisingly effective at calibrating predictions.
-KW  - Machine Learning (cs.LG)
-KW  - FOS: Computer and information sciences
-KW  - FOS: Computer and information sciences
-PY  - 2017
-PB  - arXiv
-LB  - guo2017
-N1  - Rujukan [45] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
-ER  - 
-
-TY  - JOUR
-DO  - 10.1613/jair.953
-UR  - http://dx.doi.org/10.1613/jair.953
-TI  - SMOTE: Synthetic Minority Over-sampling Technique
-T2  - Journal of Artificial Intelligence Research
-AU  - Chawla, N. V.
-AU  - Bowyer, K. W.
-AU  - Hall, L. O.
-AU  - Kegelmeyer, W. P.
-PY  - 2002
-DA  - 2002/06/01
-PB  - AI Access Foundation
-SP  - 321-357
-VL  - 16
-SN  - 1076-9757
-LB  - chawla2002
-N1  - Rujukan [46] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
-ER  - 
-
-TY  - CPAPER
-DO  - 10.1145/2939672.2939778
-UR  - http://dx.doi.org/10.1145/2939672.2939778
-TI  - "Why Should I Trust You?"
-T2  - Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining
-AU  - Ribeiro, Marco Tulio
-AU  - Singh, Sameer
-AU  - Guestrin, Carlos
-PY  - 2016
-DA  - 2016/08/13
-PB  - ACM
-SP  - 1135-1144
-LB  - ribeiro2016
-N1  - Rujukan [47] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
-ER  - 
-
-TY  - JOUR
 DO  - 10.1002/(sici)1097-4571(199009)41:6<391::aid-asi1>3.0.co;2-9
 UR  - http://dx.doi.org/10.1002/(SICI)1097-4571(199009)41:6<391::AID-ASI1>3.0.CO;2-9
 TI  - Indexing by latent semantic analysis
@@ -977,7 +784,237 @@ VL  - 41
 SN  - 0002-8231
 SN  - 1097-4571
 LB  - deerwester1990
+N1  - Rujukan [37] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+ER  - 
+
+TY  - GENERIC
+DO  - 10.1007/3-540-49257-7_15
+UR  - http://dx.doi.org/10.1007/3-540-49257-7_15
+TI  - When Is “Nearest Neighbor” Meaningful?
+T2  - Lecture Notes in Computer Science
+AU  - Beyer, Kevin
+AU  - Goldstein, Jonathan
+AU  - Ramakrishnan, Raghu
+AU  - Shaft, Uri
+PY  - 1999
+PB  - Springer Berlin Heidelberg
+SP  - 217-235
+SN  - 0302-9743
+SN  - 9783540654520
+SN  - 9783540492573
+LB  - beyer1999
+N1  - Rujukan [38] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+ER  - 
+
+TY  - CPAPER
+DO  - 10.1145/1553374.1553516
+UR  - http://dx.doi.org/10.1145/1553374.1553516
+TI  - Feature hashing for large scale multitask learning
+T2  - Proceedings of the 26th Annual International Conference on Machine Learning
+AU  - Weinberger, Kilian
+AU  - Dasgupta, Anirban
+AU  - Langford, John
+AU  - Smola, Alex
+AU  - Attenberg, Josh
+PY  - 2009
+DA  - 2009/06/14
+PB  - ACM
+SP  - 1113-1120
+LB  - weinberger2009
+N1  - Rujukan [39] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+ER  - 
+
+TY  - JOUR
+DO  - 10.1145/1132956.1132959
+UR  - http://dx.doi.org/10.1145/1132956.1132959
+TI  - Inverted files for text search engines
+T2  - ACM Computing Surveys
+AU  - Zobel, Justin
+AU  - Moffat, Alistair
+PY  - 2006
+DA  - 2006/07/25
+PB  - Association for Computing Machinery (ACM)
+SP  - 6
+IS  - 2
+VL  - 38
+SN  - 0360-0300
+SN  - 1557-7341
+LB  - zobel2006
+N1  - Rujukan [40] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+ER  - 
+
+TY  - CPAPER
+DO  - 10.1109/sequen.1997.666900
+UR  - http://dx.doi.org/10.1109/SEQUEN.1997.666900
+TI  - On the resemblance and containment of documents
+T2  - Proceedings. Compression and Complexity of SEQUENCES 1997 (Cat. No.97TB100171)
+AU  - Broder, A.Z.
+PB  - IEEE Comput. Soc
+SP  - 21-29
+LB  - broder1997
+N1  - Rujukan [41] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+ER  - 
+
+TY  - JOUR
+DO  - 10.1080/00401706.1970.10488634
+UR  - http://dx.doi.org/10.1080/00401706.1970.10488634
+TI  - Ridge Regression: Biased Estimation for Nonorthogonal Problems
+T2  - Technometrics
+AU  - Hoerl, Arthur E.
+AU  - Kennard, Robert W.
+PY  - 1970
+DA  - 1970/02
+PB  - Informa UK Limited
+SP  - 55-67
+IS  - 1
+VL  - 12
+SN  - 0040-1706
+SN  - 1537-2723
+LB  - hoerl1970
+N1  - Rujukan [42] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+ER  - 
+
+TY  - JOUR
+DO  - 10.29207/resti.v6i4.4179
+UR  - http://dx.doi.org/10.29207/resti.v6i4.4179
+TI  - Application of Naïve Bayes Algorithm Variations On Indonesian General Analysis Dataset for Sentiment Analysis
+T2  - Jurnal RESTI (Rekayasa Sistem dan Teknologi Informasi)
+AU  - Umar, Najirah
+AU  - M. Adnan Nur
+PY  - 2022
+DA  - 2022/08/22
+PB  - Ikatan Ahli Informatika Indonesia (IAII)
+SP  - 585-590
+IS  - 4
+VL  - 6
+SN  - 2580-0760
+LB  - umar2022
+N1  - Rujukan [43] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+ER  - 
+
+TY  - JOUR
+DO  - 10.29207/resti.v7i1.4467
+UR  - http://dx.doi.org/10.29207/resti.v7i1.4467
+TI  - Naïve Bayes and TF-IDF for Sentiment Analysis  of the Covid-19 Booster Vaccine
+T2  - Jurnal RESTI (Rekayasa Sistem dan Teknologi Informasi)
+AU  - Imelda, Imelda
+AU  - Arief Ramdhan Kurnianto
+PY  - 2023
+DA  - 2023/01/26
+PB  - Ikatan Ahli Informatika Indonesia (IAII)
+SP  - 1-6
+IS  - 1
+VL  - 7
+SN  - 2580-0760
+LB  - imelda2023
+N1  - Rujukan [44] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+ER  - 
+
+TY  - JOUR
+DO  - 10.1007/bf02295996
+UR  - http://dx.doi.org/10.1007/BF02295996
+TI  - Note on the Sampling Error of the Difference Between Correlated Proportions or Percentages
+T2  - Psychometrika
+AU  - McNemar, Quinn
+PY  - 1947
+DA  - 1947/06
+PB  - Cambridge University Press (CUP)
+SP  - 153-157
+IS  - 2
+VL  - 12
+SN  - 0033-3123
+SN  - 1860-0980
+LB  - mcnemar1947
+N1  - Rujukan [45] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+ER  - 
+
+TY  - JOUR
+DO  - 10.1162/089976698300017197
+UR  - http://dx.doi.org/10.1162/089976698300017197
+TI  - Approximate Statistical Tests for Comparing Supervised Classification Learning Algorithms
+T2  - Neural Computation
+AU  - Dietterich, Thomas G.
+PY  - 1998
+DA  - 1998/10/01
+PB  - MIT Press
+SP  - 1895-1923
+IS  - 7
+VL  - 10
+SN  - 0899-7667
+SN  - 1530-888X
+LB  - dietterich1998
+N1  - Rujukan [46] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+ER  - 
+
+TY  - JOUR
+DO  - 10.1214/aos/1176344552
+UR  - http://dx.doi.org/10.1214/aos/1176344552
+TI  - Bootstrap Methods: Another Look at the Jackknife
+T2  - The Annals of Statistics
+AU  - Efron, B.
+PY  - 1979
+DA  - 1979/01/01
+PB  - Institute of Mathematical Statistics
+SP  - 1-26
+IS  - 1
+VL  - 7
+SN  - 0090-5364
+SN  - 2168-8966
+LB  - efron1979
+N1  - Rujukan [47] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+ER  - 
+
+TY  - GEN
+T1  - On Calibration of Modern Neural Networks
+AU  - Guo, Chuan
+AU  - Pleiss, Geoff
+AU  - Sun, Yu
+AU  - Weinberger, Kilian Q.
+DO  - 10.48550/ARXIV.1706.04599
+UR  - https://arxiv.org/abs/1706.04599
+AB  - Confidence calibration -- the problem of predicting probability estimates representative of the true correctness likelihood -- is important for classification models in many applications. We discover that modern neural networks, unlike those from a decade ago, are poorly calibrated. Through extensive experiments, we observe that depth, width, weight decay, and Batch Normalization are important factors influencing calibration. We evaluate the performance of various post-processing calibration methods on state-of-the-art architectures with image and document classification datasets. Our analysis and experiments not only offer insights into neural network learning, but also provide a simple and straightforward recipe for practical settings: on most datasets, temperature scaling -- a single-parameter variant of Platt Scaling -- is surprisingly effective at calibrating predictions.
+KW  - Machine Learning (cs.LG)
+KW  - FOS: Computer and information sciences
+KW  - FOS: Computer and information sciences
+PY  - 2017
+PB  - arXiv
+LB  - guo2017
 N1  - Rujukan [48] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+ER  - 
+
+TY  - JOUR
+DO  - 10.1613/jair.953
+UR  - http://dx.doi.org/10.1613/jair.953
+TI  - SMOTE: Synthetic Minority Over-sampling Technique
+T2  - Journal of Artificial Intelligence Research
+AU  - Chawla, N. V.
+AU  - Bowyer, K. W.
+AU  - Hall, L. O.
+AU  - Kegelmeyer, W. P.
+PY  - 2002
+DA  - 2002/06/01
+PB  - AI Access Foundation
+SP  - 321-357
+VL  - 16
+SN  - 1076-9757
+LB  - chawla2002
+N1  - Rujukan [49] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+ER  - 
+
+TY  - CPAPER
+DO  - 10.1145/2939672.2939778
+UR  - http://dx.doi.org/10.1145/2939672.2939778
+TI  - "Why Should I Trust You?"
+T2  - Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining
+AU  - Ribeiro, Marco Tulio
+AU  - Singh, Sameer
+AU  - Guestrin, Carlos
+PY  - 2016
+DA  - 2016/08/13
+PB  - ACM
+SP  - 1135-1144
+LB  - ribeiro2016
+N1  - Rujukan [50] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -995,7 +1032,7 @@ VL  - 28
 SN  - 0018-9448
 SN  - 1557-9654
 LB  - lloyd1982
-N1  - Rujukan [49] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [51] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -1011,7 +1048,45 @@ SP  - 53-65
 VL  - 20
 SN  - 0377-0427
 LB  - rousseeuw1987
-N1  - Rujukan [50] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [52] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+ER  - 
+
+TY  - JOUR
+DO  - 10.1007/s00357-014-9161-z
+UR  - http://dx.doi.org/10.1007/s00357-014-9161-z
+TI  - Ward’s Hierarchical Agglomerative Clustering Method: Which Algorithms Implement Ward’s Criterion?
+T2  - Journal of Classification
+AU  - Murtagh, Fionn
+AU  - Legendre, Pierre
+PY  - 2014
+DA  - 2014/10
+PB  - Springer Science and Business Media LLC
+SP  - 274-295
+IS  - 3
+VL  - 31
+SN  - 0176-4268
+SN  - 1432-1343
+LB  - murtagh2014
+N1  - Rujukan [53] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+ER  - 
+
+TY  - JOUR
+DO  - 10.1007/bf01908075
+UR  - http://dx.doi.org/10.1007/BF01908075
+TI  - Comparing partitions
+T2  - Journal of Classification
+AU  - Hubert, Lawrence
+AU  - Arabie, Phipps
+PY  - 1985
+DA  - 1985/12
+PB  - Springer Science and Business Media LLC
+SP  - 193-218
+IS  - 1
+VL  - 2
+SN  - 0176-4268
+SN  - 1432-1343
+LB  - hubert1985
+N1  - Rujukan [54] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -1029,7 +1104,26 @@ VL  - 55
 SN  - 0001-0782
 SN  - 1557-7317
 LB  - blei2012
-N1  - Rujukan [51] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [55] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+ER  - 
+
+TY  - JOUR
+DO  - 10.1073/pnas.0307752101
+UR  - http://dx.doi.org/10.1073/pnas.0307752101
+TI  - Finding scientific topics
+T2  - Proceedings of the National Academy of Sciences
+AU  - Griffiths, Thomas L.
+AU  - Steyvers, Mark
+PY  - 2004
+DA  - 2004/04/06
+PB  - National Academy of Sciences
+SP  - 5228-5235
+IS  - suppl_1
+VL  - 101
+SN  - 0027-8424
+SN  - 1091-6490
+LB  - griffiths2004
+N1  - Rujukan [56] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -1048,7 +1142,7 @@ VL  - 401
 SN  - 0028-0836
 SN  - 1476-4687
 LB  - lee1999
-N1  - Rujukan [52] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [57] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -1064,7 +1158,7 @@ DA  - 2015/02/02
 PB  - ACM
 SP  - 399-408
 LB  - roder2015
-N1  - Rujukan [53] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [58] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - GEN
@@ -1079,7 +1173,7 @@ KW  - FOS: Computer and information sciences
 PY  - 2022
 PB  - arXiv
 LB  - grootendorst2022
-N1  - Rujukan [54] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [59] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -1096,7 +1190,7 @@ DA  - 2014/10
 PB  - IEEE
 SP  - 66-69
 LB  - dinakaramani2014
-N1  - Rujukan [55] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [60] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - GENERIC
@@ -1113,7 +1207,7 @@ SN  - 1386-291X
 SN  - 9789048153497
 SN  - 9789401723909
 LB  - ramshaw1995
-N1  - Rujukan [56] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [61] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -1129,7 +1223,7 @@ IS  - 2
 VL  - 77
 SN  - 0018-9219
 LB  - rabiner1989
-N1  - Rujukan [57] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [62] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -1147,7 +1241,7 @@ VL  - 13
 SN  - 0018-9448
 SN  - 1557-9654
 LB  - viterbi1967
-N1  - Rujukan [58] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [63] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -1163,7 +1257,21 @@ IS  - 3
 VL  - 61
 SN  - 0018-9219
 LB  - forney1973
-N1  - Rujukan [59] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [64] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+ER  - 
+
+TY  - CPAPER
+DO  - 10.3115/1118693.1118694
+UR  - http://dx.doi.org/10.3115/1118693.1118694
+TI  - Discriminative training methods for hidden Markov models
+T2  - Proceedings of the ACL-02 conference on Empirical methods in natural language processing  - EMNLP '02
+AU  - Collins, Michael
+PY  - 2002
+PB  - Association for Computational Linguistics
+SP  - 1-8
+VL  - 10
+LB  - collins2002
+N1  - Rujukan [65] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -1182,7 +1290,7 @@ VL  - 4
 SN  - 1935-8237
 SN  - 1935-8245
 LB  - sutton2012
-N1  - Rujukan [60] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [66] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -1197,7 +1305,21 @@ PB  - Association for Computational Linguistics
 SP  - 142-147
 VL  - 4
 LB  - sang2003
-N1  - Rujukan [61] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [67] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+ER  - 
+
+TY  - CPAPER
+DO  - 10.3115/1596374.1596399
+UR  - http://dx.doi.org/10.3115/1596374.1596399
+TI  - Design challenges and misconceptions in named entity recognition
+T2  - Proceedings of the Thirteenth Conference on Computational Natural Language Learning - CoNLL '09
+AU  - Ratinov, Lev
+AU  - Roth, Dan
+PY  - 2009
+PB  - Association for Computational Linguistics
+SP  - 147
+LB  - ratinov2009
+N1  - Rujukan [68] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -1214,7 +1336,7 @@ PY  - 2016
 PB  - Association for Computational Linguistics
 SP  - 260-270
 LB  - lample2016
-N1  - Rujukan [62] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [69] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -1233,7 +1355,7 @@ SP  - 1-54
 SN  - 0891-2017
 SN  - 1530-9312
 LB  - demarneffe2021
-N1  - Rujukan [63] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [70] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -1250,7 +1372,7 @@ IS  - 2
 VL  - 10
 SN  - 0019-9958
 LB  - younger1967
-N1  - Rujukan [64] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [71] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -1263,7 +1385,7 @@ PY  - 2004
 PB  - Association for Computational Linguistics
 SP  - 50-57
 LB  - nivre2004
-N1  - Rujukan [65] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [72] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -1277,7 +1399,7 @@ PY  - 2014
 PB  - Association for Computational Linguistics
 SP  - 740-750
 LB  - chen2014
-N1  - Rujukan [66] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [73] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - GEN
@@ -1294,7 +1416,7 @@ KW  - FOS: Computer and information sciences
 PY  - 2016
 PB  - arXiv
 LB  - dozat2016
-N1  - Rujukan [67] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [74] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -1313,7 +1435,7 @@ VL  - 28
 SN  - 0891-2017
 SN  - 1530-9312
 LB  - gildea2002
-N1  - Rujukan [68] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [75] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -1330,7 +1452,7 @@ PY  - 2017
 PB  - Association for Computational Linguistics
 SP  - 188-197
 LB  - lee2017
-N1  - Rujukan [69] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [76] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -1344,7 +1466,7 @@ PB  - Association for Computational Linguistics
 SP  - 539
 VL  - 2
 LB  - hearst1992
-N1  - Rujukan [70] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [77] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -1361,7 +1483,7 @@ PB  - Association for Computational Linguistics
 SP  - 1003
 VL  - 2
 LB  - mintz2009
-N1  - Rujukan [71] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [78] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -1379,7 +1501,7 @@ PY  - 2014
 PB  - Association for Computational Linguistics
 SP  - 27-35
 LB  - pontiki2014
-N1  - Rujukan [72] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [79] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -1395,7 +1517,7 @@ PY  - 2019
 PB  - Association for Computational Linguistics
 SP  - 276-286
 LB  - clark2019
-N1  - Rujukan [73] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [80] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -1409,7 +1531,7 @@ PB  - IEEE
 SP  - 181-184
 VL  - 1
 LB  - kneser1995
-N1  - Rujukan [74] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [81] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -1427,7 +1549,7 @@ IS  - 4
 VL  - 13
 SN  - 0885-2308
 LB  - chen1999
-N1  - Rujukan [75] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [82] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -1447,7 +1569,7 @@ VL  - 5
 SN  - 1045-9227
 SN  - 1941-0093
 LB  - bengio1994
-N1  - Rujukan [76] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [83] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -1466,7 +1588,7 @@ VL  - 9
 SN  - 0899-7667
 SN  - 1530-888X
 LB  - hochreiter1997
-N1  - Rujukan [77] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [84] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -1485,7 +1607,7 @@ PY  - 2014
 PB  - Association for Computational Linguistics
 SP  - 1724-1734
 LB  - cho2014
-N1  - Rujukan [78] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [85] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - GEN
@@ -1502,7 +1624,7 @@ KW  - FOS: Computer and information sciences
 PY  - 2012
 PB  - arXiv
 LB  - pascanu2012
-N1  - Rujukan [79] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [86] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -1521,7 +1643,7 @@ SP  - 135-146
 VL  - 5
 SN  - 2307-387X
 LB  - bojanowski2017
-N1  - Rujukan [80] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [87] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -1536,7 +1658,7 @@ PY  - 2014
 PB  - Association for Computational Linguistics
 SP  - 1532-1543
 LB  - pennington2014
-N1  - Rujukan [81] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [88] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -1550,7 +1672,7 @@ PY  - 2018
 PB  - Association for Computational Linguistics
 SP  - 66-71
 LB  - kudo2018
-N1  - Rujukan [82] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [89] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -1564,7 +1686,20 @@ PY  - 2019
 PB  - Association for Computational Linguistics
 SP  - 3980-3990
 LB  - reimers2019
-N1  - Rujukan [83] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [90] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+ER  - 
+
+TY  - CPAPER
+DO  - 10.18653/v1/d19-1006
+UR  - http://dx.doi.org/10.18653/v1/D19-1006
+TI  - How Contextual are Contextualized Word Representations? Comparing the Geometry of BERT, ELMo, and GPT-2 Embeddings
+T2  - Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP)
+AU  - Ethayarajh, Kawin
+PY  - 2019
+PB  - Association for Computational Linguistics
+SP  - 55-65
+LB  - ethayarajh2019
+N1  - Rujukan [91] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - GEN
@@ -1586,7 +1721,89 @@ KW  - FOS: Computer and information sciences
 PY  - 2021
 PB  - arXiv
 LB  - su2021
-N1  - Rujukan [84] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [92] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+ER  - 
+
+TY  - GEN
+T1  - Neural Machine Translation by Jointly Learning to Align and Translate
+AU  - Bahdanau, Dzmitry
+AU  - Cho, Kyunghyun
+AU  - Bengio, Yoshua
+DO  - 10.48550/ARXIV.1409.0473
+UR  - https://arxiv.org/abs/1409.0473
+AB  - Neural machine translation is a recently proposed approach to machine translation. Unlike the traditional statistical machine translation, the neural machine translation aims at building a single neural network that can be jointly tuned to maximize the translation performance. The models proposed recently for neural machine translation often belong to a family of encoder-decoders and consists of an encoder that encodes a source sentence into a fixed-length vector from which a decoder generates a translation. In this paper, we conjecture that the use of a fixed-length vector is a bottleneck in improving the performance of this basic encoder-decoder architecture, and propose to extend this by allowing a model to automatically (soft-)search for parts of a source sentence that are relevant to predicting a target word, without having to form these parts as a hard segment explicitly. With this new approach, we achieve a translation performance comparable to the existing state-of-the-art phrase-based system on the task of English-to-French translation. Furthermore, qualitative analysis reveals that the (soft-)alignments found by the model agree well with our intuition.
+KW  - Computation and Language (cs.CL)
+KW  - Machine Learning (cs.LG)
+KW  - Neural and Evolutionary Computing (cs.NE)
+KW  - Machine Learning (stat.ML)
+KW  - FOS: Computer and information sciences
+KW  - FOS: Computer and information sciences
+PY  - 2014
+PB  - arXiv
+LB  - bahdanau2014
+N1  - Rujukan [93] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+ER  - 
+
+TY  - CPAPER
+DO  - 10.18653/v1/d15-1166
+UR  - http://dx.doi.org/10.18653/v1/D15-1166
+TI  - Effective Approaches to Attention-based Neural Machine Translation
+T2  - Proceedings of the 2015 Conference on Empirical Methods in Natural Language Processing
+AU  - Luong, Thang
+AU  - Pham, Hieu
+AU  - Manning, Christopher D.
+PY  - 2015
+PB  - Association for Computational Linguistics
+SP  - 1412-1421
+LB  - luong2015
+N1  - Rujukan [94] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+ER  - 
+
+TY  - GEN
+T1  - Google's Neural Machine Translation System: Bridging the Gap between Human and Machine Translation
+AU  - Wu, Yonghui
+AU  - Schuster, Mike
+AU  - Chen, Zhifeng
+AU  - Le, Quoc V.
+AU  - Norouzi, Mohammad
+AU  - Macherey, Wolfgang
+AU  - Krikun, Maxim
+AU  - Cao, Yuan
+AU  - Gao, Qin
+AU  - Macherey, Klaus
+AU  - Klingner, Jeff
+AU  - Shah, Apurva
+AU  - Johnson, Melvin
+AU  - Liu, Xiaobing
+AU  - Kaiser, Łukasz
+AU  - Gouws, Stephan
+AU  - Kato, Yoshikiyo
+AU  - Kudo, Taku
+AU  - Kazawa, Hideto
+AU  - Stevens, Keith
+AU  - Kurian, George
+AU  - Patil, Nishant
+AU  - Wang, Wei
+AU  - Young, Cliff
+AU  - Smith, Jason
+AU  - Riesa, Jason
+AU  - Rudnick, Alex
+AU  - Vinyals, Oriol
+AU  - Corrado, Greg
+AU  - Hughes, Macduff
+AU  - Dean, Jeffrey
+DO  - 10.48550/ARXIV.1609.08144
+UR  - https://arxiv.org/abs/1609.08144
+AB  - Neural Machine Translation (NMT) is an end-to-end learning approach for automated translation, with the potential to overcome many of the weaknesses of conventional phrase-based translation systems. Unfortunately, NMT systems are known to be computationally expensive both in training and in translation inference. Also, most NMT systems have difficulty with rare words. These issues have hindered NMT's use in practical deployments and services, where both accuracy and speed are essential. In this work, we present GNMT, Google's Neural Machine Translation system, which attempts to address many of these issues. Our model consists of a deep LSTM network with 8 encoder and 8 decoder layers using attention and residual connections. To improve parallelism and therefore decrease training time, our attention mechanism connects the bottom layer of the decoder to the top layer of the encoder. To accelerate the final translation speed, we employ low-precision arithmetic during inference computations. To improve handling of rare words, we divide words into a limited set of common sub-word units ("wordpieces") for both input and output. This method provides a good balance between the flexibility of "character"-delimited models and the efficiency of "word"-delimited models, naturally handles translation of rare words, and ultimately improves the overall accuracy of the system. Our beam search technique employs a length-normalization procedure and uses a coverage penalty, which encourages generation of an output sentence that is most likely to cover all the words in the source sentence. On the WMT'14 English-to-French and English-to-German benchmarks, GNMT achieves competitive results to state-of-the-art. Using a human side-by-side evaluation on a set of isolated simple sentences, it reduces translation errors by an average of 60% compared to Google's phrase-based production system.
+KW  - Computation and Language (cs.CL)
+KW  - Artificial Intelligence (cs.AI)
+KW  - Machine Learning (cs.LG)
+KW  - FOS: Computer and information sciences
+KW  - FOS: Computer and information sciences
+PY  - 2016
+PB  - arXiv
+LB  - wu2016
+N1  - Rujukan [95] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -1602,7 +1819,7 @@ PY  - 2001
 PB  - Association for Computational Linguistics
 SP  - 311
 LB  - papineni2002
-N1  - Rujukan [85] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [96] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -1615,7 +1832,7 @@ PY  - 2018
 PB  - Association for Computational Linguistics
 SP  - 186-191
 LB  - post2018
-N1  - Rujukan [86] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [97] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -1628,7 +1845,23 @@ PY  - 2015
 PB  - Association for Computational Linguistics
 SP  - 392-395
 LB  - popovic2015
-N1  - Rujukan [87] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [98] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+ER  - 
+
+TY  - CPAPER
+DO  - 10.18653/v1/2020.emnlp-main.213
+UR  - http://dx.doi.org/10.18653/v1/2020.emnlp-main.213
+TI  - COMET: A Neural Framework for MT Evaluation
+T2  - Proceedings of the 2020 Conference on Empirical Methods in Natural Language Processing (EMNLP)
+AU  - Rei, Ricardo
+AU  - Stewart, Craig
+AU  - Farinha, Ana C
+AU  - Lavie, Alon
+PY  - 2020
+PB  - Association for Computational Linguistics
+SP  - 2685-2702
+LB  - rei2020
+N1  - Rujukan [99] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -1642,7 +1875,7 @@ PY  - 2017
 PB  - Association for Computational Linguistics
 SP  - 28-39
 LB  - koehn2017
-N1  - Rujukan [88] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [100] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - GEN
@@ -1698,7 +1931,22 @@ KW  - 68T50
 PY  - 2022
 PB  - arXiv
 LB  - nllb2022
-N1  - Rujukan [89] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [101] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+ER  - 
+
+TY  - CPAPER
+DO  - 10.18653/v1/p16-1009
+UR  - http://dx.doi.org/10.18653/v1/P16-1009
+TI  - Improving Neural Machine Translation Models with Monolingual Data
+T2  - Proceedings of the 54th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)
+AU  - Sennrich, Rico
+AU  - Haddow, Barry
+AU  - Birch, Alexandra
+PY  - 2016
+PB  - Association for Computational Linguistics
+SP  - 86-96
+LB  - sennrich2016balik
+N1  - Rujukan [102] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -1711,7 +1959,7 @@ PY  - 2004
 PB  - Association for Computational Linguistics
 SP  - 20-es
 LB  - mihalcea2004
-N1  - Rujukan [90] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [103] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -1729,7 +1977,7 @@ IS  - 1-7
 VL  - 30
 SN  - 0169-7552
 LB  - brin1998
-N1  - Rujukan [91] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [104] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -1746,7 +1994,38 @@ SP  - 457-479
 VL  - 22
 SN  - 1076-9757
 LB  - erkan2004
-N1  - Rujukan [92] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [105] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+ER  - 
+
+TY  - CPAPER
+DO  - 10.1145/290941.291025
+UR  - http://dx.doi.org/10.1145/290941.291025
+TI  - The use of MMR, diversity-based reranking for reordering documents and producing summaries
+T2  - Proceedings of the 21st annual international ACM SIGIR conference on Research and development in information retrieval
+AU  - Carbonell, Jaime
+AU  - Goldstein, Jade
+PY  - 1998
+DA  - 1998/08
+PB  - ACM
+SP  - 335-336
+LB  - carbonell1998
+N1  - Rujukan [106] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+ER  - 
+
+TY  - CPAPER
+DO  - 10.18653/v1/p17-1099
+UR  - http://dx.doi.org/10.18653/v1/P17-1099
+TI  - Get To The Point: Summarization with Pointer-Generator Networks
+T2  - Proceedings of the 55th Annual Meeting of the Association for
+          Computational Linguistics (Volume 1: Long Papers)
+AU  - See, Abigail
+AU  - Liu, Peter J.
+AU  - Manning, Christopher D.
+PY  - 2017
+PB  - Association for Computational Linguistics
+SP  - 1073-1083
+LB  - see2017
+N1  - Rujukan [107] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -1760,7 +2039,38 @@ PY  - 2018
 PB  - Association for Computational Linguistics
 SP  - 328-339
 LB  - howard2018
-N1  - Rujukan [93] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [108] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+ER  - 
+
+TY  - CPAPER
+DO  - 10.18653/v1/p19-1452
+UR  - http://dx.doi.org/10.18653/v1/P19-1452
+TI  - BERT Rediscovers the Classical NLP Pipeline
+T2  - Proceedings of the 57th Annual Meeting of the Association for Computational Linguistics
+AU  - Tenney, Ian
+AU  - Das, Dipanjan
+AU  - Pavlick, Ellie
+PY  - 2019
+PB  - Association for Computational Linguistics
+SP  - 4593-4601
+LB  - tenney2019
+N1  - Rujukan [109] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+ER  - 
+
+TY  - GENERIC
+DO  - 10.1007/978-1-4471-2099-5_1
+UR  - http://dx.doi.org/10.1007/978-1-4471-2099-5_1
+TI  - A Sequential Algorithm for Training Text Classifiers
+T2  - SIGIR ’94
+AU  - Lewis, David D.
+AU  - Gale, William A.
+PY  - 1994
+PB  - Springer London
+SP  - 3-12
+SN  - 9783540198895
+SN  - 9781447120995
+LB  - lewis1994
+N1  - Rujukan [110] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - GENERIC
@@ -1780,7 +2090,23 @@ SN  - 1611-3349
 SN  - 9783030323806
 SN  - 9783030323813
 LB  - sun2019
-N1  - Rujukan [94] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [111] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+ER  - 
+
+TY  - GENERIC
+DO  - 10.1016/s0079-7421(08)60536-8
+UR  - http://dx.doi.org/10.1016/S0079-7421(08)60536-8
+TI  - Catastrophic Interference in Connectionist Networks: The Sequential Learning Problem
+T2  - Psychology of Learning and Motivation
+AU  - McCloskey, Michael
+AU  - Cohen, Neal J.
+PY  - 1989
+PB  - Elsevier
+SP  - 109-165
+SN  - 0079-7421
+SN  - 9780125433242
+LB  - mccloskey1989
+N1  - Rujukan [112] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - GEN
@@ -1804,7 +2130,7 @@ KW  - FOS: Computer and information sciences
 PY  - 2021
 PB  - arXiv
 LB  - hu2021
-N1  - Rujukan [95] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [113] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - GEN
@@ -1822,7 +2148,64 @@ KW  - FOS: Computer and information sciences
 PY  - 2023
 PB  - arXiv
 LB  - dettmers2023
-N1  - Rujukan [96] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [114] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+ER  - 
+
+TY  - CPAPER
+DO  - 10.18653/v1/2021.acl-long.568
+UR  - http://dx.doi.org/10.18653/v1/2021.acl-long.568
+TI  - Intrinsic Dimensionality Explains the Effectiveness of Language Model Fine-Tuning
+T2  - Proceedings of the 59th Annual Meeting of the Association for Computational Linguistics and the 11th International Joint Conference on Natural Language Processing (Volume 1: Long Papers)
+AU  - Aghajanyan, Armen
+AU  - Gupta, Sonal
+AU  - Zettlemoyer, Luke
+PY  - 2021
+PB  - Association for Computational Linguistics
+SP  - 7319-7328
+LB  - aghajanyan2021
+N1  - Rujukan [115] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+ER  - 
+
+TY  - GEN
+T1  - Parameter-Efficient Transfer Learning for NLP
+AU  - Houlsby, Neil
+AU  - Giurgiu, Andrei
+AU  - Jastrzebski, Stanislaw
+AU  - Morrone, Bruna
+AU  - de Laroussilhe, Quentin
+AU  - Gesmundo, Andrea
+AU  - Attariyan, Mona
+AU  - Gelly, Sylvain
+DO  - 10.48550/ARXIV.1902.00751
+UR  - https://arxiv.org/abs/1902.00751
+AB  - Fine-tuning large pre-trained models is an effective transfer mechanism in NLP. However, in the presence of many downstream tasks, fine-tuning is parameter inefficient: an entire new model is required for every task. As an alternative, we propose transfer with adapter modules. Adapter modules yield a compact and extensible model; they add only a few trainable parameters per task, and new tasks can be added without revisiting previous ones. The parameters of the original network remain fixed, yielding a high degree of parameter sharing. To demonstrate adapter's effectiveness, we transfer the recently proposed BERT Transformer model to 26 diverse text classification tasks, including the GLUE benchmark. Adapters attain near state-of-the-art performance, whilst adding only a few parameters per task. On GLUE, we attain within 0.4% of the performance of full fine-tuning, adding only 3.6% parameters per task. By contrast, fine-tuning trains 100% of the parameters per task.
+KW  - Machine Learning (cs.LG)
+KW  - Computation and Language (cs.CL)
+KW  - Machine Learning (stat.ML)
+KW  - FOS: Computer and information sciences
+KW  - FOS: Computer and information sciences
+PY  - 2019
+PB  - arXiv
+LB  - houlsby2019
+N1  - Rujukan [116] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+ER  - 
+
+TY  - GEN
+T1  - On the Stability of Fine-tuning BERT: Misconceptions, Explanations, and Strong Baselines
+AU  - Mosbach, Marius
+AU  - Andriushchenko, Maksym
+AU  - Klakow, Dietrich
+DO  - 10.48550/ARXIV.2006.04884
+UR  - https://arxiv.org/abs/2006.04884
+AB  - Fine-tuning pre-trained transformer-based language models such as BERT has become a common practice dominating leaderboards across various NLP benchmarks. Despite the strong empirical performance of fine-tuned models, fine-tuning is an unstable process: training the same model with multiple random seeds can result in a large variance of the task performance. Previous literature (Devlin et al., 2019; Lee et al., 2020; Dodge et al., 2020) identified two potential reasons for the observed instability: catastrophic forgetting and small size of the fine-tuning datasets. In this paper, we show that both hypotheses fail to explain the fine-tuning instability. We analyze BERT, RoBERTa, and ALBERT, fine-tuned on commonly used datasets from the GLUE benchmark, and show that the observed instability is caused by optimization difficulties that lead to vanishing gradients. Additionally, we show that the remaining variance of the downstream task performance can be attributed to differences in generalization where fine-tuned models with the same training loss exhibit noticeably different test performance. Based on our analysis, we present a simple but strong baseline that makes fine-tuning BERT-based models significantly more stable than the previously proposed approaches. Code to reproduce our results is available online: https://github.com/uds-lsv/bert-stable-fine-tuning.
+KW  - Machine Learning (cs.LG)
+KW  - Machine Learning (stat.ML)
+KW  - FOS: Computer and information sciences
+KW  - FOS: Computer and information sciences
+PY  - 2020
+PB  - arXiv
+LB  - mosbach2020
+N1  - Rujukan [117] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -1844,7 +2227,7 @@ PY  - 2020
 PB  - Association for Computational Linguistics
 SP  - 8440-8451
 LB  - conneau2020
-N1  - Rujukan [97] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [118] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - GEN
@@ -1867,7 +2250,7 @@ KW  - FOS: Computer and information sciences
 PY  - 2021
 PB  - arXiv
 LB  - wei2021
-N1  - Rujukan [98] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [119] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -1885,7 +2268,7 @@ IS  - 3/4
 VL  - 39
 SN  - 0006-3444
 LB  - bradley1952
-N1  - Rujukan [99] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [120] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - GEN
@@ -1907,7 +2290,7 @@ KW  - FOS: Computer and information sciences
 PY  - 2023
 PB  - arXiv
 LB  - rafailov2023
-N1  - Rujukan [100] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [121] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - GEN
@@ -1973,7 +2356,7 @@ KW  - FOS: Computer and information sciences
 PY  - 2022
 PB  - arXiv
 LB  - bai2022
-N1  - Rujukan [101] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [122] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -1996,7 +2379,7 @@ VL  - 55
 SN  - 0360-0300
 SN  - 1557-7341
 LB  - liu2023prompt
-N1  - Rujukan [102] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [123] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - GEN
@@ -2016,7 +2399,7 @@ KW  - FOS: Computer and information sciences
 PY  - 2021
 PB  - arXiv
 LB  - zhao2021
-N1  - Rujukan [103] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [124] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - GEN
@@ -2040,7 +2423,7 @@ KW  - FOS: Computer and information sciences
 PY  - 2022
 PB  - arXiv
 LB  - wei2022cot
-N1  - Rujukan [104] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [125] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - GEN
@@ -2063,7 +2446,7 @@ KW  - FOS: Computer and information sciences
 PY  - 2022
 PB  - arXiv
 LB  - wang2022
-N1  - Rujukan [105] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [126] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - GEN
@@ -2121,7 +2504,7 @@ KW  - FOS: Computer and information sciences
 PY  - 2024
 PB  - arXiv
 LB  - qwen2024
-N1  - Rujukan [106] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [127] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - GEN
@@ -2140,7 +2523,7 @@ KW  - FOS: Computer and information sciences
 PY  - 2022
 PB  - arXiv
 LB  - dettmers2022
-N1  - Rujukan [107] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [128] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -2158,7 +2541,7 @@ PY  - 2023
 PB  - Association for Computational Linguistics
 SP  - 4895-4901
 LB  - ainslie2023
-N1  - Rujukan [108] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [129] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - GEN
@@ -2177,7 +2560,7 @@ KW  - FOS: Computer and information sciences
 PY  - 2019
 PB  - arXiv
 LB  - holtzman2019
-N1  - Rujukan [109] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [130] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - GEN
@@ -2195,7 +2578,7 @@ KW  - FOS: Computer and information sciences
 PY  - 2022
 PB  - arXiv
 LB  - leviathan2022
-N1  - Rujukan [110] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [131] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - GEN
@@ -2220,7 +2603,7 @@ KW  - FOS: Computer and information sciences
 PY  - 2020
 PB  - arXiv
 LB  - kaplan2020
-N1  - Rujukan [111] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [132] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - GEN
@@ -2257,7 +2640,7 @@ KW  - FOS: Computer and information sciences
 PY  - 2022
 PB  - arXiv
 LB  - hoffmann2022
-N1  - Rujukan [112] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [133] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - GEN
@@ -2276,7 +2659,7 @@ KW  - FOS: Computer and information sciences
 PY  - 2015
 PB  - arXiv
 LB  - hinton2015
-N1  - Rujukan [113] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [134] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -2303,7 +2686,7 @@ VL  - 55
 SN  - 0360-0300
 SN  - 1557-7341
 LB  - ji2023
-N1  - Rujukan [114] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [135] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -2323,7 +2706,7 @@ VL  - 19
 SN  - 2620-6390
 SN  - 2086-4981
 LB  - apridal2026
-N1  - Rujukan [115] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [136] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -2342,7 +2725,7 @@ VL  - 4
 SN  - 1554-0669
 SN  - 1554-0677
 LB  - robertson2009
-N1  - Rujukan [116] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [137] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -2362,7 +2745,7 @@ PY  - 2020
 PB  - Association for Computational Linguistics
 SP  - 6769-6781
 LB  - karpukhin2020
-N1  - Rujukan [117] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [138] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - GEN
@@ -2380,7 +2763,7 @@ KW  - FOS: Computer and information sciences
 PY  - 2018
 PB  - arXiv
 LB  - oord2018
-N1  - Rujukan [118] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [139] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -2396,7 +2779,7 @@ DA  - 2009/07/19
 PB  - ACM
 SP  - 758-759
 LB  - cormack2009
-N1  - Rujukan [119] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [140] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - GEN
@@ -2421,7 +2804,7 @@ KW  - FOS: Computer and information sciences
 PY  - 2023
 PB  - arXiv
 LB  - gao2023
-N1  - Rujukan [120] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [141] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -2436,7 +2819,7 @@ PY  - 2018
 PB  - Association for Computational Linguistics
 SP  - 784-789
 LB  - rajpurkar2018
-N1  - Rujukan [121] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [142] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -2457,7 +2840,7 @@ SP  - 157-173
 VL  - 12
 SN  - 2307-387X
 LB  - liu2023c
-N1  - Rujukan [122] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [143] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -2477,7 +2860,7 @@ VL  - 7
 SN  - 2332-7790
 SN  - 2372-2096
 LB  - johnson2021
-N1  - Rujukan [123] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [144] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -2497,7 +2880,7 @@ SN  - 0162-8828
 SN  - 2160-9292
 SN  - 1939-3539
 LB  - malkov2020
-N1  - Rujukan [124] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [145] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -2516,7 +2899,7 @@ IS  - 1
 VL  - 33
 SN  - 0162-8828
 LB  - jegou2011
-N1  - Rujukan [125] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [146] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -2533,7 +2916,7 @@ PY  - 2020
 PB  - Association for Computational Linguistics
 SP  - 4320-4333
 LB  - herzig2020
-N1  - Rujukan [126] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [147] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - GEN
@@ -2555,7 +2938,7 @@ KW  - FOS: Computer and information sciences
 PY  - 2023
 PB  - arXiv
 LB  - schick2023
-N1  - Rujukan [127] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [148] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - GEN
@@ -2578,7 +2961,7 @@ KW  - FOS: Computer and information sciences
 PY  - 2022
 PB  - arXiv
 LB  - yao2022
-N1  - Rujukan [128] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [149] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - BOOK
@@ -2594,7 +2977,7 @@ PB  - Cambridge University Press
 SN  - 9780521865715
 SN  - 9780511809071
 LB  - manning2008
-N1  - Rujukan [129] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [150] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -2613,7 +2996,7 @@ VL  - 20
 SN  - 1046-8188
 SN  - 1558-2868
 LB  - jarvelin2002
-N1  - Rujukan [130] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [151] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - GEN
@@ -2632,7 +3015,7 @@ KW  - FOS: Computer and information sciences
 PY  - 2019
 PB  - arXiv
 LB  - zhang2019
-N1  - Rujukan [131] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [152] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -2648,7 +3031,7 @@ PY  - 2024
 PB  - Association for Computational Linguistics
 SP  - 150-158
 LB  - es2024
-N1  - Rujukan [132] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [153] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - GEN
@@ -2676,7 +3059,7 @@ KW  - FOS: Computer and information sciences
 PY  - 2023
 PB  - arXiv
 LB  - zheng2023
-N1  - Rujukan [133] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [154] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -2694,7 +3077,7 @@ VL  - 22
 SN  - 0162-1459
 SN  - 1537-274X
 LB  - wilson1927
-N1  - Rujukan [134] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [155] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -2712,7 +3095,7 @@ VL  - 20
 SN  - 0013-1644
 SN  - 1552-3888
 LB  - cohen1960
-N1  - Rujukan [135] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [156] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -2730,7 +3113,7 @@ IS  - 1
 VL  - 33
 SN  - 0006-341X
 LB  - landis1977
-N1  - Rujukan [136] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [157] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -2746,7 +3129,7 @@ PY  - 2023
 PB  - Association for Computational Linguistics
 SP  - 1762-1777
 LB  - gao2023hyde
-N1  - Rujukan [137] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [158] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - GEN
@@ -2764,22 +3147,7 @@ KW  - FOS: Computer and information sciences
 PY  - 2019
 PB  - arXiv
 LB  - nogueira2019
-N1  - Rujukan [138] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
-ER  - 
-
-TY  - CPAPER
-DO  - 10.1145/290941.291025
-UR  - http://dx.doi.org/10.1145/290941.291025
-TI  - The use of MMR, diversity-based reranking for reordering documents and producing summaries
-T2  - Proceedings of the 21st annual international ACM SIGIR conference on Research and development in information retrieval
-AU  - Carbonell, Jaime
-AU  - Goldstein, Jade
-PY  - 1998
-DA  - 1998/08
-PB  - ACM
-SP  - 335-336
-LB  - carbonell1998
-N1  - Rujukan [139] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [159] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -2796,49 +3164,67 @@ IS  - 1
 VL  - 7
 SN  - 1471-2105
 LB  - varma2006
-N1  - Rujukan [140] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [160] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
-DO  - 10.1145/3533378
-UR  - http://dx.doi.org/10.1145/3533378
-TI  - Challenges in Deploying Machine Learning: A Survey of Case Studies
-T2  - ACM Computing Surveys
-AU  - Paleyes, Andrei
-AU  - Urma, Raoul-Gabriel
-AU  - Lawrence, Neil D.
-PY  - 2022
-DA  - 2022/12/07
-PB  - Association for Computing Machinery (ACM)
-SP  - 1-29
-IS  - 6
-VL  - 55
-SN  - 0360-0300
-SN  - 1557-7341
-LB  - paleyes2022
-N1  - Rujukan [141] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+DO  - 10.3390/make3020020
+UR  - http://dx.doi.org/10.3390/make3020020
+TI  - Towards CRISP-ML(Q): A Machine Learning Process Model with Quality Assurance Methodology
+T2  - Machine Learning and Knowledge Extraction
+AU  - Studer, Stefan
+AU  - Bui, Thanh Binh
+AU  - Drescher, Christian
+AU  - Hanuschkin, Alexander
+AU  - Winkler, Ludwig
+AU  - Peters, Steven
+AU  - Müller, Klaus-Robert
+PY  - 2021
+DA  - 2021/04/22
+PB  - MDPI AG
+SP  - 392-413
+IS  - 2
+VL  - 3
+SN  - 2504-4990
+LB  - studer2021
+N1  - Rujukan [161] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
-TY  - CPAPER
-DO  - 10.1109/icse-seip.2019.00042
-UR  - http://dx.doi.org/10.1109/ICSE-SEIP.2019.00042
-TI  - Software Engineering for Machine Learning: A Case Study
-T2  - 2019 IEEE/ACM 41st International Conference on Software Engineering: Software Engineering in Practice (ICSE-SEIP)
-AU  - Amershi, Saleema
-AU  - Begel, Andrew
-AU  - Bird, Christian
-AU  - DeLine, Robert
-AU  - Gall, Harald
-AU  - Kamar, Ece
-AU  - Nagappan, Nachiappan
-AU  - Nushi, Besmira
-AU  - Zimmermann, Thomas
-PY  - 2019
-DA  - 2019/05
-PB  - IEEE
-SP  - 291-300
-LB  - amershi2019
-N1  - Rujukan [142] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+TY  - JOUR
+DO  - 10.1186/1472-6947-12-8
+UR  - http://dx.doi.org/10.1186/1472-6947-12-8
+TI  - Predicting sample size required for classification performance
+T2  - BMC Medical Informatics and Decision Making
+AU  - Figueroa, Rosa L
+AU  - Zeng-Treitler, Qing
+AU  - Kandula, Sasikiran
+AU  - Ngo, Long H
+PY  - 2012
+DA  - 2012/02/15
+PB  - Springer Science and Business Media LLC
+IS  - 1
+VL  - 12
+SN  - 1472-6947
+LB  - figueroa2012
+N1  - Rujukan [162] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+ER  - 
+
+TY  - JOUR
+DO  - 10.1016/j.patter.2023.100804
+UR  - http://dx.doi.org/10.1016/j.patter.2023.100804
+TI  - Leakage and the reproducibility crisis in machine-learning-based science
+T2  - Patterns
+AU  - Kapoor, Sayash
+AU  - Narayanan, Arvind
+PY  - 2023
+DA  - 2023/09
+PB  - Elsevier BV
+SP  - 100804
+IS  - 9
+VL  - 4
+SN  - 2666-3899
+LB  - kapoor2023
+N1  - Rujukan [163] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -2856,86 +3242,19 @@ DA  - 2017/12
 PB  - IEEE
 SP  - 1123-1132
 LB  - breck2017
-N1  - Rujukan [143] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [164] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
-TY  - JOUR
-DO  - 10.1145/2408776.2408794
-UR  - http://dx.doi.org/10.1145/2408776.2408794
-TI  - The tail at scale
-T2  - Communications of the ACM
-AU  - Dean, Jeffrey
-AU  - Barroso, Luiz André
-PY  - 2013
-DA  - 2013/02
-PB  - Association for Computing Machinery (ACM)
-SP  - 74-80
-IS  - 2
-VL  - 56
-SN  - 0001-0782
-SN  - 1557-7317
-LB  - dean2013
-N1  - Rujukan [144] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
-ER  - 
-
-TY  - JOUR
-DO  - 10.1287/opre.9.3.383
-UR  - http://dx.doi.org/10.1287/opre.9.3.383
-TI  - A Proof for the Queuing Formula:
-                    <i>L</i>
-                    = λ
-                    <i>W</i>
-T2  - Operations Research
-AU  - Little, John D. C.
-PY  - 1961
-DA  - 1961/06
-PB  - Institute for Operations Research and the Management Sciences (INFORMS)
-SP  - 383-387
-IS  - 3
-VL  - 9
-SN  - 0030-364X
-SN  - 1526-5463
-LB  - little1961
-N1  - Rujukan [145] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
-ER  - 
-
-TY  - CPAPER
-DO  - 10.1145/3600006.3613165
-UR  - http://dx.doi.org/10.1145/3600006.3613165
-TI  - Efficient Memory Management for Large Language Model Serving with PagedAttention
-T2  - Proceedings of the 29th Symposium on Operating Systems Principles
-AU  - Kwon, Woosuk
-AU  - Li, Zhuohan
-AU  - Zhuang, Siyuan
-AU  - Sheng, Ying
-AU  - Zheng, Lianmin
-AU  - Yu, Cody Hao
-AU  - Gonzalez, Joseph
-AU  - Zhang, Hao
-AU  - Stoica, Ion
+TY  - RPRT
+DO  - 10.6028/nist.ai.100-1
+UR  - http://dx.doi.org/10.6028/NIST.AI.100-1
+TI  - Artificial Intelligence Risk Management Framework (AI RMF 1.0)
+AU  - Tabassi, Elham
 PY  - 2023
-DA  - 2023/10/23
-PB  - ACM
-SP  - 611-626
-LB  - kwon2023
-N1  - Rujukan [146] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
-ER  - 
-
-TY  - CPAPER
-DO  - 10.1145/3097983.3097992
-UR  - http://dx.doi.org/10.1145/3097983.3097992
-TI  - Peeking at A/B Tests
-T2  - Proceedings of the 23rd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining
-AU  - Johari, Ramesh
-AU  - Koomen, Pete
-AU  - Pekelis, Leonid
-AU  - Walsh, David
-PY  - 2017
-DA  - 2017/08/13
-PB  - ACM
-SP  - 1517-1525
-LB  - johari2017
-N1  - Rujukan [147] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+DA  - 2023/01/26
+PB  - National Institute of Standards and Technology (U.S.)
+LB  - nist2023
+N1  - Rujukan [165] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -2954,7 +3273,25 @@ DA  - 2023/11/26
 PB  - ACM
 SP  - 79-90
 LB  - greshake2023
-N1  - Rujukan [148] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [166] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+ER  - 
+
+TY  - JOUR
+DO  - 10.1142/s0218488502001648
+UR  - http://dx.doi.org/10.1142/S0218488502001648
+TI  - k-ANONYMITY: A MODEL FOR PROTECTING PRIVACY
+T2  - International Journal of Uncertainty, Fuzziness and Knowledge-Based Systems
+AU  - SWEENEY, LATANYA
+PY  - 2002
+DA  - 2002/10
+PB  - World Scientific Pub Co Pte Ltd
+SP  - 557-570
+IS  - 05
+VL  - 10
+SN  - 0218-4885
+SN  - 1793-6411
+LB  - sweeney2002
+N1  - Rujukan [167] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - GEN
@@ -2975,7 +3312,7 @@ KW  - FOS: Computer and information sciences
 PY  - 2018
 PB  - arXiv
 LB  - carlini2018
-N1  - Rujukan [149] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [168] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - GENERIC
@@ -2995,7 +3332,56 @@ SN  - 1611-3349
 SN  - 9783540327318
 SN  - 9783540327325
 LB  - dwork2006
-N1  - Rujukan [150] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [169] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+ER  - 
+
+TY  - CPAPER
+DO  - 10.1109/sp.2017.41
+UR  - http://dx.doi.org/10.1109/SP.2017.41
+TI  - Membership Inference Attacks Against Machine Learning Models
+T2  - 2017 IEEE Symposium on Security and Privacy (SP)
+AU  - Shokri, Reza
+AU  - Stronati, Marco
+AU  - Song, Congzheng
+AU  - Shmatikov, Vitaly
+PY  - 2017
+DA  - 2017/05
+PB  - IEEE
+SP  - 3-18
+LB  - shokri2017
+N1  - Rujukan [170] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+ER  - 
+
+TY  - CPAPER
+DO  - 10.18653/v1/p19-1561
+UR  - http://dx.doi.org/10.18653/v1/P19-1561
+TI  - Combating Adversarial Misspellings with Robust Word Recognition
+T2  - Proceedings of the 57th Annual Meeting of the Association for Computational Linguistics
+AU  - Pruthi, Danish
+AU  - Dhingra, Bhuwan
+AU  - Lipton, Zachary C.
+PY  - 2019
+PB  - Association for Computational Linguistics
+SP  - 5582-5591
+LB  - pruthi2019
+N1  - Rujukan [171] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+ER  - 
+
+TY  - GEN
+T1  - Selective Classification for Deep Neural Networks
+AU  - Geifman, Yonatan
+AU  - El-Yaniv, Ran
+DO  - 10.48550/ARXIV.1705.08500
+UR  - https://arxiv.org/abs/1705.08500
+AB  - Selective classification techniques (also known as reject option) have not yet been considered in the context of deep neural networks (DNNs). These techniques can potentially significantly improve DNNs prediction performance by trading-off coverage. In this paper we propose a method to construct a selective classifier given a trained neural network. Our method allows a user to set a desired risk level. At test time, the classifier rejects instances as needed, to grant the desired risk (with high probability). Empirical results over CIFAR and ImageNet convincingly demonstrate the viability of our method, which opens up possibilities to operate DNNs in mission-critical applications. For example, using our method an unprecedented 2% error in top-5 ImageNet classification can be guaranteed with probability 99.9%, and almost 60% test coverage.
+KW  - Machine Learning (cs.LG)
+KW  - Artificial Intelligence (cs.AI)
+KW  - FOS: Computer and information sciences
+KW  - FOS: Computer and information sciences
+PY  - 2017
+PB  - arXiv
+LB  - geifman2017
+N1  - Rujukan [172] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -3012,7 +3398,7 @@ DA  - 2021/03
 PB  - ACM
 SP  - 610-623
 LB  - bender2021
-N1  - Rujukan [151] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [173] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -3028,7 +3414,7 @@ PY  - 2020
 PB  - Association for Computational Linguistics
 SP  - 5454-5476
 LB  - blodgett2020
-N1  - Rujukan [152] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [174] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -3050,7 +3436,7 @@ VL  - 46
 SN  - 0360-0300
 SN  - 1557-7341
 LB  - gama2014
-N1  - Rujukan [153] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [175] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -3072,5 +3458,126 @@ DA  - 2019/01/29
 PB  - ACM
 SP  - 220-229
 LB  - mitchell2019
-N1  - Rujukan [154] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [176] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+ER  - 
+
+TY  - JOUR
+DO  - 10.1145/3533378
+UR  - http://dx.doi.org/10.1145/3533378
+TI  - Challenges in Deploying Machine Learning: A Survey of Case Studies
+T2  - ACM Computing Surveys
+AU  - Paleyes, Andrei
+AU  - Urma, Raoul-Gabriel
+AU  - Lawrence, Neil D.
+PY  - 2022
+DA  - 2022/12/07
+PB  - Association for Computing Machinery (ACM)
+SP  - 1-29
+IS  - 6
+VL  - 55
+SN  - 0360-0300
+SN  - 1557-7341
+LB  - paleyes2022
+N1  - Rujukan [177] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+ER  - 
+
+TY  - CPAPER
+DO  - 10.1109/icse-seip.2019.00042
+UR  - http://dx.doi.org/10.1109/ICSE-SEIP.2019.00042
+TI  - Software Engineering for Machine Learning: A Case Study
+T2  - 2019 IEEE/ACM 41st International Conference on Software Engineering: Software Engineering in Practice (ICSE-SEIP)
+AU  - Amershi, Saleema
+AU  - Begel, Andrew
+AU  - Bird, Christian
+AU  - DeLine, Robert
+AU  - Gall, Harald
+AU  - Kamar, Ece
+AU  - Nagappan, Nachiappan
+AU  - Nushi, Besmira
+AU  - Zimmermann, Thomas
+PY  - 2019
+DA  - 2019/05
+PB  - IEEE
+SP  - 291-300
+LB  - amershi2019
+N1  - Rujukan [178] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+ER  - 
+
+TY  - JOUR
+DO  - 10.1145/2408776.2408794
+UR  - http://dx.doi.org/10.1145/2408776.2408794
+TI  - The tail at scale
+T2  - Communications of the ACM
+AU  - Dean, Jeffrey
+AU  - Barroso, Luiz André
+PY  - 2013
+DA  - 2013/02
+PB  - Association for Computing Machinery (ACM)
+SP  - 74-80
+IS  - 2
+VL  - 56
+SN  - 0001-0782
+SN  - 1557-7317
+LB  - dean2013
+N1  - Rujukan [179] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+ER  - 
+
+TY  - JOUR
+DO  - 10.1287/opre.9.3.383
+UR  - http://dx.doi.org/10.1287/opre.9.3.383
+TI  - A Proof for the Queuing Formula:
+                    <i>L</i>
+                    = λ
+                    <i>W</i>
+T2  - Operations Research
+AU  - Little, John D. C.
+PY  - 1961
+DA  - 1961/06
+PB  - Institute for Operations Research and the Management Sciences (INFORMS)
+SP  - 383-387
+IS  - 3
+VL  - 9
+SN  - 0030-364X
+SN  - 1526-5463
+LB  - little1961
+N1  - Rujukan [180] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+ER  - 
+
+TY  - CPAPER
+DO  - 10.1145/3600006.3613165
+UR  - http://dx.doi.org/10.1145/3600006.3613165
+TI  - Efficient Memory Management for Large Language Model Serving with PagedAttention
+T2  - Proceedings of the 29th Symposium on Operating Systems Principles
+AU  - Kwon, Woosuk
+AU  - Li, Zhuohan
+AU  - Zhuang, Siyuan
+AU  - Sheng, Ying
+AU  - Zheng, Lianmin
+AU  - Yu, Cody Hao
+AU  - Gonzalez, Joseph
+AU  - Zhang, Hao
+AU  - Stoica, Ion
+PY  - 2023
+DA  - 2023/10/23
+PB  - ACM
+SP  - 611-626
+LB  - kwon2023
+N1  - Rujukan [181] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+ER  - 
+
+TY  - CPAPER
+DO  - 10.1145/3097983.3097992
+UR  - http://dx.doi.org/10.1145/3097983.3097992
+TI  - Peeking at A/B Tests
+T2  - Proceedings of the 23rd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining
+AU  - Johari, Ramesh
+AU  - Koomen, Pete
+AU  - Pekelis, Leonid
+AU  - Walsh, David
+PY  - 2017
+DA  - 2017/08/13
+PB  - ACM
+SP  - 1517-1525
+LB  - johari2017
+N1  - Rujukan [182] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
 ER  - 

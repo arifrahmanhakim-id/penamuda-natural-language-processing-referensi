@@ -1,0 +1,34 @@
+[1] Algoritma maju untuk kalimat dua kata
+N-N 0.00028000
+N-V 0.00210000
+V-N 0.00000240
+V-V 0.00000300
+alfa 1: [0.07   0.0003]
+alfa 2: [0.0002824 0.002103 ]  P(kalimat) = 0.0023854
+P(V | kalimat) = 0.882
+
+[2] Penanda perceptron terstruktur rata-rata
+akurasi=0.967  kata baru=0.772  ciri=115935
+salah terbanyak: [('NNP', 'NNO', 162), ('NNO', 'NNP', 143), ('ADJ', 'NNO', 30), ('NNO', 'VBT', 22), ('NUM', 'NNP', 18), ('VBI', 'NNO', 17)] dari 656
+  NNO  n=4919  P=0.950 R=0.959 F1=0.954
+  NNP  n=3566  P=0.946 R=0.943 F1=0.945
+  VBT  n=1010  P=0.947 R=0.964 F1=0.956
+  VBI  n= 573  P=0.916 R=0.934 F1=0.925
+  ADJ  n= 616  P=0.958 R=0.880 F1=0.917
+  NUM  n= 878  P=0.987 R=0.976 F1=0.982
+  PPO  n=1584  P=0.993 R=0.991 F1=0.992
+
+[3] CRF pada NERGrit
+latih= 100  P=0.576 R=0.371 F1=0.451
+latih= 200  P=0.572 R=0.433 F1=0.493
+latih= 400  P=0.615 R=0.474 F1=0.535
+latih= 800  P=0.681 R=0.552 F1=0.610
+latih=1672  P=0.724 R=0.619 F1=0.668
+c1=0    ciri aktif= 72429  F1=0.659
+c1=0.1  ciri aktif= 26856  F1=0.668
+c1=1    ciri aktif=  5245  F1=0.648
+c1=3    ciri aktif=  1713  F1=0.581
+recall menurut panjang: {1: (298, 0.57), 2: (265, 0.664), 3: (69, 0.71), 4: (56, 0.554)}
+
+[4] Garis dasar kamus nama
+3634 nama  P=0.664 R=0.388 F1=0.490

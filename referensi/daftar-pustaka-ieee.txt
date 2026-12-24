@@ -41,7 +41,7 @@ Gaya IEEE, urut menurut sitasi pertama dalam buku.
 
 [20] R. Artstein and M. Poesio, “Inter-coder agreement for computational linguistics,” Comput. Linguistics, vol. 34, no. 4, pp. 555–596, 2008, doi: 10.1162/coli.07-034-R2.
 
-[21] E. M. Bender and B. Friedman, “Data statements for natural language processing: Toward mitigating system bias and enabling better science,” Trans. Assoc. Comput. Linguistics, vol. 6, pp. 587–604, 2018, doi: 10.1162/tacl_a_00041.
+[21] E. M. Bender and B. Friedman, “Data statements for natural language processing: Toward mitigating system bias and enabling better science,” Trans. Assoc. Comput. Linguist., vol. 6, pp. 587–604, 2018, doi: 10.1162/tacl_a_00041.
 
 [22] T. Gebru et al., “Datasheets for datasets,” Commun. ACM, vol. 64, no. 12, pp. 86–92, 2021, doi: 10.1145/3458723.
 
@@ -73,238 +73,294 @@ Gaya IEEE, urut menurut sitasi pertama dalam buku.
 
 [36] N. C. Haryanto, L. D. Krisnawati, and A. R. Chrismanto, “Retrieval of source documents in a text reuse system,” J. Teknol. Sist. Komput., vol. 8, no. 2, pp. 140–149, 2020, doi: 10.14710/jtsiskom.8.2.2020.140-149.
 
-[37] J. Zobel and A. Moffat, “Inverted files for text search engines,” ACM Comput. Surv., vol. 38, no. 2, p. 6, 2006, doi: 10.1145/1132956.1132959.
+[37] S. Deerwester, S. T. Dumais, G. W. Furnas, T. K. Landauer, and R. Harshman, “Indexing by latent semantic analysis,” J. Amer. Soc. Inf. Sci., vol. 41, no. 6, pp. 391–407, 1990, doi: 10.1002/(SICI)1097-4571(199009)41:6<391::AID-ASI1>3.0.CO;2-9.
 
-[38] A. Z. Broder, “On the resemblance and containment of documents,” in Proc. Compression Complexity Sequences, 1997, pp. 21–29, doi: 10.1109/SEQUEN.1997.666900.
+[38] K. Beyer, J. Goldstein, R. Ramakrishnan, and U. Shaft, “When is `nearest neighbor' meaningful?” in Proc. 7th Int. Conf. Database Theory (ICDT), 1999, pp. 217–235, doi: 10.1007/3-540-49257-7_15.
 
-[39] A. E. Hoerl and R. W. Kennard, “Ridge regression: Biased estimation for nonorthogonal problems,” Technometrics, vol. 12, no. 1, pp. 55–67, 1970, doi: 10.1080/00401706.1970.10488634.
+[39] K. Weinberger, A. Dasgupta, J. Langford, A. Smola, and J. Attenberg, “Feature hashing for large scale multitask learning,” in Proc. 26th Annu. Int. Conf. Mach. Learn. (ICML), 2009, pp. 1113–1120, doi: 10.1145/1553374.1553516.
 
-[40] N. Umar and M. A. Nur, “Application of naïve Bayes algorithm variations on Indonesian general analysis dataset for sentiment analysis,” J. RESTI (Rekayasa Sist. Teknol. Inf.), vol. 6, no. 4, pp. 585–590, 2022, doi: 10.29207/resti.v6i4.4179.
+[40] J. Zobel and A. Moffat, “Inverted files for text search engines,” ACM Comput. Surv., vol. 38, no. 2, p. 6, 2006, doi: 10.1145/1132956.1132959.
 
-[41] I. Imelda and A. R. Kurnianto, “Naïve Bayes and TF-IDF for sentiment analysis of the Covid-19 booster vaccine,” J. RESTI (Rekayasa Sist. Teknol. Inf.), vol. 7, no. 1, pp. 1–6, 2023, doi: 10.29207/resti.v7i1.4467.
+[41] A. Z. Broder, “On the resemblance and containment of documents,” in Proc. Compression Complexity Sequences, 1997, pp. 21–29, doi: 10.1109/SEQUEN.1997.666900.
 
-[42] Q. McNemar, “Note on the sampling error of the difference between correlated proportions or percentages,” Psychometrika, vol. 12, no. 2, pp. 153–157, 1947, doi: 10.1007/BF02295996.
+[42] A. E. Hoerl and R. W. Kennard, “Ridge regression: Biased estimation for nonorthogonal problems,” Technometrics, vol. 12, no. 1, pp. 55–67, 1970, doi: 10.1080/00401706.1970.10488634.
 
-[43] T. G. Dietterich, “Approximate statistical tests for comparing supervised classification learning algorithms,” Neural Comput., vol. 10, no. 7, pp. 1895–1923, 1998, doi: 10.1162/089976698300017197.
+[43] N. Umar and M. A. Nur, “Application of naïve Bayes algorithm variations on Indonesian general analysis dataset for sentiment analysis,” J. RESTI (Rekayasa Sist. Teknol. Inf.), vol. 6, no. 4, pp. 585–590, 2022, doi: 10.29207/resti.v6i4.4179.
 
-[44] B. Efron, “Bootstrap methods: Another look at the jackknife,” Ann. Statist., vol. 7, no. 1, pp. 1–26, 1979, doi: 10.1214/aos/1176344552.
+[44] I. Imelda and A. R. Kurnianto, “Naïve Bayes and TF-IDF for sentiment analysis of the Covid-19 booster vaccine,” J. RESTI (Rekayasa Sist. Teknol. Inf.), vol. 7, no. 1, pp. 1–6, 2023, doi: 10.29207/resti.v7i1.4467.
 
-[45] C. Guo, G. Pleiss, Y. Sun, and K. Q. Weinberger, “On calibration of modern neural networks,” 2017, arXiv:1706.04599, doi: 10.48550/arXiv.1706.04599.
+[45] Q. McNemar, “Note on the sampling error of the difference between correlated proportions or percentages,” Psychometrika, vol. 12, no. 2, pp. 153–157, 1947, doi: 10.1007/BF02295996.
 
-[46] N. V. Chawla, K. W. Bowyer, L. O. Hall, and W. P. Kegelmeyer, “SMOTE: Synthetic minority over-sampling technique,” J. Artif. Intell. Res., vol. 16, pp. 321–357, 2002, doi: 10.1613/jair.953.
+[46] T. G. Dietterich, “Approximate statistical tests for comparing supervised classification learning algorithms,” Neural Comput., vol. 10, no. 7, pp. 1895–1923, 1998, doi: 10.1162/089976698300017197.
 
-[47] M. T. Ribeiro, S. Singh, and C. Guestrin, “`Why should I trust you?': Explaining the predictions of any classifier,” in Proc. 22nd ACM SIGKDD Int. Conf. Knowl. Discovery Data Mining, 2016, pp. 1135–1144, doi: 10.1145/2939672.2939778.
+[47] B. Efron, “Bootstrap methods: Another look at the jackknife,” Ann. Statist., vol. 7, no. 1, pp. 1–26, 1979, doi: 10.1214/aos/1176344552.
 
-[48] S. Deerwester, S. T. Dumais, G. W. Furnas, T. K. Landauer, and R. Harshman, “Indexing by latent semantic analysis,” J. Amer. Soc. Inf. Sci., vol. 41, no. 6, pp. 391–407, 1990, doi: 10.1002/(SICI)1097-4571(199009)41:6<391::AID-ASI1>3.0.CO;2-9.
+[48] C. Guo, G. Pleiss, Y. Sun, and K. Q. Weinberger, “On calibration of modern neural networks,” 2017, arXiv:1706.04599, doi: 10.48550/arXiv.1706.04599.
 
-[49] S. Lloyd, “Least squares quantization in PCM,” IEEE Trans. Inf. Theory, vol. 28, no. 2, pp. 129–137, 1982, doi: 10.1109/TIT.1982.1056489.
+[49] N. V. Chawla, K. W. Bowyer, L. O. Hall, and W. P. Kegelmeyer, “SMOTE: Synthetic minority over-sampling technique,” J. Artif. Intell. Res., vol. 16, pp. 321–357, 2002, doi: 10.1613/jair.953.
 
-[50] P. J. Rousseeuw, “Silhouettes: A graphical aid to the interpretation and validation of cluster analysis,” J. Comput. Appl. Math., vol. 20, pp. 53–65, 1987, doi: 10.1016/0377-0427(87)90125-7.
+[50] M. T. Ribeiro, S. Singh, and C. Guestrin, “`Why should I trust you?': Explaining the predictions of any classifier,” in Proc. 22nd ACM SIGKDD Int. Conf. Knowl. Discovery Data Mining, 2016, pp. 1135–1144, doi: 10.1145/2939672.2939778.
 
-[51] D. M. Blei, “Probabilistic topic models,” Commun. ACM, vol. 55, no. 4, pp. 77–84, 2012, doi: 10.1145/2133806.2133826.
+[51] S. Lloyd, “Least squares quantization in PCM,” IEEE Trans. Inf. Theory, vol. 28, no. 2, pp. 129–137, 1982, doi: 10.1109/TIT.1982.1056489.
 
-[52] D. D. Lee and H. S. Seung, “Learning the parts of objects by non-negative matrix factorization,” Nature, vol. 401, no. 6755, pp. 788–791, 1999, doi: 10.1038/44565.
+[52] P. J. Rousseeuw, “Silhouettes: A graphical aid to the interpretation and validation of cluster analysis,” J. Comput. Appl. Math., vol. 20, pp. 53–65, 1987, doi: 10.1016/0377-0427(87)90125-7.
 
-[53] M. R\"oder, A. Both, and A. Hinneburg, “Exploring the space of topic coherence measures,” in Proc. 8th ACM Int. Conf. Web Search Data Mining (WSDM), 2015, pp. 399–408, doi: 10.1145/2684822.2685324.
+[53] F. Murtagh and P. Legendre, “Ward's hierarchical agglomerative clustering method: Which algorithms implement Ward's criterion?” J. Classif., vol. 31, no. 3, pp. 274–295, 2014, doi: 10.1007/s00357-014-9161-z.
 
-[54] M. Grootendorst, “BERTopic: Neural topic modeling with a class-based TF-IDF procedure,” 2022, arXiv:2203.05794, doi: 10.48550/arXiv.2203.05794.
+[54] L. Hubert and P. Arabie, “Comparing partitions,” J. Classif., vol. 2, no. 1, pp. 193–218, 1985, doi: 10.1007/BF01908075.
 
-[55] A. Dinakaramani, F. Rashel, A. Luthfi, and R. Manurung, “Designing an Indonesian part of speech tagset and manually tagged Indonesian corpus,” in Proc. Int. Conf. Asian Lang. Process. (IALP), 2014, pp. 66–69, doi: 10.1109/IALP.2014.6973519.
+[55] D. M. Blei, “Probabilistic topic models,” Commun. ACM, vol. 55, no. 4, pp. 77–84, 2012, doi: 10.1145/2133806.2133826.
 
-[56] L. A. Ramshaw and M. P. Marcus, “Text chunking using transformation-based learning,” in Natural Language Processing Using Very Large Corpora (Text, Speech and Language Technology). Dordrecht, The Netherlands: Springer, 1999, pp. 157–176, doi: 10.1007/978-94-017-2390-9_10.
+[56] T. L. Griffiths and M. Steyvers, “Finding scientific topics,” Proc. Natl. Acad. Sci., vol. 101, suppl. 1, pp. 5228–5235, 2004, doi: 10.1073/pnas.0307752101.
 
-[57] L. R. Rabiner, “A tutorial on hidden Markov models and selected applications in speech recognition,” Proc. IEEE, vol. 77, no. 2, pp. 257–286, 1989, doi: 10.1109/5.18626.
+[57] D. D. Lee and H. S. Seung, “Learning the parts of objects by non-negative matrix factorization,” Nature, vol. 401, no. 6755, pp. 788–791, 1999, doi: 10.1038/44565.
 
-[58] A. Viterbi, “Error bounds for convolutional codes and an asymptotically optimum decoding algorithm,” IEEE Trans. Inf. Theory, vol. 13, no. 2, pp. 260–269, 1967, doi: 10.1109/TIT.1967.1054010.
+[58] M. R\"oder, A. Both, and A. Hinneburg, “Exploring the space of topic coherence measures,” in Proc. 8th ACM Int. Conf. Web Search Data Mining (WSDM), 2015, pp. 399–408, doi: 10.1145/2684822.2685324.
 
-[59] G. D. Forney, “The Viterbi algorithm,” Proc. IEEE, vol. 61, no. 3, pp. 268–278, 1973, doi: 10.1109/PROC.1973.9030.
+[59] M. Grootendorst, “BERTopic: Neural topic modeling with a class-based TF-IDF procedure,” 2022, arXiv:2203.05794, doi: 10.48550/arXiv.2203.05794.
 
-[60] C. Sutton and A. McCallum, “An introduction to conditional random fields,” Found. Trends Mach. Learn., vol. 4, no. 4, pp. 267–373, 2012, doi: 10.1561/2200000013.
+[60] A. Dinakaramani, F. Rashel, A. Luthfi, and R. Manurung, “Designing an Indonesian part of speech tagset and manually tagged Indonesian corpus,” in Proc. Int. Conf. Asian Lang. Process. (IALP), 2014, pp. 66–69, doi: 10.1109/IALP.2014.6973519.
 
-[61] E. F. Tjong Kim Sang and F. De Meulder, “Introduction to the CoNLL-2003 shared task,” in Proc. 7th Conf. Natural Lang. Learn. (HLT-NAACL), 2003, pp. 142–147, doi: 10.3115/1119176.1119195.
+[61] L. A. Ramshaw and M. P. Marcus, “Text chunking using transformation-based learning,” in Natural Language Processing Using Very Large Corpora (Text, Speech and Language Technology). Dordrecht, The Netherlands: Springer, 1999, pp. 157–176, doi: 10.1007/978-94-017-2390-9_10.
 
-[62] G. Lample, M. Ballesteros, S. Subramanian, K. Kawakami, and C. Dyer, “Neural architectures for named entity recognition,” in Proc. Conf. North Amer. Chapter Assoc. Comput. Linguistics (NAACL-HLT), 2016, pp. 260–270, doi: 10.18653/v1/N16-1030.
+[62] L. R. Rabiner, “A tutorial on hidden Markov models and selected applications in speech recognition,” Proc. IEEE, vol. 77, no. 2, pp. 257–286, 1989, doi: 10.1109/5.18626.
 
-[63] M.-C. de Marneffe, C. D. Manning, J. Nivre, and D. Zeman, “Universal Dependencies,” Comput. Linguistics, pp. 1–54, 2021, doi: 10.1162/coli_a_00402.
+[63] A. Viterbi, “Error bounds for convolutional codes and an asymptotically optimum decoding algorithm,” IEEE Trans. Inf. Theory, vol. 13, no. 2, pp. 260–269, 1967, doi: 10.1109/TIT.1967.1054010.
 
-[64] D. H. Younger, “Recognition and parsing of context-free languages in time $n^3$,” Inf. Control, vol. 10, no. 2, pp. 189–208, 1967, doi: 10.1016/S0019-9958(67)80007-X.
+[64] G. D. Forney, “The Viterbi algorithm,” Proc. IEEE, vol. 61, no. 3, pp. 268–278, 1973, doi: 10.1109/PROC.1973.9030.
 
-[65] J. Nivre, “Incrementality in deterministic dependency parsing,” in Proc. Workshop Incremental Parsing, 2004, pp. 50–57, doi: 10.3115/1613148.1613156.
+[65] M. Collins, “Discriminative training methods for hidden Markov models: Theory and experiments with perceptron algorithms,” in Proc. Conf. Empirical Methods Natural Lang. Process. (EMNLP), vol. 10, 2002, pp. 1–8, doi: 10.3115/1118693.1118694.
 
-[66] D. Chen and C. Manning, “A fast and accurate dependency parser using neural networks,” in Proc. Conf. Empirical Methods Natural Lang. Process. (EMNLP), 2014, pp. 740–750, doi: 10.3115/v1/D14-1082.
+[66] C. Sutton and A. McCallum, “An introduction to conditional random fields,” Found. Trends Mach. Learn., vol. 4, no. 4, pp. 267–373, 2012, doi: 10.1561/2200000013.
 
-[67] T. Dozat and C. D. Manning, “Deep biaffine attention for neural dependency parsing,” 2016, arXiv:1611.01734, doi: 10.48550/arXiv.1611.01734.
+[67] E. F. Tjong Kim Sang and F. De Meulder, “Introduction to the CoNLL-2003 shared task,” in Proc. 7th Conf. Natural Lang. Learn. (HLT-NAACL), 2003, pp. 142–147, doi: 10.3115/1119176.1119195.
 
-[68] D. Gildea and D. Jurafsky, “Automatic labeling of semantic roles,” Comput. Linguistics, vol. 28, no. 3, pp. 245–288, 2002, doi: 10.1162/089120102760275983.
+[68] L. Ratinov and D. Roth, “Design challenges and misconceptions in named entity recognition,” in Proc. 13th Conf. Comput. Natural Lang. Learn. (CoNLL), 2009, pp. 147–155, doi: 10.3115/1596374.1596399.
 
-[69] K. Lee, L. He, M. Lewis, and L. Zettlemoyer, “End-to-end neural coreference resolution,” in Proc. Conf. Empirical Methods Natural Lang. Process. (EMNLP), 2017, pp. 188–197, doi: 10.18653/v1/D17-1018.
+[69] G. Lample, M. Ballesteros, S. Subramanian, K. Kawakami, and C. Dyer, “Neural architectures for named entity recognition,” in Proc. Conf. North Amer. Chapter Assoc. Comput. Linguistics (NAACL-HLT), 2016, pp. 260–270, doi: 10.18653/v1/N16-1030.
 
-[70] M. A. Hearst, “Automatic acquisition of hyponyms from large text corpora,” in Proc. 14th Conf. Comput. Linguistics (COLING), vol. 2, 1992, p. 539, doi: 10.3115/992133.992154.
+[70] M.-C. de Marneffe, C. D. Manning, J. Nivre, and D. Zeman, “Universal Dependencies,” Comput. Linguistics, pp. 1–54, 2021, doi: 10.1162/coli_a_00402.
 
-[71] M. Mintz, S. Bills, R. Snow, and D. Jurafsky, “Distant supervision for relation extraction without labeled data,” in Proc. Joint Conf. 47th Annu. Meeting ACL and 4th Int. Joint Conf. NLP, vol. 2, 2009, p. 1003, doi: 10.3115/1690219.1690287.
+[71] D. H. Younger, “Recognition and parsing of context-free languages in time $n^3$,” Inf. Control, vol. 10, no. 2, pp. 189–208, 1967, doi: 10.1016/S0019-9958(67)80007-X.
 
-[72] M. Pontiki, D. Galanis, J. Pavlopoulos, H. Papageorgiou, I. Androutsopoulos, and S. Manandhar, “SemEval-2014 task 4: Aspect based sentiment analysis,” in Proc. 8th Int. Workshop Semantic Eval. (SemEval), 2014, pp. 27–35, doi: 10.3115/v1/S14-2004.
+[72] J. Nivre, “Incrementality in deterministic dependency parsing,” in Proc. Workshop Incremental Parsing, 2004, pp. 50–57, doi: 10.3115/1613148.1613156.
 
-[73] K. Clark, U. Khandelwal, O. Levy, and C. D. Manning, “What does BERT look at? An analysis of BERT's attention,” in Proc. ACL Workshop BlackboxNLP, 2019, pp. 276–286, doi: 10.18653/v1/W19-4828.
+[73] D. Chen and C. Manning, “A fast and accurate dependency parser using neural networks,” in Proc. Conf. Empirical Methods Natural Lang. Process. (EMNLP), 2014, pp. 740–750, doi: 10.3115/v1/D14-1082.
 
-[74] R. Kneser and H. Ney, “Improved backing-off for M-gram language modeling,” in Proc. Int. Conf. Acoust., Speech, Signal Process., vol. 1, 1995, pp. 181–184, doi: 10.1109/ICASSP.1995.479394.
+[74] T. Dozat and C. D. Manning, “Deep biaffine attention for neural dependency parsing,” 2016, arXiv:1611.01734, doi: 10.48550/arXiv.1611.01734.
 
-[75] S. F. Chen and J. Goodman, “An empirical study of smoothing techniques for language modeling,” Comput. Speech Lang., vol. 13, no. 4, pp. 359–393, 1999, doi: 10.1006/csla.1999.0128.
+[75] D. Gildea and D. Jurafsky, “Automatic labeling of semantic roles,” Comput. Linguistics, vol. 28, no. 3, pp. 245–288, 2002, doi: 10.1162/089120102760275983.
 
-[76] Y. Bengio, P. Simard, and P. Frasconi, “Learning long-term dependencies with gradient descent is difficult,” IEEE Trans. Neural Netw., vol. 5, no. 2, pp. 157–166, Mar. 1994, doi: 10.1109/72.279181.
+[76] K. Lee, L. He, M. Lewis, and L. Zettlemoyer, “End-to-end neural coreference resolution,” in Proc. Conf. Empirical Methods Natural Lang. Process. (EMNLP), 2017, pp. 188–197, doi: 10.18653/v1/D17-1018.
 
-[77] S. Hochreiter and J. Schmidhuber, “Long short-term memory,” Neural Comput., vol. 9, no. 8, pp. 1735–1780, Nov. 1997, doi: 10.1162/neco.1997.9.8.1735.
+[77] M. A. Hearst, “Automatic acquisition of hyponyms from large text corpora,” in Proc. 14th Conf. Comput. Linguistics (COLING), vol. 2, 1992, p. 539, doi: 10.3115/992133.992154.
 
-[78] K. Cho et al., “Learning phrase representations using RNN encoder–decoder for statistical machine translation,” in Proc. Conf. Empirical Methods Natural Lang. Process. (EMNLP), 2014, pp. 1724–1734, doi: 10.3115/v1/D14-1179.
+[78] M. Mintz, S. Bills, R. Snow, and D. Jurafsky, “Distant supervision for relation extraction without labeled data,” in Proc. Joint Conf. 47th Annu. Meeting ACL and 4th Int. Joint Conf. NLP, vol. 2, 2009, p. 1003, doi: 10.3115/1690219.1690287.
 
-[79] R. Pascanu, T. Mikolov, and Y. Bengio, “On the difficulty of training recurrent neural networks,” 2012, arXiv:1211.5063, doi: 10.48550/arXiv.1211.5063.
+[79] M. Pontiki, D. Galanis, J. Pavlopoulos, H. Papageorgiou, I. Androutsopoulos, and S. Manandhar, “SemEval-2014 task 4: Aspect based sentiment analysis,” in Proc. 8th Int. Workshop Semantic Eval. (SemEval), 2014, pp. 27–35, doi: 10.3115/v1/S14-2004.
 
-[80] P. Bojanowski, E. Grave, A. Joulin, and T. Mikolov, “Enriching word vectors with subword information,” Trans. Assoc. Comput. Linguistics, vol. 5, pp. 135–146, 2017, doi: 10.1162/tacl_a_00051.
+[80] K. Clark, U. Khandelwal, O. Levy, and C. D. Manning, “What does BERT look at? An analysis of BERT's attention,” in Proc. ACL Workshop BlackboxNLP, 2019, pp. 276–286, doi: 10.18653/v1/W19-4828.
 
-[81] J. Pennington, R. Socher, and C. Manning, “GloVe: Global vectors for word representation,” in Proc. Conf. Empirical Methods Natural Lang. Process. (EMNLP), Doha, Qatar, 2014, pp. 1532–1543, doi: 10.3115/v1/D14-1162.
+[81] R. Kneser and H. Ney, “Improved backing-off for M-gram language modeling,” in Proc. Int. Conf. Acoust., Speech, Signal Process., vol. 1, 1995, pp. 181–184, doi: 10.1109/ICASSP.1995.479394.
 
-[82] T. Kudo and J. Richardson, “SentencePiece: A simple and language independent subword tokenizer and detokenizer for neural text processing,” in Proc. Conf. Empirical Methods Natural Lang. Process. (EMNLP): Syst. Demonstrations, 2018, pp. 66–71, doi: 10.18653/v1/D18-2012.
+[82] S. F. Chen and J. Goodman, “An empirical study of smoothing techniques for language modeling,” Comput. Speech Lang., vol. 13, no. 4, pp. 359–393, 1999, doi: 10.1006/csla.1999.0128.
 
-[83] N. Reimers and I. Gurevych, “Sentence-BERT: Sentence embeddings using Siamese BERT-networks,” in Proc. Conf. Empirical Methods Natural Lang. Process. (EMNLP-IJCNLP), Hong Kong, China, 2019, pp. 3980–3990, doi: 10.18653/v1/D19-1410.
+[83] Y. Bengio, P. Simard, and P. Frasconi, “Learning long-term dependencies with gradient descent is difficult,” IEEE Trans. Neural Netw., vol. 5, no. 2, pp. 157–166, Mar. 1994, doi: 10.1109/72.279181.
 
-[84] J. Su, Y. Lu, S. Pan, A. Murtadha, B. Wen, and Y. Liu, “RoFormer: Enhanced Transformer with rotary position embedding,” 2021, arXiv:2104.09864, doi: 10.48550/arXiv.2104.09864.
+[84] S. Hochreiter and J. Schmidhuber, “Long short-term memory,” Neural Comput., vol. 9, no. 8, pp. 1735–1780, Nov. 1997, doi: 10.1162/neco.1997.9.8.1735.
 
-[85] K. Papineni, S. Roukos, T. Ward, and W.-J. Zhu, “BLEU: A method for automatic evaluation of machine translation,” in Proc. 40th Annu. Meeting Assoc. Comput. Linguistics (ACL), Philadelphia, PA, USA, 2002, pp. 311–318, doi: 10.3115/1073083.1073135.
+[85] K. Cho et al., “Learning phrase representations using RNN encoder–decoder for statistical machine translation,” in Proc. Conf. Empirical Methods Natural Lang. Process. (EMNLP), 2014, pp. 1724–1734, doi: 10.3115/v1/D14-1179.
 
-[86] M. Post, “A call for clarity in reporting BLEU scores,” in Proc. 3rd Conf. Mach. Transl.: Res. Papers, 2018, pp. 186–191, doi: 10.18653/v1/W18-6319.
+[86] R. Pascanu, T. Mikolov, and Y. Bengio, “On the difficulty of training recurrent neural networks,” 2012, arXiv:1211.5063, doi: 10.48550/arXiv.1211.5063.
 
-[87] M. Popovi\'c, “chrF: Character n-gram F-score for automatic MT evaluation,” in Proc. 10th Workshop Statist. Mach. Transl., 2015, pp. 392–395, doi: 10.18653/v1/W15-3049.
+[87] P. Bojanowski, E. Grave, A. Joulin, and T. Mikolov, “Enriching word vectors with subword information,” Trans. Assoc. Comput. Linguistics, vol. 5, pp. 135–146, 2017, doi: 10.1162/tacl_a_00051.
 
-[88] P. Koehn and R. Knowles, “Six challenges for neural machine translation,” in Proc. 1st Workshop Neural Mach. Transl., 2017, pp. 28–39, doi: 10.18653/v1/W17-3204.
+[88] J. Pennington, R. Socher, and C. Manning, “GloVe: Global vectors for word representation,” in Proc. Conf. Empirical Methods Natural Lang. Process. (EMNLP), Doha, Qatar, 2014, pp. 1532–1543, doi: 10.3115/v1/D14-1162.
 
-[89] NLLB Team et al., “No language left behind: Scaling human-centered machine translation,” 2022, arXiv:2207.04672, doi: 10.48550/arXiv.2207.04672.
+[89] T. Kudo and J. Richardson, “SentencePiece: A simple and language independent subword tokenizer and detokenizer for neural text processing,” in Proc. Conf. Empirical Methods Natural Lang. Process. (EMNLP): Syst. Demonstrations, 2018, pp. 66–71, doi: 10.18653/v1/D18-2012.
 
-[90] R. Mihalcea, “Graph-based ranking algorithms for sentence extraction, applied to text summarization,” in Proc. ACL Interactive Poster Demonstration Sessions, 2004, pp. 20-es, doi: 10.3115/1219044.1219064.
+[90] N. Reimers and I. Gurevych, “Sentence-BERT: Sentence embeddings using Siamese BERT-networks,” in Proc. Conf. Empirical Methods Natural Lang. Process. (EMNLP-IJCNLP), Hong Kong, China, 2019, pp. 3980–3990, doi: 10.18653/v1/D19-1410.
 
-[91] S. Brin and L. Page, “The anatomy of a large-scale hypertextual Web search engine,” Comput. Netw. ISDN Syst., vol. 30, no. 1–7, pp. 107–117, 1998, doi: 10.1016/S0169-7552(98)00110-X.
+[91] K. Ethayarajh, “How contextual are contextualized word representations? Comparing the geometry of BERT, ELMo, and GPT-2 embeddings,” in Proc. Conf. Empirical Methods Natural Lang. Process. (EMNLP), 2019, pp. 55–65, doi: 10.18653/v1/D19-1006.
 
-[92] G. Erkan and D. R. Radev, “LexRank: Graph-based lexical centrality as salience in text summarization,” J. Artif. Intell. Res., vol. 22, pp. 457–479, 2004, doi: 10.1613/jair.1523.
+[92] J. Su, Y. Lu, S. Pan, A. Murtadha, B. Wen, and Y. Liu, “RoFormer: Enhanced Transformer with rotary position embedding,” 2021, arXiv:2104.09864, doi: 10.48550/arXiv.2104.09864.
 
-[93] J. Howard and S. Ruder, “Universal language model fine-tuning for text classification,” in Proc. 56th Annu. Meeting Assoc. Comput. Linguistics (ACL), vol. 1, 2018, pp. 328–339, doi: 10.18653/v1/P18-1031.
+[93] D. Bahdanau, K. Cho, and Y. Bengio, “Neural machine translation by jointly learning to align and translate,” 2014, arXiv:1409.0473, doi: 10.48550/arXiv.1409.0473.
 
-[94] C. Sun, X. Qiu, Y. Xu, and X. Huang, “How to fine-tune BERT for text classification?” in Chinese Computational Linguistics (Lecture Notes in Computer Science). Cham, Switzerland: Springer, 2019, pp. 194–206, doi: 10.1007/978-3-030-32381-3_16.
+[94] T. Luong, H. Pham, and C. D. Manning, “Effective approaches to attention-based neural machine translation,” in Proc. Conf. Empirical Methods Natural Lang. Process. (EMNLP), 2015, pp. 1412–1421, doi: 10.18653/v1/D15-1166.
 
-[95] E. J. Hu et al., “LoRA: Low-rank adaptation of large language models,” 2021, arXiv:2106.09685, doi: 10.48550/arXiv.2106.09685.
+[95] Y. Wu et al., “Google's neural machine translation system: Bridging the gap between human and machine translation,” 2016, arXiv:1609.08144, doi: 10.48550/arXiv.1609.08144.
 
-[96] T. Dettmers, A. Pagnoni, A. Holtzman, and L. Zettlemoyer, “QLoRA: Efficient finetuning of quantized LLMs,” 2023, arXiv:2305.14314, doi: 10.48550/arXiv.2305.14314.
+[96] K. Papineni, S. Roukos, T. Ward, and W.-J. Zhu, “BLEU: A method for automatic evaluation of machine translation,” in Proc. 40th Annu. Meeting Assoc. Comput. Linguistics (ACL), Philadelphia, PA, USA, 2002, pp. 311–318, doi: 10.3115/1073083.1073135.
 
-[97] A. Conneau et al., “Unsupervised cross-lingual representation learning at scale,” in Proc. 58th Annu. Meeting Assoc. Comput. Linguistics (ACL), 2020, pp. 8440–8451, doi: 10.18653/v1/2020.acl-main.747.
+[97] M. Post, “A call for clarity in reporting BLEU scores,” in Proc. 3rd Conf. Mach. Transl.: Res. Papers, 2018, pp. 186–191, doi: 10.18653/v1/W18-6319.
 
-[98] J. Wei et al., “Finetuned language models are zero-shot learners,” 2021, arXiv:2109.01652, doi: 10.48550/arXiv.2109.01652.
+[98] M. Popovi\'c, “chrF: Character n-gram F-score for automatic MT evaluation,” in Proc. 10th Workshop Statist. Mach. Transl., 2015, pp. 392–395, doi: 10.18653/v1/W15-3049.
 
-[99] R. A. Bradley and M. E. Terry, “Rank analysis of incomplete block designs: I. The method of paired comparisons,” Biometrika, vol. 39, no. 3/4, p. 324, 1952, doi: 10.2307/2334029.
+[99] R. Rei, C. Stewart, A. C. Farinha, and A. Lavie, “COMET: A neural framework for MT evaluation,” in Proc. Conf. Empirical Methods Natural Lang. Process. (EMNLP), 2020, pp. 2685–2702, doi: 10.18653/v1/2020.emnlp-main.213.
 
-[100] R. Rafailov, A. Sharma, E. Mitchell, S. Ermon, C. D. Manning, and C. Finn, “Direct preference optimization: Your language model is secretly a reward model,” 2023, arXiv:2305.18290, doi: 10.48550/arXiv.2305.18290.
+[100] P. Koehn and R. Knowles, “Six challenges for neural machine translation,” in Proc. 1st Workshop Neural Mach. Transl., 2017, pp. 28–39, doi: 10.18653/v1/W17-3204.
 
-[101] Y. Bai et al., “Constitutional AI: Harmlessness from AI feedback,” 2022, arXiv:2212.08073, doi: 10.48550/arXiv.2212.08073.
+[101] NLLB Team et al., “No language left behind: Scaling human-centered machine translation,” 2022, arXiv:2207.04672, doi: 10.48550/arXiv.2207.04672.
 
-[102] P. Liu, W. Yuan, J. Fu, Z. Jiang, H. Hayashi, and G. Neubig, “Pre-train, prompt, and predict: A systematic survey of prompting methods in natural language processing,” ACM Comput. Surv., vol. 55, no. 9, pp. 1–35, 2023, doi: 10.1145/3560815.
+[102] R. Sennrich, B. Haddow, and A. Birch, “Improving neural machine translation models with monolingual data,” in Proc. 54th Annu. Meeting Assoc. Comput. Linguistics (ACL), 2016, pp. 86–96, doi: 10.18653/v1/P16-1009.
 
-[103] T. Z. Zhao, E. Wallace, S. Feng, D. Klein, and S. Singh, “Calibrate before use: Improving few-shot performance of language models,” 2021, arXiv:2102.09690, doi: 10.48550/arXiv.2102.09690.
+[103] R. Mihalcea, “Graph-based ranking algorithms for sentence extraction, applied to text summarization,” in Proc. ACL Interactive Poster Demonstration Sessions, 2004, pp. 20-es, doi: 10.3115/1219044.1219064.
 
-[104] J. Wei et al., “Chain-of-thought prompting elicits reasoning in large language models,” 2022, arXiv:2201.11903, doi: 10.48550/arXiv.2201.11903.
+[104] S. Brin and L. Page, “The anatomy of a large-scale hypertextual Web search engine,” Comput. Netw. ISDN Syst., vol. 30, no. 1–7, pp. 107–117, 1998, doi: 10.1016/S0169-7552(98)00110-X.
 
-[105] X. Wang et al., “Self-consistency improves chain of thought reasoning in language models,” 2022, arXiv:2203.11171, doi: 10.48550/arXiv.2203.11171.
+[105] G. Erkan and D. R. Radev, “LexRank: Graph-based lexical centrality as salience in text summarization,” J. Artif. Intell. Res., vol. 22, pp. 457–479, 2004, doi: 10.1613/jair.1523.
 
-[106] Qwen Team (A. Yang et al.), “Qwen2.5 technical report,” 2024, arXiv:2412.15115, doi: 10.48550/arXiv.2412.15115.
+[106] J. Carbonell and J. Goldstein, “The use of MMR, diversity-based reranking for reordering documents and producing summaries,” in Proc. 21st Annu. Int. ACM SIGIR Conf., 1998, pp. 335–336, doi: 10.1145/290941.291025.
 
-[107] T. Dettmers, M. Lewis, Y. Belkada, and L. Zettlemoyer, “LLM.int8(): 8-bit matrix multiplication for Transformers at scale,” 2022, arXiv:2208.07339, doi: 10.48550/arXiv.2208.07339.
+[107] A. See, P. J. Liu, and C. D. Manning, “Get to the point: Summarization with pointer-generator networks,” in Proc. 55th Annu. Meeting Assoc. Comput. Linguistics (ACL), 2017, pp. 1073–1083, doi: 10.18653/v1/P17-1099.
 
-[108] J. Ainslie, J. Lee-Thorp, M. de Jong, Y. Zemlyanskiy, F. Lebron, and S. Sanghai, “GQA: Training generalized multi-query Transformer models from multi-head checkpoints,” in Proc. Conf. Empirical Methods Natural Lang. Process. (EMNLP), 2023, pp. 4895–4901, doi: 10.18653/v1/2023.emnlp-main.298.
+[108] J. Howard and S. Ruder, “Universal language model fine-tuning for text classification,” in Proc. 56th Annu. Meeting Assoc. Comput. Linguistics (ACL), vol. 1, 2018, pp. 328–339, doi: 10.18653/v1/P18-1031.
 
-[109] A. Holtzman, J. Buys, L. Du, M. Forbes, and Y. Choi, “The curious case of neural text degeneration,” 2019, arXiv:1904.09751, doi: 10.48550/arXiv.1904.09751.
+[109] I. Tenney, D. Das, and E. Pavlick, “BERT rediscovers the classical NLP pipeline,” in Proc. 57th Annu. Meeting Assoc. Comput. Linguistics (ACL), 2019, pp. 4593–4601, doi: 10.18653/v1/P19-1452.
 
-[110] Y. Leviathan, M. Kalman, and Y. Matias, “Fast inference from Transformers via speculative decoding,” 2022, arXiv:2211.17192, doi: 10.48550/arXiv.2211.17192.
+[110] D. D. Lewis and W. A. Gale, “A sequential algorithm for training text classifiers,” in Proc. SIGIR '94, 1994, pp. 3–12, doi: 10.1007/978-1-4471-2099-5_1.
 
-[111] J. Kaplan et al., “Scaling laws for neural language models,” 2020, arXiv:2001.08361, doi: 10.48550/arXiv.2001.08361.
+[111] C. Sun, X. Qiu, Y. Xu, and X. Huang, “How to fine-tune BERT for text classification?” in Chinese Computational Linguistics (Lecture Notes in Computer Science). Cham, Switzerland: Springer, 2019, pp. 194–206, doi: 10.1007/978-3-030-32381-3_16.
 
-[112] J. Hoffmann et al., “Training compute-optimal large language models,” 2022, arXiv:2203.15556, doi: 10.48550/arXiv.2203.15556.
+[112] M. McCloskey and N. J. Cohen, “Catastrophic interference in connectionist networks: The sequential learning problem,” Psychol. Learn. Motiv., vol. 24, pp. 109–165, 1989, doi: 10.1016/S0079-7421(08)60536-8.
 
-[113] G. Hinton, O. Vinyals, and J. Dean, “Distilling the knowledge in a neural network,” 2015, arXiv:1503.02531, doi: 10.48550/arXiv.1503.02531.
+[113] E. J. Hu et al., “LoRA: Low-rank adaptation of large language models,” 2021, arXiv:2106.09685, doi: 10.48550/arXiv.2106.09685.
 
-[114] Z. Ji et al., “Survey of hallucination in natural language generation,” ACM Comput. Surv., vol. 55, no. 12, pp. 1–38, 2023, doi: 10.1145/3571730.
+[114] T. Dettmers, A. Pagnoni, A. Holtzman, and L. Zettlemoyer, “QLoRA: Efficient finetuning of quantized LLMs,” 2023, arXiv:2305.14314, doi: 10.48550/arXiv.2305.14314.
 
-[115] F. I. Apridal, Humaira, and F. Nova, “Development of an interactive chatbot using Sahabat-AI model with retrieval-augmented generation method,” J. Teknol. Inf. Pendidik., vol. 19, no. 1, pp. 1380–1396, 2026, doi: 10.24036/jtip.v19i1.1105.
+[115] A. Aghajanyan, S. Gupta, and L. Zettlemoyer, “Intrinsic dimensionality explains the effectiveness of language model fine-tuning,” in Proc. 59th Annu. Meeting Assoc. Comput. Linguistics (ACL), 2021, pp. 7319–7328, doi: 10.18653/v1/2021.acl-long.568.
 
-[116] S. Robertson and H. Zaragoza, “The probabilistic relevance framework: BM25 and beyond,” Found. Trends Inf. Retr., vol. 3, no. 4, pp. 333–389, 2009, doi: 10.1561/1500000019.
+[116] N. Houlsby et al., “Parameter-efficient transfer learning for NLP,” 2019, arXiv:1902.00751, doi: 10.48550/arXiv.1902.00751.
 
-[117] V. Karpukhin et al., “Dense passage retrieval for open-domain question answering,” in Proc. Conf. Empirical Methods Natural Lang. Process. (EMNLP), 2020, pp. 6769–6781, doi: 10.18653/v1/2020.emnlp-main.550.
+[117] M. Mosbach, M. Andriushchenko, and D. Klakow, “On the stability of fine-tuning BERT: Misconceptions, explanations, and strong baselines,” 2020, arXiv:2006.04884, doi: 10.48550/arXiv.2006.04884.
 
-[118] A. van den Oord, Y. Li, and O. Vinyals, “Representation learning with contrastive predictive coding,” 2018, arXiv:1807.03748, doi: 10.48550/arXiv.1807.03748.
+[118] A. Conneau et al., “Unsupervised cross-lingual representation learning at scale,” in Proc. 58th Annu. Meeting Assoc. Comput. Linguistics (ACL), 2020, pp. 8440–8451, doi: 10.18653/v1/2020.acl-main.747.
 
-[119] G. V. Cormack, C. L. A. Clarke, and S. Buettcher, “Reciprocal rank fusion outperforms Condorcet and individual rank learning methods,” in Proc. 32nd Int. ACM SIGIR Conf. Res. Develop. Inf. Retr., 2009, pp. 758–759, doi: 10.1145/1571941.1572114.
+[119] J. Wei et al., “Finetuned language models are zero-shot learners,” 2021, arXiv:2109.01652, doi: 10.48550/arXiv.2109.01652.
 
-[120] Y. Gao et al., “Retrieval-augmented generation for large language models: A survey,” 2023, arXiv:2312.10997, doi: 10.48550/arXiv.2312.10997.
+[120] R. A. Bradley and M. E. Terry, “Rank analysis of incomplete block designs: I. The method of paired comparisons,” Biometrika, vol. 39, no. 3/4, p. 324, 1952, doi: 10.2307/2334029.
 
-[121] P. Rajpurkar, R. Jia, and P. Liang, “Know what you don't know: Unanswerable questions for SQuAD,” in Proc. 56th Annu. Meeting Assoc. Comput. Linguistics (ACL), 2018, pp. 784–789, doi: 10.18653/v1/P18-2124.
+[121] R. Rafailov, A. Sharma, E. Mitchell, S. Ermon, C. D. Manning, and C. Finn, “Direct preference optimization: Your language model is secretly a reward model,” 2023, arXiv:2305.18290, doi: 10.48550/arXiv.2305.18290.
 
-[122] N. F. Liu et al., “Lost in the middle: How language models use long contexts,” Trans. Assoc. Comput. Linguistics, vol. 12, pp. 157–173, 2024, doi: 10.1162/tacl_a_00638.
+[122] Y. Bai et al., “Constitutional AI: Harmlessness from AI feedback,” 2022, arXiv:2212.08073, doi: 10.48550/arXiv.2212.08073.
 
-[123] J. Johnson, M. Douze, and H. Jégou, “Billion-scale similarity search with GPUs,” IEEE Trans. Big Data, vol. 7, no. 3, pp. 535–547, Jul. 2021, doi: 10.1109/TBDATA.2019.2921572.
+[123] P. Liu, W. Yuan, J. Fu, Z. Jiang, H. Hayashi, and G. Neubig, “Pre-train, prompt, and predict: A systematic survey of prompting methods in natural language processing,” ACM Comput. Surv., vol. 55, no. 9, pp. 1–35, 2023, doi: 10.1145/3560815.
 
-[124] Y. A. Malkov and D. A. Yashunin, “Efficient and robust approximate nearest neighbor search using hierarchical navigable small world graphs,” IEEE Trans. Pattern Anal. Mach. Intell., vol. 42, no. 4, pp. 824–836, Apr. 2020, doi: 10.1109/TPAMI.2018.2889473.
+[124] T. Z. Zhao, E. Wallace, S. Feng, D. Klein, and S. Singh, “Calibrate before use: Improving few-shot performance of language models,” 2021, arXiv:2102.09690, doi: 10.48550/arXiv.2102.09690.
 
-[125] H. Jégou, M. Douze, and C. Schmid, “Product quantization for nearest neighbor search,” IEEE Trans. Pattern Anal. Mach. Intell., vol. 33, no. 1, pp. 117–128, 2011, doi: 10.1109/TPAMI.2010.57.
+[125] J. Wei et al., “Chain-of-thought prompting elicits reasoning in large language models,” 2022, arXiv:2201.11903, doi: 10.48550/arXiv.2201.11903.
 
-[126] J. Herzig, P. K. Nowak, T. Müller, F. Piccinno, and J. Eisenschlos, “TaPas: Weakly supervised table parsing via pre-training,” in Proc. 58th Annu. Meeting Assoc. Comput. Linguistics (ACL), 2020, pp. 4320–4333, doi: 10.18653/v1/2020.acl-main.398.
+[126] X. Wang et al., “Self-consistency improves chain of thought reasoning in language models,” 2022, arXiv:2203.11171, doi: 10.48550/arXiv.2203.11171.
 
-[127] T. Schick et al., “Toolformer: Language models can teach themselves to use tools,” 2023, arXiv:2302.04761, doi: 10.48550/arXiv.2302.04761.
+[127] Qwen Team (A. Yang et al.), “Qwen2.5 technical report,” 2024, arXiv:2412.15115, doi: 10.48550/arXiv.2412.15115.
 
-[128] S. Yao et al., “ReAct: Synergizing reasoning and acting in language models,” 2022, arXiv:2210.03629, doi: 10.48550/arXiv.2210.03629.
+[128] T. Dettmers, M. Lewis, Y. Belkada, and L. Zettlemoyer, “LLM.int8(): 8-bit matrix multiplication for Transformers at scale,” 2022, arXiv:2208.07339, doi: 10.48550/arXiv.2208.07339.
 
-[129] C. D. Manning, P. Raghavan, and H. Schütze, Introduction to Information Retrieval. Cambridge, U.K.: Cambridge Univ. Press, 2008, doi: 10.1017/CBO9780511809071.
+[129] J. Ainslie, J. Lee-Thorp, M. de Jong, Y. Zemlyanskiy, F. Lebron, and S. Sanghai, “GQA: Training generalized multi-query Transformer models from multi-head checkpoints,” in Proc. Conf. Empirical Methods Natural Lang. Process. (EMNLP), 2023, pp. 4895–4901, doi: 10.18653/v1/2023.emnlp-main.298.
 
-[130] K. Järvelin and J. Kekäläinen, “Cumulated gain-based evaluation of IR techniques,” ACM Trans. Inf. Syst., vol. 20, no. 4, pp. 422–446, Oct. 2002, doi: 10.1145/582415.582418.
+[130] A. Holtzman, J. Buys, L. Du, M. Forbes, and Y. Choi, “The curious case of neural text degeneration,” 2019, arXiv:1904.09751, doi: 10.48550/arXiv.1904.09751.
 
-[131] T. Zhang, V. Kishore, F. Wu, K. Q. Weinberger, and Y. Artzi, “BERTScore: Evaluating text generation with BERT,” 2019, arXiv:1904.09675, doi: 10.48550/arXiv.1904.09675.
+[131] Y. Leviathan, M. Kalman, and Y. Matias, “Fast inference from Transformers via speculative decoding,” 2022, arXiv:2211.17192, doi: 10.48550/arXiv.2211.17192.
 
-[132] S. Es, J. James, L. Espinosa Anke, and S. Schockaert, “RAGAs: Automated evaluation of retrieval augmented generation,” in Proc. 18th Conf. Eur. Chapter Assoc. Comput. Linguistics: Syst. Demonstrations, 2024, pp. 150–158, doi: 10.18653/v1/2024.eacl-demo.16.
+[132] J. Kaplan et al., “Scaling laws for neural language models,” 2020, arXiv:2001.08361, doi: 10.48550/arXiv.2001.08361.
 
-[133] L. Zheng et al., “Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena,” 2023, arXiv:2306.05685, doi: 10.48550/arXiv.2306.05685.
+[133] J. Hoffmann et al., “Training compute-optimal large language models,” 2022, arXiv:2203.15556, doi: 10.48550/arXiv.2203.15556.
 
-[134] E. B. Wilson, “Probable inference, the law of succession, and statistical inference,” J. Amer. Statist. Assoc., vol. 22, no. 158, pp. 209–212, 1927, doi: 10.1080/01621459.1927.10502953.
+[134] G. Hinton, O. Vinyals, and J. Dean, “Distilling the knowledge in a neural network,” 2015, arXiv:1503.02531, doi: 10.48550/arXiv.1503.02531.
 
-[135] J. Cohen, “A coefficient of agreement for nominal scales,” Educ. Psychol. Meas., vol. 20, no. 1, pp. 37–46, 1960, doi: 10.1177/001316446002000104.
+[135] Z. Ji et al., “Survey of hallucination in natural language generation,” ACM Comput. Surv., vol. 55, no. 12, pp. 1–38, 2023, doi: 10.1145/3571730.
 
-[136] J. R. Landis and G. G. Koch, “The measurement of observer agreement for categorical data,” Biometrics, vol. 33, no. 1, pp. 159–174, 1977, doi: 10.2307/2529310.
+[136] F. I. Apridal, Humaira, and F. Nova, “Development of an interactive chatbot using Sahabat-AI model with retrieval-augmented generation method,” J. Teknol. Inf. Pendidik., vol. 19, no. 1, pp. 1380–1396, 2026, doi: 10.24036/jtip.v19i1.1105.
 
-[137] L. Gao, X. Ma, J. Lin, and J. Callan, “Precise zero-shot dense retrieval without relevance labels,” in Proc. 61st Annu. Meeting Assoc. Comput. Linguistics (ACL), 2023, pp. 1762–1777, doi: 10.18653/v1/2023.acl-long.99.
+[137] S. Robertson and H. Zaragoza, “The probabilistic relevance framework: BM25 and beyond,” Found. Trends Inf. Retr., vol. 3, no. 4, pp. 333–389, 2009, doi: 10.1561/1500000019.
 
-[138] R. Nogueira and K. Cho, “Passage re-ranking with BERT,” 2019, arXiv:1901.04085, doi: 10.48550/arXiv.1901.04085.
+[138] V. Karpukhin et al., “Dense passage retrieval for open-domain question answering,” in Proc. Conf. Empirical Methods Natural Lang. Process. (EMNLP), 2020, pp. 6769–6781, doi: 10.18653/v1/2020.emnlp-main.550.
 
-[139] J. Carbonell and J. Goldstein, “The use of MMR, diversity-based reranking for reordering documents and producing summaries,” in Proc. 21st Annu. Int. ACM SIGIR Conf., 1998, pp. 335–336, doi: 10.1145/290941.291025.
+[139] A. van den Oord, Y. Li, and O. Vinyals, “Representation learning with contrastive predictive coding,” 2018, arXiv:1807.03748, doi: 10.48550/arXiv.1807.03748.
 
-[140] S. Varma and R. Simon, “Bias in error estimation when using cross-validation for model selection,” BMC Bioinf., vol. 7, no. 1, 2006, doi: 10.1186/1471-2105-7-91.
+[140] G. V. Cormack, C. L. A. Clarke, and S. Buettcher, “Reciprocal rank fusion outperforms Condorcet and individual rank learning methods,” in Proc. 32nd Int. ACM SIGIR Conf. Res. Develop. Inf. Retr., 2009, pp. 758–759, doi: 10.1145/1571941.1572114.
 
-[141] A. Paleyes, R.-G. Urma, and N. D. Lawrence, “Challenges in deploying machine learning: A survey of case studies,” ACM Comput. Surv., vol. 55, no. 6, pp. 1–29, 2022, doi: 10.1145/3533378.
+[141] Y. Gao et al., “Retrieval-augmented generation for large language models: A survey,” 2023, arXiv:2312.10997, doi: 10.48550/arXiv.2312.10997.
 
-[142] S. Amershi et al., “Software engineering for machine learning: A case study,” in Proc. 41st Int. Conf. Softw. Eng.: Softw. Eng. Pract. (ICSE-SEIP), 2019, pp. 291–300, doi: 10.1109/ICSE-SEIP.2019.00042.
+[142] P. Rajpurkar, R. Jia, and P. Liang, “Know what you don't know: Unanswerable questions for SQuAD,” in Proc. 56th Annu. Meeting Assoc. Comput. Linguistics (ACL), 2018, pp. 784–789, doi: 10.18653/v1/P18-2124.
 
-[143] E. Breck, S. Cai, E. Nielsen, M. Salib, and D. Sculley, “The ML test score: A rubric for ML production readiness and technical debt reduction,” in Proc. IEEE Int. Conf. Big Data, 2017, pp. 1123–1132, doi: 10.1109/BigData.2017.8258038.
+[143] N. F. Liu et al., “Lost in the middle: How language models use long contexts,” Trans. Assoc. Comput. Linguistics, vol. 12, pp. 157–173, 2024, doi: 10.1162/tacl_a_00638.
 
-[144] J. Dean and L. A. Barroso, “The tail at scale,” Commun. ACM, vol. 56, no. 2, pp. 74–80, 2013, doi: 10.1145/2408776.2408794.
+[144] J. Johnson, M. Douze, and H. Jégou, “Billion-scale similarity search with GPUs,” IEEE Trans. Big Data, vol. 7, no. 3, pp. 535–547, Jul. 2021, doi: 10.1109/TBDATA.2019.2921572.
 
-[145] J. D. C. Little, “A proof for the queuing formula: $L=\lambda W$,” Oper. Res., vol. 9, no. 3, pp. 383–387, 1961, doi: 10.1287/opre.9.3.383.
+[145] Y. A. Malkov and D. A. Yashunin, “Efficient and robust approximate nearest neighbor search using hierarchical navigable small world graphs,” IEEE Trans. Pattern Anal. Mach. Intell., vol. 42, no. 4, pp. 824–836, Apr. 2020, doi: 10.1109/TPAMI.2018.2889473.
 
-[146] W. Kwon et al., “Efficient memory management for large language model serving with PagedAttention,” in Proc. 29th Symp. Oper. Syst. Princ. (SOSP), 2023, pp. 611–626, doi: 10.1145/3600006.3613165.
+[146] H. Jégou, M. Douze, and C. Schmid, “Product quantization for nearest neighbor search,” IEEE Trans. Pattern Anal. Mach. Intell., vol. 33, no. 1, pp. 117–128, 2011, doi: 10.1109/TPAMI.2010.57.
 
-[147] R. Johari, P. Koomen, L. Pekelis, and D. Walsh, “Peeking at A/B tests,” in Proc. 23rd ACM SIGKDD Int. Conf. Knowl. Discovery Data Mining, 2017, pp. 1517–1525, doi: 10.1145/3097983.3097992.
+[147] J. Herzig, P. K. Nowak, T. Müller, F. Piccinno, and J. Eisenschlos, “TaPas: Weakly supervised table parsing via pre-training,” in Proc. 58th Annu. Meeting Assoc. Comput. Linguistics (ACL), 2020, pp. 4320–4333, doi: 10.18653/v1/2020.acl-main.398.
 
-[148] K. Greshake, S. Abdelnabi, S. Mishra, C. Endres, T. Holz, and M. Fritz, “Not what you've signed up for: Compromising real-world LLM-integrated applications with indirect prompt injection,” in Proc. 16th ACM Workshop Artif. Intell. Secur., 2023, pp. 79–90, doi: 10.1145/3605764.3623985.
+[148] T. Schick et al., “Toolformer: Language models can teach themselves to use tools,” 2023, arXiv:2302.04761, doi: 10.48550/arXiv.2302.04761.
 
-[149] N. Carlini, C. Liu, Ú. Erlingsson, J. Kos, and D. Song, “The secret sharer: Evaluating and testing unintended memorization in neural networks,” 2018, arXiv:1802.08232, doi: 10.48550/arXiv.1802.08232.
+[149] S. Yao et al., “ReAct: Synergizing reasoning and acting in language models,” 2022, arXiv:2210.03629, doi: 10.48550/arXiv.2210.03629.
 
-[150] C. Dwork, F. McSherry, K. Nissim, and A. Smith, “Calibrating noise to sensitivity in private data analysis,” in Theory of Cryptography (Lecture Notes in Computer Science), 2006, pp. 265–284, doi: 10.1007/11681878_14.
+[150] C. D. Manning, P. Raghavan, and H. Schütze, Introduction to Information Retrieval. Cambridge, U.K.: Cambridge Univ. Press, 2008, doi: 10.1017/CBO9780511809071.
 
-[151] E. M. Bender, T. Gebru, A. McMillan-Major, and S. Shmitchell, “On the dangers of stochastic parrots,” in Proc. ACM Conf. Fairness, Accountability, Transparency, 2021, pp. 610–623, doi: 10.1145/3442188.3445922.
+[151] K. Järvelin and J. Kekäläinen, “Cumulated gain-based evaluation of IR techniques,” ACM Trans. Inf. Syst., vol. 20, no. 4, pp. 422–446, Oct. 2002, doi: 10.1145/582415.582418.
 
-[152] S. L. Blodgett, S. Barocas, H. Daumé III, and H. Wallach, “Language (technology) is power: A critical survey of `bias' in NLP,” in Proc. 58th Annu. Meeting Assoc. Comput. Linguistics (ACL), 2020, pp. 5454–5476, doi: 10.18653/v1/2020.acl-main.485.
+[152] T. Zhang, V. Kishore, F. Wu, K. Q. Weinberger, and Y. Artzi, “BERTScore: Evaluating text generation with BERT,” 2019, arXiv:1904.09675, doi: 10.48550/arXiv.1904.09675.
 
-[153] J. Gama, I. \vZliobait\.e, A. Bifet, M. Pechenizkiy, and A. Bouchachia, “A survey on concept drift adaptation,” ACM Comput. Surv., vol. 46, no. 4, pp. 1–37, 2014, doi: 10.1145/2523813.
+[153] S. Es, J. James, L. Espinosa Anke, and S. Schockaert, “RAGAs: Automated evaluation of retrieval augmented generation,” in Proc. 18th Conf. Eur. Chapter Assoc. Comput. Linguistics: Syst. Demonstrations, 2024, pp. 150–158, doi: 10.18653/v1/2024.eacl-demo.16.
 
-[154] M. Mitchell et al., “Model cards for model reporting,” in Proc. Conf. Fairness, Accountability, Transparency, 2019, pp. 220–229, doi: 10.1145/3287560.3287596.
+[154] L. Zheng et al., “Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena,” 2023, arXiv:2306.05685, doi: 10.48550/arXiv.2306.05685.
+
+[155] E. B. Wilson, “Probable inference, the law of succession, and statistical inference,” J. Amer. Statist. Assoc., vol. 22, no. 158, pp. 209–212, 1927, doi: 10.1080/01621459.1927.10502953.
+
+[156] J. Cohen, “A coefficient of agreement for nominal scales,” Educ. Psychol. Meas., vol. 20, no. 1, pp. 37–46, 1960, doi: 10.1177/001316446002000104.
+
+[157] J. R. Landis and G. G. Koch, “The measurement of observer agreement for categorical data,” Biometrics, vol. 33, no. 1, pp. 159–174, 1977, doi: 10.2307/2529310.
+
+[158] L. Gao, X. Ma, J. Lin, and J. Callan, “Precise zero-shot dense retrieval without relevance labels,” in Proc. 61st Annu. Meeting Assoc. Comput. Linguistics (ACL), 2023, pp. 1762–1777, doi: 10.18653/v1/2023.acl-long.99.
+
+[159] R. Nogueira and K. Cho, “Passage re-ranking with BERT,” 2019, arXiv:1901.04085, doi: 10.48550/arXiv.1901.04085.
+
+[160] S. Varma and R. Simon, “Bias in error estimation when using cross-validation for model selection,” BMC Bioinf., vol. 7, no. 1, 2006, doi: 10.1186/1471-2105-7-91.
+
+[161] S. Studer et al., “Towards CRISP-ML(Q): A machine learning process model with quality assurance methodology,” Mach. Learn. Knowl. Extr., vol. 3, no. 2, pp. 392–413, 2021, doi: 10.3390/make3020020.
+
+[162] R. L. Figueroa, Q. Zeng-Treitler, S. Kandula, and L. H. Ngo, “Predicting sample size required for classification performance,” BMC Med. Inform. Decis. Mak., vol. 12, no. 1, Art. no. 8, 2012, doi: 10.1186/1472-6947-12-8.
+
+[163] S. Kapoor and A. Narayanan, “Leakage and the reproducibility crisis in machine-learning-based science,” Patterns, vol. 4, no. 9, Art. no. 100804, 2023, doi: 10.1016/j.patter.2023.100804.
+
+[164] E. Breck, S. Cai, E. Nielsen, M. Salib, and D. Sculley, “The ML test score: A rubric for ML production readiness and technical debt reduction,” in Proc. IEEE Int. Conf. Big Data, 2017, pp. 1123–1132, doi: 10.1109/BigData.2017.8258038.
+
+[165] E. Tabassi, “Artificial intelligence risk management framework (AI RMF 1.0),” Nat. Inst. Standards Technol., Gaithersburg, MD, USA, NIST AI 100-1, 2023, doi: 10.6028/NIST.AI.100-1.
+
+[166] K. Greshake, S. Abdelnabi, S. Mishra, C. Endres, T. Holz, and M. Fritz, “Not what you've signed up for: Compromising real-world LLM-integrated applications with indirect prompt injection,” in Proc. 16th ACM Workshop Artif. Intell. Secur., 2023, pp. 79–90, doi: 10.1145/3605764.3623985.
+
+[167] L. Sweeney, “k-anonymity: A model for protecting privacy,” Int. J. Uncertainty, Fuzziness Knowl.-Based Syst., vol. 10, no. 5, pp. 557–570, 2002, doi: 10.1142/S0218488502001648.
+
+[168] N. Carlini, C. Liu, Ú. Erlingsson, J. Kos, and D. Song, “The secret sharer: Evaluating and testing unintended memorization in neural networks,” 2018, arXiv:1802.08232, doi: 10.48550/arXiv.1802.08232.
+
+[169] C. Dwork, F. McSherry, K. Nissim, and A. Smith, “Calibrating noise to sensitivity in private data analysis,” in Theory of Cryptography (Lecture Notes in Computer Science), 2006, pp. 265–284, doi: 10.1007/11681878_14.
+
+[170] R. Shokri, M. Stronati, C. Song, and V. Shmatikov, “Membership inference attacks against machine learning models,” in Proc. IEEE Symp. Secur. Privacy (SP), 2017, pp. 3–18, doi: 10.1109/SP.2017.41.
+
+[171] D. Pruthi, B. Dhingra, and Z. C. Lipton, “Combating adversarial misspellings with robust word recognition,” in Proc. 57th Annu. Meeting Assoc. Comput. Linguistics (ACL), 2019, pp. 5582–5591, doi: 10.18653/v1/P19-1561.
+
+[172] Y. Geifman and R. El-Yaniv, “Selective classification for deep neural networks,” 2017, arXiv:1705.08500, doi: 10.48550/arXiv.1705.08500.
+
+[173] E. M. Bender, T. Gebru, A. McMillan-Major, and S. Shmitchell, “On the dangers of stochastic parrots,” in Proc. ACM Conf. Fairness, Accountability, Transparency, 2021, pp. 610–623, doi: 10.1145/3442188.3445922.
+
+[174] S. L. Blodgett, S. Barocas, H. Daumé III, and H. Wallach, “Language (technology) is power: A critical survey of `bias' in NLP,” in Proc. 58th Annu. Meeting Assoc. Comput. Linguistics (ACL), 2020, pp. 5454–5476, doi: 10.18653/v1/2020.acl-main.485.
+
+[175] J. Gama, I. \vZliobait\.e, A. Bifet, M. Pechenizkiy, and A. Bouchachia, “A survey on concept drift adaptation,” ACM Comput. Surv., vol. 46, no. 4, pp. 1–37, 2014, doi: 10.1145/2523813.
+
+[176] M. Mitchell et al., “Model cards for model reporting,” in Proc. Conf. Fairness, Accountability, Transparency, 2019, pp. 220–229, doi: 10.1145/3287560.3287596.
+
+[177] A. Paleyes, R.-G. Urma, and N. D. Lawrence, “Challenges in deploying machine learning: A survey of case studies,” ACM Comput. Surv., vol. 55, no. 6, pp. 1–29, 2022, doi: 10.1145/3533378.
+
+[178] S. Amershi et al., “Software engineering for machine learning: A case study,” in Proc. 41st Int. Conf. Softw. Eng.: Softw. Eng. Pract. (ICSE-SEIP), 2019, pp. 291–300, doi: 10.1109/ICSE-SEIP.2019.00042.
+
+[179] J. Dean and L. A. Barroso, “The tail at scale,” Commun. ACM, vol. 56, no. 2, pp. 74–80, 2013, doi: 10.1145/2408776.2408794.
+
+[180] J. D. C. Little, “A proof for the queuing formula: $L=\lambda W$,” Oper. Res., vol. 9, no. 3, pp. 383–387, 1961, doi: 10.1287/opre.9.3.383.
+
+[181] W. Kwon et al., “Efficient memory management for large language model serving with PagedAttention,” in Proc. 29th Symp. Oper. Syst. Princ. (SOSP), 2023, pp. 611–626, doi: 10.1145/3600006.3613165.
+
+[182] R. Johari, P. Koomen, L. Pekelis, and D. Walsh, “Peeking at A/B tests,” in Proc. 23rd ACM SIGKDD Int. Conf. Knowl. Discovery Data Mining, 2017, pp. 1517–1525, doi: 10.1145/3097983.3097992.

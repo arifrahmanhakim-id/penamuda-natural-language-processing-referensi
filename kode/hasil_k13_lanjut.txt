@@ -1,0 +1,24 @@
+[1] Bahasa
+Indonesia  kata=52 token=124 token per kata=2.38 perplexity per token=19.6 bit per kata=9.8
+Inggris    kata=59 token=67 token per kata=1.14 perplexity per token=56.1 bit per kata=6.1
+[2] Kuantisasi tiruan pada bobot linear
+asli FP32 perplexity=19.6
+8 bit, per baris    galat relatif=1.00e-04 perplexity=20.3
+8 bit, per 32 bobot galat relatif=3.20e-05 perplexity=19.4
+6 bit, per baris    galat relatif=1.68e-03 perplexity=23.6
+6 bit, per 32 bobot galat relatif=5.37e-04 perplexity=21.3
+4 bit, per baris    galat relatif=3.20e-02 perplexity=121.3
+4 bit, per 32 bobot galat relatif=1.05e-02 perplexity=33.3
+3 bit, per baris    galat relatif=1.59e-01 perplexity=1552756.2
+3 bit, per 32 bobot galat relatif=5.66e-02 perplexity=544.5
+2 bit, per baris    galat relatif=7.95e-01 perplexity=22472684.4
+2 bit, per 32 bobot galat relatif=4.38e-01 perplexity=3985892.5
+[3] Suhu dan keragaman (20 jawaban)
+suhu=0.3 jawaban berbeda=12 tersering=[('padang', 5), ('bakso', 4)]
+suhu=0.7 jawaban berbeda=20 tersering=[('maadu', 1), ('bubur tomat', 1)]
+suhu=1.0 jawaban berbeda=20 tersering=[('mafrin', 1), ('stew ayam tradisional italian', 1)]
+suhu=1.5 jawaban berbeda=20 tersering=[('whatsitedруч最新探敌人耐肚子', 1), ('stjom tk缚.taiken, italian', 1)]
+[4] Hukuman pengulangan
+hukuman=1.0 trigram berulang=5.1% | Buku membantu dalam berbagai aspek kehidupan, termasuk pengetahuan, pengetahuan, pengetahuan, dan pengetahuan. Buku membantu dalam pengetahuan, bukan 
+hukuman=1.1 trigram berulang=0.0% | Buku adalah media yang sangat penting dalam kehidupan sehari-hari. Dengan membaca buku, kita dapat mendapatkan banyak manfaat berikut: 1. Pengetahuan 
+hukuman=1.3 trigram berulang=0.0% | Buku adalah media yang sangat penting dalam kehidupan sehari-hari karena dapat memberikan banyak manfaat bagi individu dan kelompok masyarakat. Beriku

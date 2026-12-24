@@ -1,0 +1,45 @@
+'(ReadTimeoutError("HTTPSConnectionPool(host='huggingface.co', port=443): Read timed out. (read timeout=10)"), '(Request ID: 31efd174-7168-410e-9946-4735397aa1b7)')' thrown while requesting HEAD https://huggingface.co/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/resolve/main/modules.json
+Retrying in 1s [Retry 1/5].
+[1] Lapisan mana yang paling berguna
+lapisan  0  F1=0.796
+lapisan  1  F1=0.816
+lapisan  2  F1=0.819
+lapisan  3  F1=0.814
+lapisan  4  F1=0.816
+lapisan  5  F1=0.840
+lapisan  6  F1=0.851
+lapisan  7  F1=0.852
+lapisan  8  F1=0.848
+lapisan  9  F1=0.865
+lapisan 10  F1=0.873
+lapisan 11  F1=0.879
+lapisan 12  F1=0.884
+
+[2] Jumlah label, rata-rata lima pengambilan
+n=  50  embedding=0.709±0.034  TF-IDF=0.399±0.082
+n= 100  embedding=0.767±0.014  TF-IDF=0.458±0.043
+n= 250  embedding=0.771±0.007  TF-IDF=0.584±0.032
+n= 500  embedding=0.792±0.009  TF-IDF=0.669±0.024
+n=1000  embedding=0.801±0.006  TF-IDF=0.746±0.023
+n=2000  embedding=0.806±0.003  TF-IDF=0.794±0.015
+n=5000  embedding=0.815±0.004  TF-IDF=0.837±0.003
+
+[3] Memilih contoh yang diberi label
+acak         [0.709 0.767 0.764 0.768 0.771 0.781 0.78  0.781 0.785]
+paling ragu  [0.709 0.762 0.776 0.782 0.797 0.799 0.804 0.805 0.811]
+
+[4] Lupa setelah disesuaikan
+sebelum          Indonesia=0.846 Jawa=0.674
+laju 1e-05       Indonesia=0.843 Jawa=0.668
+laju 1e-04       Indonesia=0.834 Jawa=0.697
+laju 1e-03       Indonesia=0.776 Jawa=0.736
+laju 1e-02       Indonesia=0.665 Jawa=0.678
+dicampur 500 lama Indonesia=0.788 Jawa=0.743
+
+[5] Peringkat koreksi
+r= 1  parameter=  643  Jawa=0.683 Indonesia=0.766
+r= 2  parameter= 1286  Jawa=0.690 Indonesia=0.761
+r= 4  parameter= 2441  Jawa=0.711 Indonesia=0.731
+r= 8  parameter= 4489  Jawa=0.689 Indonesia=0.705
+r=16  parameter= 8585  Jawa=0.666 Indonesia=0.674
+parameter penuh 49667

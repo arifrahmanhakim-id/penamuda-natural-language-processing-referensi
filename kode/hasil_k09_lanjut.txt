@@ -1,0 +1,20 @@
+[1] Penskalaan hasil kali titik (10 kunci acak)
+d=4     simpangan=  2.01  bobot terbesar tanpa skala=0.496 dengan skala=0.304
+d=64    simpangan=  7.93  bobot terbesar tanpa skala=0.866 dengan skala=0.319
+d=512   simpangan= 22.51  bobot terbesar tanpa skala=0.954 dengan skala=0.321
+d=4096  simpangan= 63.90  bobot terbesar tanpa skala=0.982 dengan skala=0.323
+[2] Waktu satu lapis menurut panjang
+n=128       7.3 ms  matriks attention=0.3 MB
+n=256       8.3 ms  matriks attention=1.0 MB
+n=512      18.9 ms  matriks attention=4.2 MB
+n=1024     52.7 ms  matriks attention=16.8 MB
+n=2048    183.7 ms  matriks attention=67.1 MB
+[3] Kestabilan tetangga Word2Vec antarbenih
+dimensi=25   jendela=5   tetangga sama=0.60  harga: ['relatif', 'sesuailah', 'rentang', 'menengah', 'sebandinglah']
+dimensi=100  jendela=5   tetangga sama=0.68  harga: ['relatif', 'sesuailah', 'cukuplah', 'terbilang', 'standart']
+dimensi=100  jendela=2   tetangga sama=0.67  harga: ['relatif', 'tergolong', 'terbilang', 'meriah', 'cukuplah']
+dimensi=100  jendela=10  tetangga sama=0.69  harga: ['relatif', 'sesuailah', 'terbilang', 'sebandinglah', 'tergolong']
+[4] Kosinus pasangan acak
+IndoBERT rata-rata   rata-rata=0.461 simpangan=0.159
+IndoBERT dipusatkan  rata-rata=0.002 simpangan=0.187
+Model kalimat        rata-rata=0.222 simpangan=0.181

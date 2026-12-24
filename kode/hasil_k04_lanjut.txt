@@ -1,0 +1,38 @@
+[1] Kekuatan penghalusan dan regularisasi
+NB alpha=0.01  latih=0.897 uji=0.821
+NB alpha=0.1   latih=0.884 uji=0.827
+NB alpha=0.5   latih=0.868 uji=0.824
+NB alpha=1     latih=0.857 uji=0.814
+NB alpha=5     latih=0.795 uji=0.747
+NB alpha=20    latih=0.624 uji=0.582
+SVM C=0.01   latih=0.855 uji=0.805 |w|=9.1
+SVM C=0.1    latih=0.924 uji=0.835 |w|=28.2
+SVM C=1      latih=0.995 uji=0.864 |w|=68.1
+SVM C=10     latih=0.996 uji=0.850 |w|=102.9
+SVM C=100    latih=0.995 uji=0.842 |w|=111.5
+[2] Pemilihan fitur khi-kuadrat
+k=100    F1=0.713
+k=500    F1=0.811
+k=2000   F1=0.824
+k=10000  F1=0.854
+k=39413  F1=0.864
+teratas: ['nya', 'enak', 'dan', 'yang', 'tempat', 'di', 'makanan', 'makan', 'bandung', 'dengan']
+[3] Ambang untuk ulasan negatif
+presisi rata-rata=0.928 AUC=0.967
+ambang=0.1 ditandai= 619 presisi=0.625 recall=0.982
+ambang=0.3 ditandai= 462 presisi=0.790 recall=0.926
+ambang=0.5 ditandai= 395 presisi=0.858 recall=0.860
+ambang=0.7 ditandai= 325 presisi=0.917 recall=0.756
+ambang=0.9 ditandai= 196 presisi=0.969 recall=0.482
+[4] Menggabungkan model
+NB                 F1=0.824
+Regresi logistik   F1=0.844
+SVM kata           F1=0.864
+SVM huruf          F1=0.843
+suara terbanyak    F1=0.859
+salah bersama SVM kata & NB: 90 SVM kata saja: 40 NB saja: 93
+[5] Ukuran data uji
+n=50    rentang 95% akurasi=[0.800, 0.980]
+n=100   rentang 95% akurasi=[0.830, 0.950]
+n=300   rentang 95% akurasi=[0.860, 0.930]
+n=1000  rentang 95% akurasi=[0.877, 0.916]

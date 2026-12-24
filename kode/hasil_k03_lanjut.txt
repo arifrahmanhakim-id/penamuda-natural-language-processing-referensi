@@ -1,0 +1,32 @@
+[1] 56 kalimat panduan, 20 pertanyaan
+Biner                Hit@1=0.80 Hit@3=0.90 MRR=0.852
+Hitungan             Hit@1=0.75 Hit@3=0.90 MRR=0.827
+Hitungan, norma L2   Hit@1=0.75 Hit@3=0.90 MRR=0.824
+TF-IDF               Hit@1=0.75 Hit@3=0.90 MRR=0.824
+TF-IDF, log TF       Hit@1=0.75 Hit@3=0.90 MRR=0.823
+TF-IDF tanpa norma   Hit@1=0.80 Hit@3=0.85 MRR=0.845
+TF-IDF huruf 3-5     Hit@1=0.80 Hit@3=0.90 MRR=0.866
+LSA  5 komponen      Hit@1=0.40 Hit@3=0.60 MRR=0.550
+LSA 10 komponen      Hit@1=0.55 Hit@3=0.80 MRR=0.686
+LSA 20 komponen      Hit@1=0.75 Hit@3=0.95 MRR=0.842
+LSA 40 komponen      Hit@1=0.85 Hit@3=0.90 MRR=0.888
+
+[2] Pencirian hash pada SmSA
+2^8  =    256 kolom  terisi=   256  term per kolom terisi= 596.7  F1=0.655
+2^10 =   1024 kolom  terisi=  1024  term per kolom terisi= 149.2  F1=0.752
+2^12 =   4096 kolom  terisi=  4096  term per kolom terisi=  37.3  F1=0.818
+2^14 =  16384 kolom  terisi= 16382  term per kolom terisi=   9.3  F1=0.833
+2^16 =  65536 kolom  terisi= 59241  term per kolom terisi=   2.6  F1=0.849
+2^18 = 262144 kolom  terisi=115673  term per kolom terisi=   1.3  F1=0.850
+kosakata utuh 152760 kolom F1=0.849
+
+[3] Pemampatan indeks terbalik
+270585 kiriman, 4 bita=1.08 MB, bita berubah=0.54 MB, selisih+bita berubah=0.35 MB
+ayam: [0, 17, 56, 75, 129] selisih: [0, 17, 39, 19, 54] | sandi 300: ['00000010', '10101100']
+
+[4] Jarak di ruang berdimensi besar
+d=    2  terdekat/terjauh=0.010  simpangan kosinus=0.711
+d=   10  terdekat/terjauh=0.276  simpangan kosinus=0.312
+d=  100  terdekat/terjauh=0.711  simpangan kosinus=0.099
+d= 1000  terdekat/terjauh=0.890  simpangan kosinus=0.032
+d=10000  terdekat/terjauh=0.963  simpangan kosinus=0.010

@@ -29,7 +29,7 @@ sklearn-crfsuite==0.5.0
 sentencepiece==0.2.2
 sacremoses==0.2.0
 
-# penyebaran layanan (Bab 19)
+# penyebaran layanan (Bab 21)
 fastapi==0.168.4
 uvicorn==0.58.0
 httpx==0.29.0

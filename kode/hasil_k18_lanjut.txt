@@ -1,0 +1,12 @@
+asli       tanpa nilai ulang      Hit@1=0.80 MRR=0.859
+asli       nilai ulang 3   calon  Hit@1=0.90 MRR=0.900   106 ms per pertanyaan
+asli       nilai ulang 5   calon  Hit@1=0.95 MRR=0.950   139 ms per pertanyaan
+asli       nilai ulang 10  calon  Hit@1=0.95 MRR=0.950   286 ms per pertanyaan
+asli       nilai ulang 25  calon  Hit@1=0.95 MRR=0.975   814 ms per pertanyaan
+asli       nilai ulang 50  calon  Hit@1=0.95 MRR=0.975  1730 ms per pertanyaan
+parafrase  tanpa nilai ulang      Hit@1=0.10 MRR=0.321
+parafrase  nilai ulang 3   calon  Hit@1=0.45 MRR=0.450    95 ms per pertanyaan
+parafrase  nilai ulang 5   calon  Hit@1=0.45 MRR=0.475   156 ms per pertanyaan
+parafrase  nilai ulang 10  calon  Hit@1=0.55 MRR=0.642   293 ms per pertanyaan
+parafrase  nilai ulang 25  calon  Hit@1=0.65 MRR=0.741   844 ms per pertanyaan
+parafrase  nilai ulang 50  calon  Hit@1=0.70 MRR=0.781  1719 ms per pertanyaan

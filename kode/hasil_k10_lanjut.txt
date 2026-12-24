@@ -1,0 +1,70 @@
+60 kalimat
+Indonesia    balok=1 BLEU=0.136 chrF=0.368 BP=0.76 10 dtk
+    I'm close to a hotel, I'm just walking, there's a lot of choices, a lot of food, a lot of space | Near the hotel I stayed in, reachable by foor, so many food choice here, the place is huge, and
+    That's right, he's watching the shop. | Yeah that's right, he's looking after the store now
+Indonesia    balok=4 BLEU=0.144 chrF=0.372 BP=0.81 29 dtk
+Banjar       balok=1 BLEU=0.027 chrF=0.211 BP=0.70 9 dtk
+Minangkabau  balok=1 BLEU=0.035 chrF=0.223 BP=0.68 10 dtk
+Jawa         balok=1 BLEU=0.036 chrF=0.203 BP=0.62 11 dtk
+    ♪ I'll throw my doppelganger ♪ ♪ my hotel doppelganger ♪ ♪ but diggawa mhaku, ing ing akeh tena | Near the hotel I stayed in, reachable by foor, so many food choice here, the place is huge, and
+    Yes, dechen is watching the shop. | Yeah that's right, he's looking after the store now
+Sunda        balok=1 BLEU=0.017 chrF=0.192 BP=0.58 10 dtk
+Aceh         balok=1 BLEU=0.012 chrF=0.188 BP=0.67 13 dtk
+Batak Toba   balok=1 BLEU=0.015 chrF=0.170 BP=0.63 11 dtk
+Skor contoh: [0.319 0.402 0.279]
+12 kalimat, konvergen dalam 20 langkah
+   3. 0.119  Irigasi tetes menawarkan jalan keluar dengan mengalirkan air...
+   9. 0.101  Kendala utama irigasi tetes adalah biaya awal untuk pipa, ta...
+   6. 0.101  Kelompok tani di beberapa desa mencoba sistem irigasi tetes ...
+   4. 0.098  Pipa berlubang kecil dipasang sepanjang barisan tanaman dan ...
+   2. 0.092  Air dari sumur bor terbatas, sedangkan penyiraman dengan sel...
+  12. 0.091  Dengan perawatan rutin, biaya awal irigasi tetes dapat kemba...
+   8. 0.087  Hasil panen cabai juga lebih seragam karena setiap tanaman m...
+   5. 0.084  Karena air hanya membasahi daerah akar, penguapan berkurang ...
+  10. 0.074  Lubang pipa juga mudah tersumbat jika air tidak disaring den...
+   7. 0.067  Mereka mencatat pemakaian air turun hampir separuh dibanding...
+   1. 0.048  Petani di lahan kering menghadapi musim hujan yang makin sul...
+  11. 0.038  Koperasi desa kemudian menyediakan pinjaman ringan agar peta...
+TextRank              ROUGE-1=0.562  ROUGE-2=0.391
+Tiga kalimat pertama  ROUGE-1=0.432  ROUGE-2=0.256
+Acak (200 kali)       ROUGE-1=0.386  ROUGE-2=0.196
+
+[1] Kepekaan metrik terhadap satu kata
+sama            BLEU=1.000 chrF=1.000 ROUGE-1=1.000 ROUGE-2=1.000
+sinonim         BLEU=0.769 chrF=0.863 ROUGE-1=0.917 ROUGE-2=0.818
+arah terbalik   BLEU=0.735 chrF=0.867 ROUGE-1=0.917 ROUGE-2=0.818
+susunan diubah  BLEU=0.834 chrF=0.948 ROUGE-1=1.000 ROUGE-2=0.909
+
+[2] Penjajaran dari cross-attention
+▁The       <- ▁beras 0.22, ▁Harga 0.12
+▁price     <- ▁Harga 0.31, ▁beras 0.20
+▁of        <- ▁Harga 0.19, ▁beras 0.18
+▁rice      <- ▁beras 0.40, ▁Harga 0.15
+▁rose      <- ▁naik 0.25, ▁beras 0.20
+▁because   <- ▁karena 0.25, ▁naik 0.16
+▁of        <- ▁karena 0.20, ▁musim 0.12
+▁the       <- ▁musim 0.14, ▁karena 0.13
+▁long      <- ▁panjang 0.21, ▁musim 0.18
+▁dry       <- ▁kemarau 0.29, ▁panjang 0.17
+▁season    <- ▁kemarau 0.21, ▁musim 0.20
+.          <- ▁musim 0.16, ▁kemarau 0.04
+</s>       <- ▁yang 0.02, ▁karena 0.02
+
+[3] Panjang ringkasan dan cara memilih
+1 awal=0.169 TextRank=0.349 MMR=0.349 batas-atas=0.381
+2 awal=0.219 TextRank=0.480 MMR=0.480 batas-atas=0.538
+3 awal=0.432 TextRank=0.562 MMR=0.562 batas-atas=0.609
+4 awal=0.440 TextRank=0.515 MMR=0.524 batas-atas=0.660
+5 awal=0.389 TextRank=0.470 MMR=0.470 batas-atas=0.678
+6 awal=0.425 TextRank=0.538 MMR=0.434 batas-atas=0.667
+MMR memilih [3, 6, 9] | batas atas memilih [3, 6, 12]
+
+[4] Garis dasar chrF dan selang kepercayaan, 60 ulasan NusaX
+balok=1 BLEU=0.136 chrF=0.368 BP=0.76 kata=14.1 waktu=7 dtk
+balok=2 BLEU=0.144 chrF=0.371 BP=0.81 kata=14.5 waktu=15 dtk
+balok=4 BLEU=0.144 chrF=0.372 BP=0.81 kata=14.4 waktu=30 dtk
+balok=8 BLEU=0.143 chrF=0.371 BP=0.90 kata=15.1 waktu=92 dtk
+chrF dengan acuan tertukar: 0.135 (terbesar 0.150)
+balok=1 selang 95% BLEU [0.103 0.172]
+balok=4 selang 95% BLEU [0.112 0.182]
+selisih [-0.009  0.026] peluang balok 4 lebih baik 0.839

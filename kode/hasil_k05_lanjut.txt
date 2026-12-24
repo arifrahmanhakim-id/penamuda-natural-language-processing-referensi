@@ -1,0 +1,58 @@
+[1] Titik awal k-means, k=8, 20 kali percobaan
+random     terbaik=9026 rata-rata=9066 terburuk=9132 putaran=56
+k-means++  terbaik=9012 rata-rata=9052 terburuk=9096 putaran=60
+
+[2] Pengelompokan bertingkat
+Jarak kosinus:
+[[-0.    0.42  0.42  1.    1.    1.  ]
+ [ 0.42  0.    0.78  1.    1.    1.  ]
+ [ 0.42  0.78  0.    1.    1.    1.  ]
+ [ 1.    1.    1.    0.    0.71  0.71]
+ [ 1.    1.    1.    0.71  0.    0.71]
+ [ 1.    1.    1.    0.71  0.71  0.  ]]
+gabung 0 dan 1 pada jarak 0.42, anggota 2
+gabung 2 dan 6 pada jarak 0.60, anggota 3
+gabung 3 dan 4 pada jarak 0.71, anggota 2
+gabung 5 dan 8 pada jarak 0.71, anggota 3
+gabung 7 dan 9 pada jarak 1.00, anggota 6
+Dua gugus: [1 1 1 2 2 2]
+
+[3] LDA dengan pengambilan sampel Gibbs
+topik 1: ayam 0.28, enak 0.28, goreng 0.19, bakar 0.10
+topik 2: sinyal 0.24, internet 0.16, lambat 0.16, sering 0.16
+  ayam goreng enak           [0.97 0.03]
+  ayam bakar enak            [0.97 0.03]
+  nasi goreng enak           [0.97 0.03]
+  sinyal internet lambat     [0.03 0.97]
+  internet sering putus      [0.03 0.97]
+  sinyal sering hilang       [0.03 0.97]
+  ayam enak sinyal lambat    [0.26 0.74]
+
+[4] NMF dengan pembaruan perkalian
+putaran   0: galat=4.966
+putaran   1: galat=3.204
+putaran   5: galat=0.495
+putaran  20: galat=0.455
+putaran 200: galat=0.454
+W = [[5.03, 0.0], [3.1, 0.0], [0.0, 5.1], [1.91, 1.97]]
+H = [[0.6, 0.39, 0.01, 0.0], [0.0, 0.02, 0.41, 0.58]]
+
+[5] Jumlah topik NMF, koherensi, dan kestabilan
+k= 4  NPMI=0.174  kestabilan=0.70
+k= 8  NPMI=0.207  kestabilan=0.63
+k=12  NPMI=0.183  kestabilan=0.74
+k=16  NPMI=0.169  kestabilan=0.62
+k=24  NPMI=0.150  kestabilan=0.62
+
+[6] Topik dominan dan sentimen
+topik 1: n=1186  positif=71% netral=10% negatif=19%  pemandangan bagus malam
+topik 2: n=2681  positif=14% netral=22% negatif=64%  orang kalau jadi
+topik 3: n=1737  positif=87% netral=3% negatif=10%  ayam goreng nasi
+topik 4: n=1109  positif=71% netral=2% negatif=26%  harga mahal cukup
+topik 5: n= 708  positif=30% netral=18% negatif=52%  jokowi suka pak
+topik 6: n=1451  positif=79% netral=10% negatif=11%  menu bandung restoran
+topik 7: n= 406  positif=17% netral=12% negatif=70%  marah indosat sama
+topik 8: n=1722  positif=86% netral=3% negatif=12%  tempat nyaman enak
+NMF      kemurnian=0.740 NMI=0.149 ARI=0.099
+K-means  kemurnian=0.767 NMI=0.215 ARI=0.153
+bagian label terbesar 0.583

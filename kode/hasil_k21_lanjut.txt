@@ -1,0 +1,26 @@
+[1] Antrean satu dan dua pelayan, layanan rata-rata 100 ms
+beban=0.50 satu pelayan: rata-rata=   202 p95=   607 | dua pelayan: rata-rata=   133 p95=   380 ms
+beban=0.70 satu pelayan: rata-rata=   338 p95=  1027 | dua pelayan: rata-rata=   196 p95=   549 ms
+beban=0.80 satu pelayan: rata-rata=   509 p95=  1539 | dua pelayan: rata-rata=   271 p95=   767 ms
+beban=0.90 satu pelayan: rata-rata=  1000 p95=  2947 | dua pelayan: rata-rata=   554 p95=  1619 ms
+beban=0.95 satu pelayan: rata-rata=  2560 p95=  9515 | dua pelayan: rata-rata=   945 p95=  2831 ms
+[2] Percobaan ulang
+gagal=1% tanpa ulang berhasil=99.0% tiga kali coba berhasil=100.00% beban menjadi=1.01 kali
+gagal=10% tanpa ulang berhasil=90.0% tiga kali coba berhasil=99.90% beban menjadi=1.11 kali
+gagal=30% tanpa ulang berhasil=70.0% tiga kali coba berhasil=97.30% beban menjadi=1.39 kali
+gagal=50% tanpa ulang berhasil=50.0% tiga kali coba berhasil=87.50% beban menjadi=1.75 kali
+[3] Tembolok LRU, 10.000 pertanyaan berbeda dengan sebaran Zipf
+isi=100   terjawab dari tembolok=38.9% latensi rata-rata=1224 ms
+isi=500   terjawab dari tembolok=58.6% latensi rata-rata=830 ms
+isi=1000  terjawab dari tembolok=67.4% latensi rata-rata=655 ms
+isi=5000  terjawab dari tembolok=87.5% latensi rata-rata=255 ms
+[4] Kenari: galat naik dari 1% menjadi 2%
+n=200   per versi, kemunduran terdeteksi=23.6%
+n=500   per versi, kemunduran terdeteksi=36.2%
+n=1000  per versi, kemunduran terdeteksi=57.5%
+n=2500  per versi, kemunduran terdeteksi=90.0%
+n=5000  per versi, kemunduran terdeteksi=99.4%
+[5] Ketersediaan
+1 layanan berurutan 99,9%: 99.9000%, henti per bulan=43 menit
+3 layanan berurutan 99,9%: 99.7003%, henti per bulan=129 menit
+5 layanan berurutan 99,9%: 99.5010%, henti per bulan=216 menit

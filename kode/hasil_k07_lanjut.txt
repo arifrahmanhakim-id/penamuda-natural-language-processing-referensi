@@ -1,0 +1,34 @@
+4482 kalimat latih (98.0% proyektif), 557 uji
+188,732 keadaan, 248,495 ciri, 54 aksi, 61 dtk
+[1] Ketepatan tiap hubungan
+case         jumlah= 1108  LAS=0.958
+nsubj        jumlah=  967  LAS=0.816
+nmod         jumlah=  899  LAS=0.717
+flat         jumlah=  821  LAS=0.882
+obl          jumlah=  675  LAS=0.701
+compound     jumlah=  671  LAS=0.891
+root         jumlah=  557  LAS=0.777
+obj          jumlah=  554  LAS=0.875
+conj         jumlah=  522  LAS=0.402
+advmod       jumlah=  454  LAS=0.870
+amod         jumlah=  401  LAS=0.728
+acl          jumlah=  382  LAS=0.681
+cc           jumlah=  359  LAS=0.866
+det          jumlah=  339  LAS=0.891
+[2] Kelas kata yang keliru
+keliru 0%  UAS=0.829 LAS=0.779
+keliru 5%  UAS=0.779 LAS=0.712
+keliru 10%  UAS=0.727 LAS=0.648
+keliru 20%  UAS=0.630 LAS=0.525
+[3] Panjang kalimat
+ 1-10  kata  kalimat= 78  UAS=0.902 LAS=0.865
+11-20  kata  kalimat=256  UAS=0.860 LAS=0.814
+21-30  kata  kalimat=142  UAS=0.818 LAS=0.768
+31-200 kata  kalimat= 81  UAS=0.795 LAS=0.740
+[4] Jarak dependensi
+sebenarnya=3.12 kata, diacak=10.86 kata, bersebelahan=53.7%, induk di kiri=61.2%
+[5] Jumlah kalimat latih
+n=100   UAS=0.725 LAS=0.651
+n=400   UAS=0.775 LAS=0.710
+n=1600  UAS=0.813 LAS=0.760
+n=4392  UAS=0.829 LAS=0.779

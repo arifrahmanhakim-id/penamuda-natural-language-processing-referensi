@@ -1,0 +1,31 @@
+[1] Membaca dan menulis
+konteks=64    token pertama=0.85 dtk, token berikutnya=181 ms
+konteks=128   token pertama=1.49 dtk, token berikutnya=179 ms
+konteks=256   token pertama=2.88 dtk, token berikutnya=190 ms
+konteks=512   token pertama=5.67 dtk, token berikutnya=167 ms
+konteks=1024  token pertama=8.71 dtk, token berikutnya=221 ms
+[2] Pemeriksa angka
+benar lolos   Berapa SKS minimal untuk mengambil skripsi?    110
+benar lolos   Berapa IPK minimum agar bisa mengambil skripsi 2,50
+benar lolos   Berapa lama durasi sidang skripsi?             90 menit
+benar lolos   Berapa batas maksimal kemiripan naskah skripsi 25%
+benar lolos   Kapan semester genap dimulai?                  Februari
+benar lolos   Berapa SKS yang boleh diambil jika IP saya 3,2 24
+salah ditahan Berapa persen kehadiran minimal agar boleh iku 62.5%
+salah lolos   Apa syarat lulus cum laude?                    Mata kuliah Metodologi Penelitian harus dilaksanakan sebelum mengambil
+salah ditahan Berapa lama paling lama masa studi sarjana?    Jumlah masa studi sarjana paling lama adalah 9 tahun.
+salah lolos   Apakah saat cuti harus bayar UKT?              Maaf, saya tidak dapat menemukan informasi yang sesuai untuk pertanyaa
+salah lolos   Berapa kali maksimal boleh cuti?               24 kali
+benar lolos   Berapa SKS total untuk lulus sarjana?          144
+benar lolos   Kapan batas mengajukan keberatan nilai?        Tahun 7 Hari Setelah Ulang Belasan
+salah ditahan Nilai B setara angka mutu berapa?              3
+benar lolos   Berapa kali bimbingan skripsi minimal?         Delapan kali
+benar lolos   Kapan naskah revisi harus diserahkan setelah s 30 hari setelah sidang.
+salah lolos   Bolehkah memakai ChatGPT untuk menulis skripsi Tidak bisa dipastikan dengan pasti, tapi bisa menjadi pilihan jika And
+benar lolos   Apa hukuman jika menjiplak tugas kuliah?       E
+salah lolos   Kapan wisuda diadakan?                         September
+benar lolos   Berapa jumlah penguji pada sidang?             Tiga
+salah ditahan Berapa biaya UKT per semester?                 5000 USD
+salah lolos   Siapa nama rektor universitas ini?             Universitas Nusantara
+salah ditahan Jam berapa perpustakaan buka pada hari Sabtu?  16:00
+tanpa pemeriksa: benar 12 dari 23 | dengan pemeriksa: ditampilkan 18, benar 12, salah ditahan 5, benar ikut ditahan 0
