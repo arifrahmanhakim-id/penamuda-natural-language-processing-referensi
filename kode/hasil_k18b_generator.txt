@@ -1,0 +1,2 @@
+E. A dengan generator 1.5B {'Hit@k': 0.9, 'Ketepatan': 0.7, 'Kesetiaan angka': 1.0, 'Penolakan benar': '3/3', 'Rata-rata waktu (dtk)': 24.68}
+F. D dengan generator 1.5B {'Hit@k': 1.0, 'Ketepatan': 0.65, 'Kesetiaan angka': 0.95, 'Penolakan benar': '3/3', 'Rata-rata waktu (dtk)': 20.719}

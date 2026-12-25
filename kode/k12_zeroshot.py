@@ -12,7 +12,8 @@ contoh = {k: C.groupby("label").sample(k, random_state=1).sample(frac=1, random_
 balik = {v: k for k, v in KE.items()}
 
 def prompt(t, k):
-    s = "Tentukan sentimen ulasan. Jawab satu kata: positif, negatif, atau netral.\n\n"
+    s = ("Tentukan sentimen ulasan. "
+         "Jawab satu kata: positif, negatif, atau netral.\n\n")
     if k:
         for x, y in zip(contoh[k].teks, contoh[k].label):
             s += f"Ulasan: {x}\nSentimen: {balik[y]}\n\n"

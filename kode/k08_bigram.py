@@ -8,7 +8,7 @@ for k in kalimat:
     for a, b in zip(k, k[1:]):
         unigram[a] += 1
         bigram[(a, b)] += 1
-V = len({w for k in kalimat for w in k} - {"<s>"}) + 1   # +1 untuk kata tak dikenal
+V = len({w for k in kalimat for w in k} - {"<s>"}) + 1  # +1 kata tak dikenal
 
 def p_bigram(a, b, alpha=0.0):
     # alpha=0: estimasi MLE; alpha=1: penghalusan Laplace

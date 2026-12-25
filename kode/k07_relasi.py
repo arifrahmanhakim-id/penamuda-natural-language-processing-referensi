@@ -21,7 +21,8 @@ for n, k in enumerate(K):
     for i, t in enumerate(k, 1):
         if t["pos"] in ("NOUN", "PROPN") and any(
                 u["induk"] == i and u["rel"] == "cop" for u in k):
-            sb = [j for j, u in enumerate(k, 1) if u["induk"] == i and u["rel"] == "nsubj"]
+            sb = [j for j, u in enumerate(k, 1) if u["induk"] == i
+                  and u["rel"] == "nsubj"]
             if sb and k[sb[0]-1]["pos"] == "PROPN":
                 S[n] = (frasa(k, sb[0]), t["kata"]); break
 print(len(K), "kalimat | pola permukaan:", len(A), "| pola sintaksis:", len(S),

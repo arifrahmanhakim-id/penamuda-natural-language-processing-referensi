@@ -17,7 +17,8 @@ for metode in ["bm25", "dense", "hibrida"]:
     hit1 = hit3 = mrr = 0
     for tanya, bukti, _ in UJI:
         hasil = [c["teks"] for c in ret.cari(tanya, k=5, metode=metode)]
-        posisi = [r for r, t in enumerate(hasil, start=1) if bukti.lower() in t.lower()]
+        posisi = [r for r, t in enumerate(hasil, start=1)
+                  if bukti.lower() in t.lower()]
         if posisi:
             hit1 += posisi[0] == 1; hit3 += posisi[0] <= 3; mrr += 1 / posisi[0]
     n = len(UJI)

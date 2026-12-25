@@ -14,7 +14,8 @@ def pengaruh(jenis, T, n=20):
         r(x)[0][-1].sum().backward(); s += x.grad[0].norm().item()
     return s / n
 for j in ("RNN", "GRU", "LSTM"):
-    print(f"{j:<5}", " ".join(f"T={T}:{pengaruh(j, T):.1e}" for T in (2, 5, 10, 20, 50)))
+    print(f"{j:<5}", " ".join(f"T={T}:{pengaruh(j, T):.1e}"
+                                 for T in (2, 5, 10, 20, 50)))
 
 # 2. Membangkitkan teks dari hitungan n-gram
 def bangkit(n, acak, maks=14):

@@ -1,4 +1,4 @@
-DAFTAR PUSTAKA — Pemrosesan Bahasa Alami (Arif Rahman Hakim)
+DAFTAR PUSTAKA — Natural Language Processing (Arif Rahman Hakim)
 Gaya IEEE, urut menurut sitasi pertama dalam buku.
 
 [1] J. Hirschberg and C. D. Manning, “Advances in natural language processing,” Science, vol. 349, no. 6245, pp. 261–266, Jul. 2015, doi: 10.1126/science.aaa8685.

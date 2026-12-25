@@ -21,6 +21,7 @@ class SLM:
     def tulis(self, pesan, maks=80):
         x = self.ids(pesan)
         with torch.no_grad():
-            o = self.m.generate(x, attention_mask=torch.ones_like(x), do_sample=False,
+            o = self.m.generate(x, attention_mask=torch.ones_like(x),
+                                do_sample=False,
                                 max_new_tokens=maks)
         return self.tok.decode(o[0][x.shape[1]:], skip_special_tokens=True).strip()

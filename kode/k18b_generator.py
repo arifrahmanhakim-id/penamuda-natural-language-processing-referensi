@@ -7,8 +7,9 @@ chunks = baca_kalimat("../data/panduan_akademik_fiktif.txt")
 retriever = Retriever(chunks)
 besar = Generator("Qwen/Qwen2.5-1.5B-Instruct")
 konfigurasi = {
-    "E. A dengan generator 1.5B":        SistemRAG(retriever, besar, k=3),
-    "F. D dengan generator 1.5B":        SistemRAG(RetrieverRerank(retriever), besar, k=3, prompt_sistem=PROMPT_BARU),
+    "E. A dengan generator 1.5B": SistemRAG(retriever, besar, k=3),
+    "F. D dengan generator 1.5B": SistemRAG(RetrieverRerank(retriever), besar, k=3,
+                                            prompt_sistem=PROMPT_BARU),
 }
 semua = {}
 for nama, sistem in konfigurasi.items():

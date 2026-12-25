@@ -12,16 +12,18 @@ def evaluasi(sistem, catat=None):
         jawaban, konteks = sistem.tanya(tanya)
         hasil["waktu"].append(time.time() - t0)
         teks_konteks = " ".join(c["teks"] for c in konteks)
-        hasil["hit"] += bukti.lower() in teks_konteks.lower()      # Hit@k
-        hasil["benar"] += benar(jawaban, fakta)                       # ketepatan jawaban
-        hasil["setia"] += angka(jawaban) <= angka(teks_konteks)       # angka tidak dikarang
+        hasil["hit"] += bukti.lower() in teks_konteks.lower()    # Hit@k
+        hasil["benar"] += benar(jawaban, fakta)                  # ketepatan
+        hasil["setia"] += angka(jawaban) <= angka(teks_konteks)  # kesetiaan angka
         if catat is not None:
-            catat.append({"tanya": tanya, "jawab": jawaban, "benar": benar(jawaban, fakta)})
+            catat.append({"tanya": tanya, "jawab": jawaban,
+                          "benar": benar(jawaban, fakta)})
     for tanya in TAK_TERJAWAB:
         jawaban, _ = sistem.tanya(tanya)
         hasil["tolak"] += PENOLAKAN in jawaban.lower()
         if catat is not None:
-            catat.append({"tanya": tanya, "jawab": jawaban, "benar": PENOLAKAN in jawaban.lower()})
+            catat.append({"tanya": tanya, "jawab": jawaban,
+                          "benar": PENOLAKAN in jawaban.lower()})
     n = len(UJI)
     return {"Hit@k": hasil["hit"] / n, "Ketepatan": hasil["benar"] / n,
             "Kesetiaan angka": hasil["setia"] / n,

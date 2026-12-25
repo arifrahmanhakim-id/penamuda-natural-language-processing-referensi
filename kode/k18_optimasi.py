@@ -18,13 +18,16 @@ class RetrieverRerank:
         self.ce = CrossEncoder("cross-encoder/mmarco-mMiniLMv2-L12-H384-v1")
     def cari(self, kueri, k=3):
         q = perluas(kueri) if self.perluasan else kueri
-        kandidat = [self.dasar.chunks[i] for i in self.dasar.peringkat_hibrida(q)[:self.n]]
+        kandidat = [self.dasar.chunks[i]
+                    for i in self.dasar.peringkat_hibrida(q)[:self.n]]
         skor = self.ce.predict([(kueri, c["teks"]) for c in kandidat])
         return [kandidat[i] for i in np.argsort(-skor)[:k]]
 
 # --- Optimasi 3: prompt dengan contoh penolakan (few-shot) ---
-PROMPT_BARU = ("Anda adalah asisten akademik. Gunakan HANYA informasi pada konteks. "
-    "Jika konteks tidak memuat jawabannya, jawab persis: Informasi tidak tersedia dalam dokumen.\n\n"
+PROMPT_BARU = ("Anda adalah asisten akademik. Gunakan HANYA "
+               "informasi pada konteks. "
+    "Jika konteks tidak memuat jawabannya, jawab persis: "
+    "Informasi tidak tersedia dalam dokumen.\n\n"
     "Contoh:\nKonteks: [1] Perpustakaan buka pukul 08.00.\n"
     "Pertanyaan: Berapa harga kopi di kantin?\n"
     "Jawaban: Informasi tidak tersedia dalam dokumen.")
@@ -38,10 +41,13 @@ if __name__ == "__main__":
     retriever, generator = Retriever(chunks), Generator()
 
     konfigurasi = {
-        "A. Dasar (hibrida, k=3)":          SistemRAG(retriever, generator, k=3),
-        "B. A + prompt baru":               SistemRAG(retriever, generator, k=3, prompt_sistem=PROMPT_BARU),
-        "C. B + perluasan kueri":           SistemRAG(RetrieverPerluasan(retriever), generator, k=3, prompt_sistem=PROMPT_BARU),
-        "D. C + rerank (10 -> 3)":          SistemRAG(RetrieverRerank(retriever), generator, k=3, prompt_sistem=PROMPT_BARU),
+        "A. Dasar (hibrida, k=3)": SistemRAG(retriever, generator, k=3),
+        "B. A + prompt baru": SistemRAG(retriever, generator, k=3,
+                                        prompt_sistem=PROMPT_BARU),
+        "C. B + perluasan kueri": SistemRAG(RetrieverPerluasan(retriever), generator,
+                                            k=3, prompt_sistem=PROMPT_BARU),
+        "D. C + rerank (10 -> 3)": SistemRAG(RetrieverRerank(retriever), generator,
+                                             k=3, prompt_sistem=PROMPT_BARU),
     }
     semua = {}
     for nama, sistem in konfigurasi.items():

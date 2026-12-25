@@ -13,8 +13,9 @@ class Sandi(torch.nn.Module):
         h = self.b(input_ids=input_ids, attention_mask=attention_mask).last_hidden_state
         m = attention_mask.unsqueeze(-1); return (h * m).sum(1) / m.sum(1)
 S = Sandi().eval(); e = tok(["halo dunia"], return_tensors="pt")
-torch.onnx.export(S, (e.input_ids, e.attention_mask), "sandi.onnx", opset_version=14,
-    input_names=["input_ids", "attention_mask"], output_names=["v"],
+torch.onnx.export(S, (e.input_ids, e.attention_mask), "sandi.onnx",
+    opset_version=14, input_names=["input_ids", "attention_mask"],
+    output_names=["v"],
     dynamic_axes={k: {0: "b", 1: "t"} for k in ("input_ids", "attention_mask")})
 quantize_dynamic("sandi.onnx", "sandi8.onnx", weight_type=QuantType.QInt8)
 o = ort.SessionOptions(); o.intra_op_num_threads = 2

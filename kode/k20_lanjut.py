@@ -14,7 +14,9 @@ def ganggu(t, bagian, acak):
     K = t.split()
     for i in acak.sample(range(len(K)), round(bagian * len(K))):
         w = K[i]
-        if len(w) > 3: j = acak.randrange(len(w) - 1); K[i] = w[:j] + w[j+1] + w[j] + w[j+2:]
+        if len(w) > 3:
+            j = acak.randrange(len(w) - 1)
+            K[i] = w[:j] + w[j+1] + w[j] + w[j+2:]
     return " ".join(K)
 kata = buat(ngram_range=(1, 2), min_df=2).fit(latih.teks, latih.label)
 huruf = buat(analyzer="char_wb", ngram_range=(2, 4), min_df=3).fit(latih.teks, latih.label)
@@ -49,4 +51,5 @@ nomor = [lambda: "08" + r.choice("123578") + g(8), lambda: f"08{r.choice('12')}{
 polos = [lambda: "pesanan " + g(6), lambda: "resi " + g(12), lambda: "harga Rp" + g(2) + ".000", lambda: "tahun 20" + g(2)]
 D = [(f"tolong hubungi {r.choice(nomor)()} segera", 1) for _ in range(200)] + [(f"saya punya {r.choice(polos)()} di aplikasi", 0) for _ in range(200)]
 T = [int("TELEPON" in samarkan(t)[1]) for t, _ in D]; Y = [y for _, y in D]
-tp = sum(a & b for a, b in zip(T, Y)); print(f"presisi={tp/sum(T):.3f} recall={tp/200:.3f}"); print("lolos:", [t for (t, y), h in zip(D, T) if y and not h][:3])
+tp = sum(a & b for a, b in zip(T, Y))
+print(f"presisi={tp/sum(T):.3f} recall={tp/200:.3f}"); print("lolos:", [t for (t, y), h in zip(D, T) if y and not h][:3])

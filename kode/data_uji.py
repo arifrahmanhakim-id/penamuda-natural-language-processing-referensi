@@ -9,7 +9,8 @@ UJI = [
  ("Berapa SKS yang boleh diambil jika IP saya 3,2?", "IP 3,00 atau lebih", [["24"]]),
  ("Berapa persen kehadiran minimal agar boleh ikut UAS?", "minimal 75 persen", [["75"]]),
  ("Apa syarat lulus cum laude?", "cum laude", [["3,51", "3.51"]]),
- ("Berapa lama paling lama masa studi sarjana?", "paling lama tujuh tahun", [["tujuh", "7"]]),
+ ("Berapa lama paling lama masa studi sarjana?", "paling lama tujuh tahun",
+  [["tujuh", "7"]]),
  ("Apakah saat cuti harus bayar UKT?", "tidak dikenakan kewajiban membayar UKT",
   [["tidak dikenakan", "tidak perlu", "tidak wajib", "tidak harus", "tidak membayar", "tidak dibebankan"]]),
  ("Berapa kali maksimal boleh cuti?", "paling banyak dua semester", [["dua", "2"]]),
@@ -32,7 +33,8 @@ import re
 
 def muncul(alt, teks):
     """Cocokkan sebagai kata/angka utuh: '2' tidak cocok dengan '24'."""
-    return re.search(r"(?<![\w,.])" + re.escape(alt) + r"(?![\w]|[,.]\d)", teks) is not None
+    pola = r"(?<![\w,.])" + re.escape(alt) + r"(?![\w]|[,.]\d)"
+    return re.search(pola, teks) is not None
 
 def benar(jawaban, fakta):
     j = jawaban.lower()

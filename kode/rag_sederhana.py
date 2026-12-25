@@ -1,4 +1,4 @@
-"""Sistem RAG sederhana untuk buku Pemrosesan Bahasa Alami.
+"""Sistem RAG sederhana untuk buku Natural Language Processing.
 Retriever hibrida (BM25 + embedding) dan generator SLM (Qwen2.5-0.5B-Instruct)."""
 import re
 import numpy as np
@@ -53,24 +53,29 @@ class Retriever:
                   "hibrida": self.peringkat_hibrida}[metode]
         return [self.chunks[i] for i in fungsi(kueri)[:k]]
 
-PROMPT_SISTEM = ("Anda adalah asisten akademik. Jawab hanya berdasarkan konteks yang "
-                 "diberikan. Jika jawabannya tidak ada dalam konteks, katakan "
-                 "'Informasi tidak tersedia dalam dokumen.' Jawab singkat dalam bahasa Indonesia.")
+PROMPT_SISTEM = ("Anda adalah asisten akademik. Jawab hanya berdasarkan "
+                 "konteks yang diberikan. Jika jawabannya tidak ada "
+                 "dalam konteks, katakan "
+                 "'Informasi tidak tersedia dalam dokumen.' "
+                 "Jawab singkat dalam bahasa Indonesia.")
 
 class Generator:
     def __init__(self, nama=MODEL_GENERATOR):
         self.tok = AutoTokenizer.from_pretrained(nama)
-        self.model = AutoModelForCausalLM.from_pretrained(nama, torch_dtype=torch.float32)
+        self.model = AutoModelForCausalLM.from_pretrained(
+            nama, torch_dtype=torch.float32)
         self.model.eval()
 
     def jawab(self, pesan, maks_token=60):
         ids = self.tok.apply_chat_template(pesan, add_generation_prompt=True,
                                            return_tensors="pt")
         with torch.no_grad():
-            keluaran = self.model.generate(ids, attention_mask=torch.ones_like(ids),
-                                           max_new_tokens=maks_token, do_sample=False,
-                                           repetition_penalty=1.1)
-        return self.tok.decode(keluaran[0][ids.shape[1]:], skip_special_tokens=True).strip()
+            keluaran = self.model.generate(
+                ids, attention_mask=torch.ones_like(ids),
+                max_new_tokens=maks_token, do_sample=False,
+                repetition_penalty=1.1)
+        return self.tok.decode(keluaran[0][ids.shape[1]:],
+                               skip_special_tokens=True).strip()
 
 class SistemRAG:
     def __init__(self, retriever, generator, k=3, prompt_sistem=PROMPT_SISTEM):
@@ -78,9 +83,11 @@ class SistemRAG:
         self.k, self.prompt_sistem = k, prompt_sistem
 
     def susun_prompt(self, pertanyaan, konteks):
-        daftar = "\n".join(f"[{i}] {c['teks']}" for i, c in enumerate(konteks, start=1))
+        daftar = "\n".join(f"[{i}] {c['teks']}"
+                           for i, c in enumerate(konteks, start=1))
         return [{"role": "system", "content": self.prompt_sistem},
-                {"role": "user", "content": f"Konteks:\n{daftar}\n\nPertanyaan: {pertanyaan}"}]
+                {"role": "user",
+                 "content": f"Konteks:\n{daftar}\n\nPertanyaan: {pertanyaan}"}]
 
     def tanya(self, pertanyaan):
         konteks = self.retriever.cari(pertanyaan, k=self.k)

@@ -14,7 +14,7 @@ VL  - 349
 SN  - 0036-8075
 SN  - 1095-9203
 LB  - hirschberg2015
-N1  - Rujukan [1] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [1] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -37,7 +37,7 @@ PY  - 2020
 PB  - Association for Computational Linguistics
 SP  - 843-857
 LB  - wilie2020
-N1  - Rujukan [2] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [2] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -53,7 +53,7 @@ PY  - 2020
 PB  - International Committee on Computational Linguistics
 SP  - 757-770
 LB  - koto2020
-N1  - Rujukan [3] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [3] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -77,7 +77,7 @@ PY  - 2022
 PB  - Association for Computational Linguistics
 SP  - 7226-7249
 LB  - aji2022
-N1  - Rujukan [4] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [4] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -92,7 +92,7 @@ PY  - 2020
 PB  - Association for Computational Linguistics
 SP  - 598-608
 LB  - koto2020liputan
-N1  - Rujukan [5] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [5] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -118,7 +118,7 @@ PY  - 2023
 PB  - Association for Computational Linguistics
 SP  - 815-834
 LB  - winata2023
-N1  - Rujukan [6] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [6] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -178,7 +178,7 @@ PY  - 2023
 PB  - Association for Computational Linguistics
 SP  - 13745-13818
 LB  - cahyawijaya2023
-N1  - Rujukan [7] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [7] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -196,7 +196,7 @@ VL  - LIX
 SN  - 1460-2113
 SN  - 0026-4423
 LB  - turing1950
-N1  - Rujukan [8] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [8] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -214,7 +214,7 @@ VL  - 9
 SN  - 0001-0782
 SN  - 1557-7317
 LB  - weizenbaum1966
-N1  - Rujukan [9] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [9] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -231,7 +231,7 @@ IS  - 3
 VL  - 27
 SN  - 0005-8580
 LB  - shannon1948
-N1  - Rujukan [10] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [10] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - GEN
@@ -249,7 +249,7 @@ KW  - FOS: Computer and information sciences
 PY  - 2013
 PB  - arXiv
 LB  - mikolov2013
-N1  - Rujukan [11] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [11] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - GEN
@@ -272,7 +272,7 @@ KW  - FOS: Computer and information sciences
 PY  - 2017
 PB  - arXiv
 LB  - vaswani2017
-N1  - Rujukan [12] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [12] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -288,7 +288,7 @@ PY  - 2019
 PB  - Association for Computational Linguistics
 SP  - 4171-4186
 LB  - devlin2019
-N1  - Rujukan [13] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [13] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - GEN
@@ -333,7 +333,7 @@ KW  - FOS: Computer and information sciences
 PY  - 2020
 PB  - arXiv
 LB  - brown2020
-N1  - Rujukan [14] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [14] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - GEN
@@ -360,7 +360,7 @@ KW  - FOS: Computer and information sciences
 PY  - 2020
 PB  - arXiv
 LB  - lewis2020
-N1  - Rujukan [15] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [15] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - GEN
@@ -396,7 +396,7 @@ KW  - FOS: Computer and information sciences
 PY  - 2022
 PB  - arXiv
 LB  - ouyang2022
-N1  - Rujukan [16] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [16] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - GENERIC
@@ -412,7 +412,7 @@ SN  - 1947-4059
 SN  - 9783031010378
 SN  - 9783031021657
 LB  - goldberg2017
-N1  - Rujukan [17] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [17] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -430,7 +430,7 @@ VL  - 21
 SN  - 1069-9384
 SN  - 1531-5320
 LB  - piantadosi2014
-N1  - Rujukan [18] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [18] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -446,7 +446,7 @@ IS  - 1
 VL  - 37
 SN  - 0018-9448
 LB  - lin1991
-N1  - Rujukan [19] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [19] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -465,7 +465,7 @@ VL  - 34
 SN  - 0891-2017
 SN  - 1530-9312
 LB  - artstein2008
-N1  - Rujukan [20] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [20] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -482,7 +482,7 @@ SP  - 587-604
 VL  - 6
 SN  - 2307-387X
 LB  - bender2018
-N1  - Rujukan [21] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [21] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -506,7 +506,7 @@ VL  - 64
 SN  - 0001-0782
 SN  - 1557-7317
 LB  - gebru2021
-N1  - Rujukan [22] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [22] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -524,7 +524,7 @@ IS  - 1
 VL  - 50
 SN  - 0306-4573
 LB  - uysal2014
-N1  - Rujukan [23] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [23] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -541,7 +541,7 @@ SP  - 375-380
 SN  - 2503-2267
 SN  - 2503-2259
 LB  - pradana2019
-N1  - Rujukan [24] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [24] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -556,7 +556,7 @@ PY  - 2016
 PB  - Association for Computational Linguistics
 SP  - 1715-1725
 LB  - sennrich2016
-N1  - Rujukan [25] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [25] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -575,7 +575,7 @@ IS  - 3
 VL  - 2
 SN  - 2580-0760
 LB  - thoib2018
-N1  - Rujukan [26] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [26] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -593,7 +593,7 @@ VL  - 7
 SN  - 0001-0782
 SN  - 1557-7317
 LB  - damerau1964
-N1  - Rujukan [27] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [27] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -612,7 +612,7 @@ VL  - 21
 SN  - 0004-5411
 SN  - 1557-735X
 LB  - wagner1974
-N1  - Rujukan [28] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [28] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -630,7 +630,7 @@ VL  - 1
 SN  - 2528-0074
 SN  - 2527-5836
 LB  - hidayatullah2016
-N1  - Rujukan [29] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [29] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -652,7 +652,7 @@ VL  - 6
 SN  - 1530-0226
 SN  - 1558-3430
 LB  - adriani2007
-N1  - Rujukan [30] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [30] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -671,7 +671,7 @@ PB  - AI Access Foundation
 VL  - 65
 SN  - 1076-9757
 LB  - jauhiainen2019
-N1  - Rujukan [31] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [31] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -691,7 +691,7 @@ VL  - 18
 SN  - 0001-0782
 SN  - 1557-7317
 LB  - salton1975
-N1  - Rujukan [32] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [32] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -706,7 +706,7 @@ DA  - 2019/09
 PB  - IEEE
 SP  - 1-5
 LB  - purwarianti2019
-N1  - Rujukan [33] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [33] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -724,7 +724,7 @@ IS  - 5
 VL  - 24
 SN  - 0306-4573
 LB  - salton1988
-N1  - Rujukan [34] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [34] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -742,7 +742,7 @@ VL  - 11
 SN  - 2549-7901
 SN  - 1979-9160
 LB  - amrizal2018
-N1  - Rujukan [35] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [35] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -762,7 +762,7 @@ VL  - 8
 SN  - 2338-0403
 SN  - 2620-4002
 LB  - haryanto2020
-N1  - Rujukan [36] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [36] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -784,7 +784,7 @@ VL  - 41
 SN  - 0002-8231
 SN  - 1097-4571
 LB  - deerwester1990
-N1  - Rujukan [37] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [37] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - GENERIC
@@ -803,7 +803,7 @@ SN  - 0302-9743
 SN  - 9783540654520
 SN  - 9783540492573
 LB  - beyer1999
-N1  - Rujukan [38] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [38] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -821,7 +821,7 @@ DA  - 2009/06/14
 PB  - ACM
 SP  - 1113-1120
 LB  - weinberger2009
-N1  - Rujukan [39] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [39] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -840,7 +840,7 @@ VL  - 38
 SN  - 0360-0300
 SN  - 1557-7341
 LB  - zobel2006
-N1  - Rujukan [40] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [40] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -852,7 +852,7 @@ AU  - Broder, A.Z.
 PB  - IEEE Comput. Soc
 SP  - 21-29
 LB  - broder1997
-N1  - Rujukan [41] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [41] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -871,7 +871,7 @@ VL  - 12
 SN  - 0040-1706
 SN  - 1537-2723
 LB  - hoerl1970
-N1  - Rujukan [42] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [42] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -889,7 +889,7 @@ IS  - 4
 VL  - 6
 SN  - 2580-0760
 LB  - umar2022
-N1  - Rujukan [43] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [43] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -907,7 +907,7 @@ IS  - 1
 VL  - 7
 SN  - 2580-0760
 LB  - imelda2023
-N1  - Rujukan [44] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [44] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -925,7 +925,7 @@ VL  - 12
 SN  - 0033-3123
 SN  - 1860-0980
 LB  - mcnemar1947
-N1  - Rujukan [45] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [45] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -943,7 +943,7 @@ VL  - 10
 SN  - 0899-7667
 SN  - 1530-888X
 LB  - dietterich1998
-N1  - Rujukan [46] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [46] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -961,7 +961,7 @@ VL  - 7
 SN  - 0090-5364
 SN  - 2168-8966
 LB  - efron1979
-N1  - Rujukan [47] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [47] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - GEN
@@ -979,7 +979,7 @@ KW  - FOS: Computer and information sciences
 PY  - 2017
 PB  - arXiv
 LB  - guo2017
-N1  - Rujukan [48] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [48] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -998,7 +998,7 @@ SP  - 321-357
 VL  - 16
 SN  - 1076-9757
 LB  - chawla2002
-N1  - Rujukan [49] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [49] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -1014,7 +1014,7 @@ DA  - 2016/08/13
 PB  - ACM
 SP  - 1135-1144
 LB  - ribeiro2016
-N1  - Rujukan [50] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [50] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -1032,7 +1032,7 @@ VL  - 28
 SN  - 0018-9448
 SN  - 1557-9654
 LB  - lloyd1982
-N1  - Rujukan [51] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [51] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -1048,7 +1048,7 @@ SP  - 53-65
 VL  - 20
 SN  - 0377-0427
 LB  - rousseeuw1987
-N1  - Rujukan [52] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [52] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -1067,7 +1067,7 @@ VL  - 31
 SN  - 0176-4268
 SN  - 1432-1343
 LB  - murtagh2014
-N1  - Rujukan [53] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [53] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -1086,7 +1086,7 @@ VL  - 2
 SN  - 0176-4268
 SN  - 1432-1343
 LB  - hubert1985
-N1  - Rujukan [54] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [54] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -1104,7 +1104,7 @@ VL  - 55
 SN  - 0001-0782
 SN  - 1557-7317
 LB  - blei2012
-N1  - Rujukan [55] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [55] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -1123,7 +1123,7 @@ VL  - 101
 SN  - 0027-8424
 SN  - 1091-6490
 LB  - griffiths2004
-N1  - Rujukan [56] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [56] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -1142,7 +1142,7 @@ VL  - 401
 SN  - 0028-0836
 SN  - 1476-4687
 LB  - lee1999
-N1  - Rujukan [57] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [57] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -1158,7 +1158,7 @@ DA  - 2015/02/02
 PB  - ACM
 SP  - 399-408
 LB  - roder2015
-N1  - Rujukan [58] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [58] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - GEN
@@ -1173,7 +1173,7 @@ KW  - FOS: Computer and information sciences
 PY  - 2022
 PB  - arXiv
 LB  - grootendorst2022
-N1  - Rujukan [59] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [59] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -1190,7 +1190,7 @@ DA  - 2014/10
 PB  - IEEE
 SP  - 66-69
 LB  - dinakaramani2014
-N1  - Rujukan [60] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [60] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - GENERIC
@@ -1207,7 +1207,7 @@ SN  - 1386-291X
 SN  - 9789048153497
 SN  - 9789401723909
 LB  - ramshaw1995
-N1  - Rujukan [61] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [61] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -1223,7 +1223,7 @@ IS  - 2
 VL  - 77
 SN  - 0018-9219
 LB  - rabiner1989
-N1  - Rujukan [62] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [62] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -1241,7 +1241,7 @@ VL  - 13
 SN  - 0018-9448
 SN  - 1557-9654
 LB  - viterbi1967
-N1  - Rujukan [63] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [63] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -1257,7 +1257,7 @@ IS  - 3
 VL  - 61
 SN  - 0018-9219
 LB  - forney1973
-N1  - Rujukan [64] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [64] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -1271,7 +1271,7 @@ PB  - Association for Computational Linguistics
 SP  - 1-8
 VL  - 10
 LB  - collins2002
-N1  - Rujukan [65] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [65] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -1290,7 +1290,7 @@ VL  - 4
 SN  - 1935-8237
 SN  - 1935-8245
 LB  - sutton2012
-N1  - Rujukan [66] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [66] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -1305,7 +1305,7 @@ PB  - Association for Computational Linguistics
 SP  - 142-147
 VL  - 4
 LB  - sang2003
-N1  - Rujukan [67] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [67] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -1319,7 +1319,7 @@ PY  - 2009
 PB  - Association for Computational Linguistics
 SP  - 147
 LB  - ratinov2009
-N1  - Rujukan [68] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [68] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -1336,7 +1336,7 @@ PY  - 2016
 PB  - Association for Computational Linguistics
 SP  - 260-270
 LB  - lample2016
-N1  - Rujukan [69] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [69] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -1355,7 +1355,7 @@ SP  - 1-54
 SN  - 0891-2017
 SN  - 1530-9312
 LB  - demarneffe2021
-N1  - Rujukan [70] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [70] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -1372,7 +1372,7 @@ IS  - 2
 VL  - 10
 SN  - 0019-9958
 LB  - younger1967
-N1  - Rujukan [71] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [71] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -1385,7 +1385,7 @@ PY  - 2004
 PB  - Association for Computational Linguistics
 SP  - 50-57
 LB  - nivre2004
-N1  - Rujukan [72] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [72] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -1399,7 +1399,7 @@ PY  - 2014
 PB  - Association for Computational Linguistics
 SP  - 740-750
 LB  - chen2014
-N1  - Rujukan [73] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [73] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - GEN
@@ -1416,7 +1416,7 @@ KW  - FOS: Computer and information sciences
 PY  - 2016
 PB  - arXiv
 LB  - dozat2016
-N1  - Rujukan [74] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [74] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -1435,7 +1435,7 @@ VL  - 28
 SN  - 0891-2017
 SN  - 1530-9312
 LB  - gildea2002
-N1  - Rujukan [75] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [75] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -1452,7 +1452,7 @@ PY  - 2017
 PB  - Association for Computational Linguistics
 SP  - 188-197
 LB  - lee2017
-N1  - Rujukan [76] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [76] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -1466,7 +1466,7 @@ PB  - Association for Computational Linguistics
 SP  - 539
 VL  - 2
 LB  - hearst1992
-N1  - Rujukan [77] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [77] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -1483,7 +1483,7 @@ PB  - Association for Computational Linguistics
 SP  - 1003
 VL  - 2
 LB  - mintz2009
-N1  - Rujukan [78] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [78] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -1501,7 +1501,7 @@ PY  - 2014
 PB  - Association for Computational Linguistics
 SP  - 27-35
 LB  - pontiki2014
-N1  - Rujukan [79] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [79] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -1517,7 +1517,7 @@ PY  - 2019
 PB  - Association for Computational Linguistics
 SP  - 276-286
 LB  - clark2019
-N1  - Rujukan [80] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [80] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -1531,7 +1531,7 @@ PB  - IEEE
 SP  - 181-184
 VL  - 1
 LB  - kneser1995
-N1  - Rujukan [81] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [81] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -1549,7 +1549,7 @@ IS  - 4
 VL  - 13
 SN  - 0885-2308
 LB  - chen1999
-N1  - Rujukan [82] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [82] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -1569,7 +1569,7 @@ VL  - 5
 SN  - 1045-9227
 SN  - 1941-0093
 LB  - bengio1994
-N1  - Rujukan [83] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [83] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -1588,7 +1588,7 @@ VL  - 9
 SN  - 0899-7667
 SN  - 1530-888X
 LB  - hochreiter1997
-N1  - Rujukan [84] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [84] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -1607,7 +1607,7 @@ PY  - 2014
 PB  - Association for Computational Linguistics
 SP  - 1724-1734
 LB  - cho2014
-N1  - Rujukan [85] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [85] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - GEN
@@ -1624,7 +1624,7 @@ KW  - FOS: Computer and information sciences
 PY  - 2012
 PB  - arXiv
 LB  - pascanu2012
-N1  - Rujukan [86] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [86] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -1643,7 +1643,7 @@ SP  - 135-146
 VL  - 5
 SN  - 2307-387X
 LB  - bojanowski2017
-N1  - Rujukan [87] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [87] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -1658,7 +1658,7 @@ PY  - 2014
 PB  - Association for Computational Linguistics
 SP  - 1532-1543
 LB  - pennington2014
-N1  - Rujukan [88] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [88] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -1672,7 +1672,7 @@ PY  - 2018
 PB  - Association for Computational Linguistics
 SP  - 66-71
 LB  - kudo2018
-N1  - Rujukan [89] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [89] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -1686,7 +1686,7 @@ PY  - 2019
 PB  - Association for Computational Linguistics
 SP  - 3980-3990
 LB  - reimers2019
-N1  - Rujukan [90] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [90] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -1699,7 +1699,7 @@ PY  - 2019
 PB  - Association for Computational Linguistics
 SP  - 55-65
 LB  - ethayarajh2019
-N1  - Rujukan [91] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [91] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - GEN
@@ -1721,7 +1721,7 @@ KW  - FOS: Computer and information sciences
 PY  - 2021
 PB  - arXiv
 LB  - su2021
-N1  - Rujukan [92] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [92] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - GEN
@@ -1741,7 +1741,7 @@ KW  - FOS: Computer and information sciences
 PY  - 2014
 PB  - arXiv
 LB  - bahdanau2014
-N1  - Rujukan [93] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [93] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -1756,7 +1756,7 @@ PY  - 2015
 PB  - Association for Computational Linguistics
 SP  - 1412-1421
 LB  - luong2015
-N1  - Rujukan [94] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [94] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - GEN
@@ -1803,7 +1803,7 @@ KW  - FOS: Computer and information sciences
 PY  - 2016
 PB  - arXiv
 LB  - wu2016
-N1  - Rujukan [95] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [95] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -1819,7 +1819,7 @@ PY  - 2001
 PB  - Association for Computational Linguistics
 SP  - 311
 LB  - papineni2002
-N1  - Rujukan [96] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [96] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -1832,7 +1832,7 @@ PY  - 2018
 PB  - Association for Computational Linguistics
 SP  - 186-191
 LB  - post2018
-N1  - Rujukan [97] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [97] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -1845,7 +1845,7 @@ PY  - 2015
 PB  - Association for Computational Linguistics
 SP  - 392-395
 LB  - popovic2015
-N1  - Rujukan [98] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [98] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -1861,7 +1861,7 @@ PY  - 2020
 PB  - Association for Computational Linguistics
 SP  - 2685-2702
 LB  - rei2020
-N1  - Rujukan [99] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [99] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -1875,7 +1875,7 @@ PY  - 2017
 PB  - Association for Computational Linguistics
 SP  - 28-39
 LB  - koehn2017
-N1  - Rujukan [100] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [100] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - GEN
@@ -1931,7 +1931,7 @@ KW  - 68T50
 PY  - 2022
 PB  - arXiv
 LB  - nllb2022
-N1  - Rujukan [101] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [101] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -1946,7 +1946,7 @@ PY  - 2016
 PB  - Association for Computational Linguistics
 SP  - 86-96
 LB  - sennrich2016balik
-N1  - Rujukan [102] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [102] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -1959,7 +1959,7 @@ PY  - 2004
 PB  - Association for Computational Linguistics
 SP  - 20-es
 LB  - mihalcea2004
-N1  - Rujukan [103] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [103] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -1977,7 +1977,7 @@ IS  - 1-7
 VL  - 30
 SN  - 0169-7552
 LB  - brin1998
-N1  - Rujukan [104] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [104] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -1994,7 +1994,7 @@ SP  - 457-479
 VL  - 22
 SN  - 1076-9757
 LB  - erkan2004
-N1  - Rujukan [105] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [105] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -2009,7 +2009,7 @@ DA  - 1998/08
 PB  - ACM
 SP  - 335-336
 LB  - carbonell1998
-N1  - Rujukan [106] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [106] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -2025,7 +2025,7 @@ PY  - 2017
 PB  - Association for Computational Linguistics
 SP  - 1073-1083
 LB  - see2017
-N1  - Rujukan [107] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [107] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -2039,7 +2039,7 @@ PY  - 2018
 PB  - Association for Computational Linguistics
 SP  - 328-339
 LB  - howard2018
-N1  - Rujukan [108] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [108] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -2054,7 +2054,7 @@ PY  - 2019
 PB  - Association for Computational Linguistics
 SP  - 4593-4601
 LB  - tenney2019
-N1  - Rujukan [109] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [109] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - GENERIC
@@ -2070,7 +2070,7 @@ SP  - 3-12
 SN  - 9783540198895
 SN  - 9781447120995
 LB  - lewis1994
-N1  - Rujukan [110] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [110] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - GENERIC
@@ -2090,7 +2090,7 @@ SN  - 1611-3349
 SN  - 9783030323806
 SN  - 9783030323813
 LB  - sun2019
-N1  - Rujukan [111] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [111] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - GENERIC
@@ -2106,7 +2106,7 @@ SP  - 109-165
 SN  - 0079-7421
 SN  - 9780125433242
 LB  - mccloskey1989
-N1  - Rujukan [112] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [112] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - GEN
@@ -2130,7 +2130,7 @@ KW  - FOS: Computer and information sciences
 PY  - 2021
 PB  - arXiv
 LB  - hu2021
-N1  - Rujukan [113] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [113] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - GEN
@@ -2148,7 +2148,7 @@ KW  - FOS: Computer and information sciences
 PY  - 2023
 PB  - arXiv
 LB  - dettmers2023
-N1  - Rujukan [114] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [114] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -2163,7 +2163,7 @@ PY  - 2021
 PB  - Association for Computational Linguistics
 SP  - 7319-7328
 LB  - aghajanyan2021
-N1  - Rujukan [115] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [115] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - GEN
@@ -2187,7 +2187,7 @@ KW  - FOS: Computer and information sciences
 PY  - 2019
 PB  - arXiv
 LB  - houlsby2019
-N1  - Rujukan [116] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [116] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - GEN
@@ -2205,7 +2205,7 @@ KW  - FOS: Computer and information sciences
 PY  - 2020
 PB  - arXiv
 LB  - mosbach2020
-N1  - Rujukan [117] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [117] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -2227,7 +2227,7 @@ PY  - 2020
 PB  - Association for Computational Linguistics
 SP  - 8440-8451
 LB  - conneau2020
-N1  - Rujukan [118] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [118] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - GEN
@@ -2250,7 +2250,7 @@ KW  - FOS: Computer and information sciences
 PY  - 2021
 PB  - arXiv
 LB  - wei2021
-N1  - Rujukan [119] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [119] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -2268,7 +2268,7 @@ IS  - 3/4
 VL  - 39
 SN  - 0006-3444
 LB  - bradley1952
-N1  - Rujukan [120] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [120] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - GEN
@@ -2290,7 +2290,7 @@ KW  - FOS: Computer and information sciences
 PY  - 2023
 PB  - arXiv
 LB  - rafailov2023
-N1  - Rujukan [121] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [121] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - GEN
@@ -2356,7 +2356,7 @@ KW  - FOS: Computer and information sciences
 PY  - 2022
 PB  - arXiv
 LB  - bai2022
-N1  - Rujukan [122] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [122] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -2379,7 +2379,7 @@ VL  - 55
 SN  - 0360-0300
 SN  - 1557-7341
 LB  - liu2023prompt
-N1  - Rujukan [123] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [123] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - GEN
@@ -2399,7 +2399,7 @@ KW  - FOS: Computer and information sciences
 PY  - 2021
 PB  - arXiv
 LB  - zhao2021
-N1  - Rujukan [124] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [124] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - GEN
@@ -2423,7 +2423,7 @@ KW  - FOS: Computer and information sciences
 PY  - 2022
 PB  - arXiv
 LB  - wei2022cot
-N1  - Rujukan [125] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [125] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - GEN
@@ -2446,7 +2446,7 @@ KW  - FOS: Computer and information sciences
 PY  - 2022
 PB  - arXiv
 LB  - wang2022
-N1  - Rujukan [126] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [126] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - GEN
@@ -2504,7 +2504,7 @@ KW  - FOS: Computer and information sciences
 PY  - 2024
 PB  - arXiv
 LB  - qwen2024
-N1  - Rujukan [127] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [127] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - GEN
@@ -2523,7 +2523,7 @@ KW  - FOS: Computer and information sciences
 PY  - 2022
 PB  - arXiv
 LB  - dettmers2022
-N1  - Rujukan [128] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [128] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -2541,7 +2541,7 @@ PY  - 2023
 PB  - Association for Computational Linguistics
 SP  - 4895-4901
 LB  - ainslie2023
-N1  - Rujukan [129] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [129] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - GEN
@@ -2560,7 +2560,7 @@ KW  - FOS: Computer and information sciences
 PY  - 2019
 PB  - arXiv
 LB  - holtzman2019
-N1  - Rujukan [130] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [130] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - GEN
@@ -2578,7 +2578,7 @@ KW  - FOS: Computer and information sciences
 PY  - 2022
 PB  - arXiv
 LB  - leviathan2022
-N1  - Rujukan [131] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [131] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - GEN
@@ -2603,7 +2603,7 @@ KW  - FOS: Computer and information sciences
 PY  - 2020
 PB  - arXiv
 LB  - kaplan2020
-N1  - Rujukan [132] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [132] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - GEN
@@ -2640,7 +2640,7 @@ KW  - FOS: Computer and information sciences
 PY  - 2022
 PB  - arXiv
 LB  - hoffmann2022
-N1  - Rujukan [133] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [133] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - GEN
@@ -2659,7 +2659,7 @@ KW  - FOS: Computer and information sciences
 PY  - 2015
 PB  - arXiv
 LB  - hinton2015
-N1  - Rujukan [134] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [134] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -2686,7 +2686,7 @@ VL  - 55
 SN  - 0360-0300
 SN  - 1557-7341
 LB  - ji2023
-N1  - Rujukan [135] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [135] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -2706,7 +2706,7 @@ VL  - 19
 SN  - 2620-6390
 SN  - 2086-4981
 LB  - apridal2026
-N1  - Rujukan [136] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [136] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -2725,7 +2725,7 @@ VL  - 4
 SN  - 1554-0669
 SN  - 1554-0677
 LB  - robertson2009
-N1  - Rujukan [137] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [137] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -2745,7 +2745,7 @@ PY  - 2020
 PB  - Association for Computational Linguistics
 SP  - 6769-6781
 LB  - karpukhin2020
-N1  - Rujukan [138] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [138] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - GEN
@@ -2763,7 +2763,7 @@ KW  - FOS: Computer and information sciences
 PY  - 2018
 PB  - arXiv
 LB  - oord2018
-N1  - Rujukan [139] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [139] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -2779,7 +2779,7 @@ DA  - 2009/07/19
 PB  - ACM
 SP  - 758-759
 LB  - cormack2009
-N1  - Rujukan [140] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [140] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - GEN
@@ -2804,7 +2804,7 @@ KW  - FOS: Computer and information sciences
 PY  - 2023
 PB  - arXiv
 LB  - gao2023
-N1  - Rujukan [141] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [141] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -2819,7 +2819,7 @@ PY  - 2018
 PB  - Association for Computational Linguistics
 SP  - 784-789
 LB  - rajpurkar2018
-N1  - Rujukan [142] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [142] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -2840,7 +2840,7 @@ SP  - 157-173
 VL  - 12
 SN  - 2307-387X
 LB  - liu2023c
-N1  - Rujukan [143] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [143] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -2860,7 +2860,7 @@ VL  - 7
 SN  - 2332-7790
 SN  - 2372-2096
 LB  - johnson2021
-N1  - Rujukan [144] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [144] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -2880,7 +2880,7 @@ SN  - 0162-8828
 SN  - 2160-9292
 SN  - 1939-3539
 LB  - malkov2020
-N1  - Rujukan [145] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [145] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -2899,7 +2899,7 @@ IS  - 1
 VL  - 33
 SN  - 0162-8828
 LB  - jegou2011
-N1  - Rujukan [146] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [146] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -2916,7 +2916,7 @@ PY  - 2020
 PB  - Association for Computational Linguistics
 SP  - 4320-4333
 LB  - herzig2020
-N1  - Rujukan [147] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [147] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - GEN
@@ -2938,7 +2938,7 @@ KW  - FOS: Computer and information sciences
 PY  - 2023
 PB  - arXiv
 LB  - schick2023
-N1  - Rujukan [148] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [148] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - GEN
@@ -2961,7 +2961,7 @@ KW  - FOS: Computer and information sciences
 PY  - 2022
 PB  - arXiv
 LB  - yao2022
-N1  - Rujukan [149] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [149] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - BOOK
@@ -2977,7 +2977,7 @@ PB  - Cambridge University Press
 SN  - 9780521865715
 SN  - 9780511809071
 LB  - manning2008
-N1  - Rujukan [150] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [150] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -2996,7 +2996,7 @@ VL  - 20
 SN  - 1046-8188
 SN  - 1558-2868
 LB  - jarvelin2002
-N1  - Rujukan [151] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [151] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - GEN
@@ -3015,7 +3015,7 @@ KW  - FOS: Computer and information sciences
 PY  - 2019
 PB  - arXiv
 LB  - zhang2019
-N1  - Rujukan [152] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [152] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -3031,7 +3031,7 @@ PY  - 2024
 PB  - Association for Computational Linguistics
 SP  - 150-158
 LB  - es2024
-N1  - Rujukan [153] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [153] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - GEN
@@ -3059,7 +3059,7 @@ KW  - FOS: Computer and information sciences
 PY  - 2023
 PB  - arXiv
 LB  - zheng2023
-N1  - Rujukan [154] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [154] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -3077,7 +3077,7 @@ VL  - 22
 SN  - 0162-1459
 SN  - 1537-274X
 LB  - wilson1927
-N1  - Rujukan [155] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [155] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -3095,7 +3095,7 @@ VL  - 20
 SN  - 0013-1644
 SN  - 1552-3888
 LB  - cohen1960
-N1  - Rujukan [156] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [156] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -3113,7 +3113,7 @@ IS  - 1
 VL  - 33
 SN  - 0006-341X
 LB  - landis1977
-N1  - Rujukan [157] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [157] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -3129,7 +3129,7 @@ PY  - 2023
 PB  - Association for Computational Linguistics
 SP  - 1762-1777
 LB  - gao2023hyde
-N1  - Rujukan [158] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [158] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - GEN
@@ -3147,7 +3147,7 @@ KW  - FOS: Computer and information sciences
 PY  - 2019
 PB  - arXiv
 LB  - nogueira2019
-N1  - Rujukan [159] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [159] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -3164,7 +3164,7 @@ IS  - 1
 VL  - 7
 SN  - 1471-2105
 LB  - varma2006
-N1  - Rujukan [160] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [160] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -3187,7 +3187,7 @@ IS  - 2
 VL  - 3
 SN  - 2504-4990
 LB  - studer2021
-N1  - Rujukan [161] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [161] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -3206,7 +3206,7 @@ IS  - 1
 VL  - 12
 SN  - 1472-6947
 LB  - figueroa2012
-N1  - Rujukan [162] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [162] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -3224,7 +3224,7 @@ IS  - 9
 VL  - 4
 SN  - 2666-3899
 LB  - kapoor2023
-N1  - Rujukan [163] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [163] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -3242,7 +3242,7 @@ DA  - 2017/12
 PB  - IEEE
 SP  - 1123-1132
 LB  - breck2017
-N1  - Rujukan [164] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [164] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - RPRT
@@ -3254,7 +3254,7 @@ PY  - 2023
 DA  - 2023/01/26
 PB  - National Institute of Standards and Technology (U.S.)
 LB  - nist2023
-N1  - Rujukan [165] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [165] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -3273,7 +3273,7 @@ DA  - 2023/11/26
 PB  - ACM
 SP  - 79-90
 LB  - greshake2023
-N1  - Rujukan [166] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [166] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -3291,7 +3291,7 @@ VL  - 10
 SN  - 0218-4885
 SN  - 1793-6411
 LB  - sweeney2002
-N1  - Rujukan [167] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [167] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - GEN
@@ -3312,7 +3312,7 @@ KW  - FOS: Computer and information sciences
 PY  - 2018
 PB  - arXiv
 LB  - carlini2018
-N1  - Rujukan [168] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [168] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - GENERIC
@@ -3332,7 +3332,7 @@ SN  - 1611-3349
 SN  - 9783540327318
 SN  - 9783540327325
 LB  - dwork2006
-N1  - Rujukan [169] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [169] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -3349,7 +3349,7 @@ DA  - 2017/05
 PB  - IEEE
 SP  - 3-18
 LB  - shokri2017
-N1  - Rujukan [170] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [170] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -3364,7 +3364,7 @@ PY  - 2019
 PB  - Association for Computational Linguistics
 SP  - 5582-5591
 LB  - pruthi2019
-N1  - Rujukan [171] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [171] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - GEN
@@ -3381,7 +3381,7 @@ KW  - FOS: Computer and information sciences
 PY  - 2017
 PB  - arXiv
 LB  - geifman2017
-N1  - Rujukan [172] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [172] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -3398,7 +3398,7 @@ DA  - 2021/03
 PB  - ACM
 SP  - 610-623
 LB  - bender2021
-N1  - Rujukan [173] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [173] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -3414,7 +3414,7 @@ PY  - 2020
 PB  - Association for Computational Linguistics
 SP  - 5454-5476
 LB  - blodgett2020
-N1  - Rujukan [174] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [174] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -3436,7 +3436,7 @@ VL  - 46
 SN  - 0360-0300
 SN  - 1557-7341
 LB  - gama2014
-N1  - Rujukan [175] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [175] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -3458,7 +3458,7 @@ DA  - 2019/01/29
 PB  - ACM
 SP  - 220-229
 LB  - mitchell2019
-N1  - Rujukan [176] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [176] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -3478,7 +3478,7 @@ VL  - 55
 SN  - 0360-0300
 SN  - 1557-7341
 LB  - paleyes2022
-N1  - Rujukan [177] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [177] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -3500,7 +3500,7 @@ DA  - 2019/05
 PB  - IEEE
 SP  - 291-300
 LB  - amershi2019
-N1  - Rujukan [178] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [178] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -3519,7 +3519,7 @@ VL  - 56
 SN  - 0001-0782
 SN  - 1557-7317
 LB  - dean2013
-N1  - Rujukan [179] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [179] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - JOUR
@@ -3540,7 +3540,7 @@ VL  - 9
 SN  - 0030-364X
 SN  - 1526-5463
 LB  - little1961
-N1  - Rujukan [180] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [180] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -3562,7 +3562,7 @@ DA  - 2023/10/23
 PB  - ACM
 SP  - 611-626
 LB  - kwon2023
-N1  - Rujukan [181] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [181] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 
 
 TY  - CPAPER
@@ -3579,5 +3579,5 @@ DA  - 2017/08/13
 PB  - ACM
 SP  - 1517-1525
 LB  - johari2017
-N1  - Rujukan [182] dalam buku Pemrosesan Bahasa Alami (A. R. Hakim)
+N1  - Rujukan [182] dalam buku Natural Language Processing (A. R. Hakim)
 ER  - 

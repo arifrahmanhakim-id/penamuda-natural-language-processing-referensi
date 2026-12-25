@@ -4,8 +4,10 @@ from sklearn.metrics import accuracy_score, f1_score
 torch.manual_seed(42)
 
 kolom = ["teks", "label"]
-latih = pd.read_csv("../data/smsa_train_preprocess.tsv", sep="\t", header=None, names=kolom)
-uji   = pd.read_csv("../data/smsa_valid_preprocess.tsv", sep="\t", header=None, names=kolom)
+latih = pd.read_csv("../data/smsa_train_preprocess.tsv", sep="\t",
+                    header=None, names=kolom)
+uji   = pd.read_csv("../data/smsa_valid_preprocess.tsv", sep="\t",
+                    header=None, names=kolom)
 kelas = ["negative", "neutral", "positive"]
 token = lambda s: re.findall(r"\w+", s.lower())
 
@@ -31,7 +33,7 @@ class KlasifikasiLSTM(nn.Module):
     def forward(self, x):
         h, _ = self.lstm(self.emb(x))                 # (batch, waktu, 2*d_hid)
         topeng = (x != 0).unsqueeze(-1)
-        h = (h * topeng).sum(1) / topeng.sum(1).clamp(min=1)   # rata-rata token asli
+        h = (h * topeng).sum(1) / topeng.sum(1).clamp(min=1)  # rata-rata token
         return self.out(h)
 
 model = KlasifikasiLSTM(len(kamus) + 2)

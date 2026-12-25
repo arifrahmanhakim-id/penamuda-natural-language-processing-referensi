@@ -49,8 +49,10 @@ print("[4] Kebocoran: ciri dipilih sebelum data dibagi, label acak")
 r = np.random.default_rng(0); A, B = [], []
 for _ in range(10):
     X, y = r.normal(size=(100, 5000)), r.integers(0, 2, 100)
-    A.append(cross_val_score(LogisticRegression(max_iter=300), SelectKBest(f_classif, k=20).fit_transform(X, y), y, cv=5).mean())
-    B.append(cross_val_score(make_pipeline(SelectKBest(f_classif, k=20), LogisticRegression(max_iter=300)), X, y, cv=5).mean())
+    Xp = SelectKBest(f_classif, k=20).fit_transform(X, y)    # melihat semua label
+    A.append(cross_val_score(LogisticRegression(max_iter=300), Xp, y, cv=5).mean())
+    m = make_pipeline(SelectKBest(f_classif, k=20), LogisticRegression(max_iter=300))
+    B.append(cross_val_score(m, X, y, cv=5).mean())
 print(f"pilih ciri di luar validasi silang: akurasi={np.mean(A):.3f} | di dalam: akurasi={np.mean(B):.3f}")
 
 print("[5] Otomatisasi sebagian")

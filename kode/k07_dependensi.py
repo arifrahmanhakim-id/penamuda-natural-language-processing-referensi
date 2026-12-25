@@ -45,7 +45,8 @@ def oracle(k, S, B, anak):
         s1, s2 = S[-1], S[-2]
         if s2 and k[s2-1]["induk"] == s1: return "KIRI-" + k[s2-1]["rel"]
         if k[s1-1]["induk"] == s2 and not any(
-                t["induk"] == s1 for t in k[B-1:]): return "KANAN-" + k[s1-1]["rel"]
+                t["induk"] == s1 for t in k[B-1:]):
+            return "KANAN-" + k[s1-1]["rel"]
     return "GESER" if B <= len(k) else None
 
 def proyektif(k):

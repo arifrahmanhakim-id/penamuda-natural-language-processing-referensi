@@ -1,5 +1,5 @@
 # Pustaka untuk menjalankan kode dan notebook buku
-# "Pemrosesan Bahasa Alami: Dari Prapemrosesan Teks hingga Retrieval-Augmented Generation"
+# "Natural Language Processing: Pemrosesan Bahasa Alami dari Prapemrosesan Teks hingga Retrieval-Augmented Generation"
 # Diuji dengan Python 3.12. Versi yang dipin adalah versi yang menghasilkan keluaran di buku.
 
 numpy==1.26.4

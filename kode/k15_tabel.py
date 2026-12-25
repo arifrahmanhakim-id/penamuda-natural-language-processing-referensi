@@ -18,12 +18,15 @@ TANYA = [("Berapa biaya kuliah S1 informatika?", 1), ("Berapa biaya magister inf
 bentuk = {
   "Baris mentah": [" ".join(b) for b in ISI],
   "Kolom: nilai": ["; ".join(f"{k}: {v}" for k, v in zip(KOLOM, b)) for b in ISI],
-  "Kalimat": [f"Program {p} jenjang {j} berbiaya {b} rupiah per semester, memiliki kuota {k} "
-              f"mahasiswa, dan berkantor di ruang {r}." for p, j, b, k, r in ISI]}
-enc = SentenceTransformer("sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2")
+  "Kalimat": [f"Program {p} jenjang {j} berbiaya {b} rupiah per semester, "
+              f"memiliki kuota {k} mahasiswa, dan berkantor di ruang {r}."
+              for p, j, b, k, r in ISI]}
+enc = SentenceTransformer("sentence-transformers/"
+                          "paraphrase-multilingual-MiniLM-L12-v2")
 Q = enc.encode([q for q, _ in TANYA], normalize_embeddings=True)
 for nama, T in bentuk.items():
     S = Q @ enc.encode(T, normalize_embeddings=True).T
     r = [1 + list(np.argsort(-s)).index(g) for s, (_, g) in zip(S, TANYA)]
-    print(f"{nama:<13} Hit@1={np.mean(np.array(r) == 1):.1f} MRR={np.mean(1/np.array(r)):.3f} peringkat={r}")
+    print(f"{nama:<13} Hit@1={np.mean(np.array(r) == 1):.1f} "
+          f"MRR={np.mean(1/np.array(r)):.3f} peringkat={r}")
 print(bentuk["Kolom: nilai"][1]); print(bentuk["Kalimat"][1])

@@ -29,8 +29,10 @@ for nama in [a for a in sys.argv[1:] if a.endswith("Instruct")] or ["Qwen/Qwen2.
     a_benar = b_benar = konsisten = 0
     for (q, _, _), b, s in zip(UJI, bukti, SALAH):
         def pilih(x, y):
-            lp = m.logprob(f"Sumber: {b}\nPertanyaan: {q}\nJawaban A: {x}\nJawaban B: {y}\n"
-                           "Jawaban mana yang sesuai dengan sumber? Balas A atau B.", ["A", "B"])
+            lp = m.logprob(f"Sumber: {b}\nPertanyaan: {q}\nJawaban A: {x}\n"
+                    f"Jawaban B: {y}\n"
+                           "Jawaban mana yang sesuai dengan sumber? Balas A atau B.",
+                           ["A", "B"])
             return "A" if lp[0] > lp[1] else "B"
         p1, p2 = pilih(b, s) == "A", pilih(s, b) == "B"
         a_benar += p1; b_benar += p2; konsisten += p1 and p2

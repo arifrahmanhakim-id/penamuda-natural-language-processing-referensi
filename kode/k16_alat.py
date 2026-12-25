@@ -7,9 +7,12 @@ OP = {ast.Add: operator.add, ast.Sub: operator.sub, ast.Mult: operator.mul,
 def hitung(ungkapan):
     """Kalkulator aman: hanya angka dan + - * / ( )."""
     def f(n):
-        if isinstance(n, ast.Constant) and isinstance(n.value, (int, float)): return n.value
-        if isinstance(n, ast.BinOp) and type(n.op) in OP: return OP[type(n.op)](f(n.left), f(n.right))
-        if isinstance(n, ast.UnaryOp) and isinstance(n.op, ast.USub): return -f(n.operand)
+        if isinstance(n, ast.Constant) and isinstance(n.value, (int, float)):
+            return n.value
+        if isinstance(n, ast.BinOp) and type(n.op) in OP:
+            return OP[type(n.op)](f(n.left), f(n.right))
+        if isinstance(n, ast.UnaryOp) and isinstance(n.op, ast.USub):
+            return -f(n.operand)
         raise ValueError("ungkapan tidak diizinkan")
     return f(ast.parse(ungkapan, mode="eval").body)
 

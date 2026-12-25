@@ -19,14 +19,16 @@ A = LR().fit(v.fit_transform(L[id_].text), L[id_].label)      # huruf, latih Ind
 B = LR().fit(EL[id_], L[id_].label)                           # embedding, latih Indonesia
 semua = np.vstack(list(EL.values())); y = np.concatenate([d.label for d in L.values()])
 C = LR().fit(semua, y)                                        # embedding, 12 bahasa
-print(f"{'Uji':<12} huruf(id) emb(id)  emb(bahasa sendiri)  emb(12)  huruf(sendiri)")
+print(f"{'Uji':<12} huruf(id) emb(id)  emb(bahasa sendiri)  "
+      "emb(12)  huruf(sendiri)")
 R = []
 for b, nama in BAHASA.items():
     s = LR().fit(EL[b], L[b].label)
     w = TfidfVectorizer(analyzer="char_wb", ngram_range=(2, 5), sublinear_tf=True)
     h = LR().fit(w.fit_transform(L[b].text), L[b].label)
     r = [f1(A, v.transform(U[b].text), U[b]), f1(B, EU[b], U[b]),
-         f1(s, EU[b], U[b]), f1(C, EU[b], U[b]), f1(h, w.transform(U[b].text), U[b])]
+         f1(s, EU[b], U[b]), f1(C, EU[b], U[b]),
+         f1(h, w.transform(U[b].text), U[b])]
     if b != "english": R.append(r)
     print(f"{nama:<12}", "  ".join(f"{x:.3f}" for x in r))
 print("rata-rata tanpa Inggris:", np.mean(R, 0).round(3))

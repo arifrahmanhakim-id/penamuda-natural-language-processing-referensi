@@ -13,7 +13,8 @@ print("kosinus posisi 20 dengan 20,21,25,40,80:",
 
 # 2. Tanpa posisi, attention tidak mengenal urutan
 torch.manual_seed(0)
-lapis = torch.nn.TransformerEncoderLayer(16, 2, 32, dropout=0, batch_first=True).eval()
+lapis = torch.nn.TransformerEncoderLayer(16, 2, 32, dropout=0,
+                                         batch_first=True).eval()
 x = torch.randn(1, 5, 16); acak = torch.tensor([3, 0, 4, 1, 2])
 a, b = lapis(x)[:, acak], lapis(x[:, acak])
 print("selisih terbesar setelah pengacakan:", f"{(a - b).abs().max().item():.1e}")

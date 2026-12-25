@@ -28,4 +28,4 @@ for ulang in (0, 1, 2, 5, 20):
     H, R = latih_lm(ulang); s = [lp(c, H, R) for c in calon]
     r = 1 + sum(x > s[0] for x in s[1:])
     print(f"muncul {ulang:>2} kali: peringkat {r:>5} dari 10.000, "
-          f"paparan = log2(10000/peringkat) = {math.log2(10000/r):.1f} bit")
+          f"paparan = {math.log2(10000/r):.1f} bit")
